@@ -5,9 +5,14 @@ from app.routers import clubs, players, competitions, content, auth, me, live, h
 
 app = FastAPI(title="Pitchside API", version="0.1.0")
 
+# The live frontend and local dev are always allowed; CORS_ORIGINS adds to them.
+# Browsers send origins without a trailing slash, so strip any pasted one.
+DEFAULT_ORIGINS = "https://pitchside-drab.vercel.app,http://localhost:5174,http://127.0.0.1:5174"
+origins = f"{DEFAULT_ORIGINS},{os.getenv('CORS_ORIGINS', '')}".split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:5174,http://127.0.0.1:5174").split(",")],
+    allow_origins=[o.strip().rstrip("/") for o in origins if o.strip()],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

@@ -22,7 +22,7 @@ const num = (v: unknown): number | null => (typeof v === 'number' ? v : null)
 
 /* ---------- normalisers (pure, tested with recorded-shape fixtures) ---------- */
 export function normaliseMatches(code: string, json: unknown, now = new Date()): Fixture[] {
-  const j = json as { matches?: any[]; filters?: { season?: string } } // eslint-disable-line @typescript-eslint/no-explicit-any
+  const j = json as { matches?: any[]; filters?: { season?: string } }  
   return (j.matches ?? []).map((m) => ({
     id: m.id, competition: code, season: Number(m.season?.startDate?.slice(0, 4) ?? j.filters?.season ?? new Date(m.utcDate).getUTCFullYear()),
     matchday: num(m.matchday), stage: m.stage ?? null, kickoff: m.utcDate, status: m.status,
@@ -33,7 +33,7 @@ export function normaliseMatches(code: string, json: unknown, now = new Date()):
 }
 
 export function normaliseStandings(json: unknown): { season: number; rows: StandingRow[] } | null {
-  const j = json as { season?: { startDate?: string }; standings?: { type: string; table: any[] }[] } // eslint-disable-line @typescript-eslint/no-explicit-any
+  const j = json as { season?: { startDate?: string }; standings?: { type: string; table: any[] }[] }  
   const total = j.standings?.find((s) => s.type === 'TOTAL') ?? j.standings?.[0]
   if (!total) return null
   return {
@@ -46,7 +46,7 @@ export function normaliseStandings(json: unknown): { season: number; rows: Stand
 }
 
 export function normaliseScorers(json: unknown): { season: number; rows: Scorer[] } {
-  const j = json as { season?: { startDate?: string }; scorers?: any[] } // eslint-disable-line @typescript-eslint/no-explicit-any
+  const j = json as { season?: { startDate?: string }; scorers?: any[] }  
   return {
     season: Number(j.season?.startDate?.slice(0, 4)),
     rows: (j.scorers ?? []).map((s) => ({ player: s.player?.name, team: s.team?.name, goals: s.goals ?? 0, assists: num(s.assists), penalties: num(s.penalties) })),

@@ -4,7 +4,7 @@ import type { Fixture, Scorer, Snapshot, StandingRow } from './types'
 import { clubIdForTeam } from './teams'
 
 export interface Source { fetchedAt: string | null; source: string; fake: boolean }
-/* eslint-disable @typescript-eslint/no-explicit-any */
+ 
 const fromRow = (r: any): Fixture => ({
   id: r.id, competition: r.competition, season: r.season, matchday: r.matchday, stage: r.stage, kickoff: r.kickoff, status: r.status,
   home: { id: r.home_id, name: r.home_name }, away: { id: r.away_id, name: r.away_name }, homeGoals: r.home_goals, awayGoals: r.away_goals, winner: r.winner,

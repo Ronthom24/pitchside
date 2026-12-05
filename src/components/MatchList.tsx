@@ -26,15 +26,17 @@ export function FixtureRow({ f }: { f: FixtureListItem }) {
 export default function MatchList({ items }: { items: FixtureListItem[] }) {
   const { state, ready } = useUserState()
   const [mine, setMine] = useState(false)
+  const [now] = useState(() => Date.now())
   const followed = useMemo(() => new Set(state.follows.clubs), [state.follows.clubs])
   const shown = items.filter((f) => !mine || (f.homeClub && followed.has(f.homeClub)) || (f.awayClub && followed.has(f.awayClub)))
-  const now = Date.now()
   const upcoming = shown.filter((f) => f.homeGoals === null && new Date(f.kickoff).getTime() > now - 3 * 3_600_000)
   const results = shown.filter((f) => f.homeGoals !== null).sort((a, b) => b.kickoff.localeCompare(a.kickoff))
   const byDay = upcoming.reduce<Record<string, FixtureListItem[]>>((m, f) => { (m[fmtDay(f.kickoff)] ??= []).push(f); return m }, {})
+  // Times are shown in the visitor's own time zone, so render only on the client to avoid a server/client mismatch.
+  if (!ready) return <div className="h-64" aria-busy="true" />
   return (
     <div>
-      {ready && state.follows.clubs.length > 0 && (
+      {state.follows.clubs.length > 0 && (
         <button onClick={() => setMine(!mine)} aria-pressed={mine} className={`btn ${mine ? 'btn-primary' : 'btn-ghost'} mb-6`}>My clubs only</button>
       )}
       <h2 className="eyebrow">Coming up</h2>

@@ -2,18 +2,25 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import FollowButton from '@/components/FollowButton'
+import DirPlayerView from '@/components/DirPlayerView'
+import { getDirPlayer } from '@/lib/players/db'
 import { players, getPlayer, getClub, getCountry } from '@/lib/content'
 
-export const dynamicParams = false
+// Curated players are prebuilt; directory players (Supabase) render on first request and are then cached.
+export const dynamicParams = true
+export const revalidate = 86400
 export function generateStaticParams() { return players.map((p) => ({ id: p.id })) }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
-  const p = getPlayer((await params).id)
+  const id = (await params).id
+  const p = getPlayer(id)
+  if (!p) { const d = await getDirPlayer(id); return d ? { title: d.name, description: `${d.name}: career history and status.`, alternates: { canonical: `/players/${d.slug}` } } : {} }
   return p ? { title: p.name, description: p.playing_style ?? `${p.name}: career and style.`, alternates: { canonical: `/players/${p.id}` } } : {}
 }
 
 export default async function PlayerPage({ params }: { params: Promise<{ id: string }> }) {
-  const p = getPlayer((await params).id)
-  if (!p) notFound()
+  const id = (await params).id
+  const p = getPlayer(id)
+  if (!p) { const d = await getDirPlayer(id); if (!d) notFound(); return <DirPlayerView p={d} /> }
   const club = getClub(p.current_club_id ?? '')
   const born = p.birth_date ? new Date(p.birth_date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : null
   return (

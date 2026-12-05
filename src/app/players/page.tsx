@@ -11,6 +11,7 @@ export default function Players() {
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <p className="eyebrow">Players</p>
       <h1 className="mt-2 font-display text-4xl font-semibold text-chalk-50">{players.length} players, explained</h1>
+      <p className="mt-3 text-chalk-400">Looking for someone else? <Link href="/players/browse" className="text-grass-400 underline underline-offset-2">Search every player</Link>, active and retired.</p>
       <h2 className="mt-8 font-display text-2xl font-semibold text-chalk-50">Men&apos;s football</h2>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {men.map((p) => (

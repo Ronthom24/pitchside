@@ -7,7 +7,7 @@ The site works without any of this (guest mode), so you can deploy to Vercel fir
 ## 1. Supabase (accounts, database)
 
 1. Create a project at supabase.com (free tier).
-2. SQL editor: paste and run `supabase/migrations/0001_init.sql`.
+2. SQL editor: paste and run `supabase/migrations/0001_init.sql`, then `supabase/migrations/0002_player_directory.sql`.
 3. Authentication → URL configuration: set **Site URL** to your production URL and add `https://<your-domain>/auth/callback` (and `http://localhost:3100/auth/callback` for local) to Redirect URLs.
 4. Project settings → API: copy the project URL, the `anon` key and the `service_role` key.
    The service-role key is server-only. It goes into GitHub secrets only, never into Vercel client variables.
@@ -47,6 +47,17 @@ Repository → Settings → Secrets and variables → Actions:
 `FOOTBALL_DATA_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`.
 
 Then run the **ingest** workflow once by hand (Actions → ingest → Run workflow) and check the log. It then runs every 3 hours; `matchday` runs every 30 minutes to score predictions and send notifications.
+
+## 5b. Load the player directory (one-off)
+
+With `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in `.env.local`:
+
+```powershell
+npx tsx scripts/import-wikidata-players.ts   # hours; resumable; writes data/players.ndjson
+npx tsx scripts/load-players.ts              # upserts into Supabase
+```
+
+Watch Supabase → Database → size; the free tier holds 500 MB.
 
 ## 6. Before it is public
 

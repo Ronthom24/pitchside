@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation'
 import ClubBadge from '@/components/ClubBadge'
 import FollowButton from '@/components/FollowButton'
 import { clubs, getClub, getListing, getCountry, getStadium, getManager, getCompetition, playersOfClub, rivalriesOfClub, honoursOfClub, timelineOfClub } from '@/lib/content'
+import DirPlayerCard from '@/components/DirPlayerCard'
+import { playersOfClubWikidata } from '@/lib/players/db'
 import { TAG_LABEL } from '@/lib/onboarding'
 import { SITE_URL } from '@/lib/site'
 
@@ -24,6 +26,7 @@ export default async function ClubPage({ params }: { params: Promise<{ id: strin
   const l = getListing(id)
   if (l) {
     const country = getCountry(l.country_id)
+    const squad = await playersOfClubWikidata(l.wikidata)
     const facts: [string, string | null][] = [['Country', country?.name ?? null], ['City', l.city], ['Founded', l.founded_year ? String(l.founded_year) : null], ['League', l.league], ['Stadium', l.stadium]]
     const ld = { '@context': 'https://schema.org', '@type': 'SportsTeam', name: l.name, sport: 'Football', url: `${SITE_URL}/clubs/${l.id}`, sameAs: `https://www.wikidata.org/wiki/${l.wikidata}`, ...(l.founded_year ? { foundingDate: String(l.founded_year) } : {}), ...(l.city ? { location: l.city } : {}) }
     return (
@@ -34,6 +37,11 @@ export default async function ClubPage({ params }: { params: Promise<{ id: strin
         <dl className="mt-8 grid gap-3 sm:grid-cols-2">
           {facts.filter(([, v]) => v).map(([k, v]) => <div key={k} className="surface p-4"><dt className="text-xs uppercase tracking-wide text-chalk-500">{k}</dt><dd className="mt-1 text-chalk-50">{v}</dd></div>)}
         </dl>
+        {squad.length > 0 && (
+          <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Players on record</h2>
+            <p className="mt-1 text-sm text-chalk-400">Players whose latest open club statement on Wikidata is this club. Wikidata can lag behind transfers.</p>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">{squad.map((p) => <DirPlayerCard key={p.slug} p={p} />)}</ul></section>
+        )}
         <p className="mt-8 text-sm text-chalk-400">This club has not been written up yet, so we show only what Wikidata records. Anything missing above is missing there. Full write-ups, such as <Link href="/clubs" className="text-grass-400 underline underline-offset-2">these clubs</Link>, add style, history and culture.</p>
         <p className="mt-3 text-xs text-chalk-500">Data: <a href={`https://www.wikidata.org/wiki/${l.wikidata}`} className="underline underline-offset-2" rel="noopener">Wikidata {l.wikidata}</a> (CC0), as of {l.as_of}.</p>
       </article>

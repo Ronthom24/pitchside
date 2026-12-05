@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test'
 // Runs against SYNTHETIC data (PITCHSIDE_FAKE_DATA=1 in playwright.config.ts). Pages must say so.
 test('matches list shows upcoming primers, results, and the TEST DATA banner', async ({ page }) => {
   await page.goto('/matches')
-  await expect(page.getByRole('alert')).toContainText('TEST DATA')
+  await expect(page.getByRole('alert').filter({ hasText: 'TEST DATA' })).toBeVisible()
   await expect(page.getByRole('link', { name: /Arsenal FC v Manchester City FC/ })).toBeVisible()
 })
 

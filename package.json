@@ -13,7 +13,8 @@
     "test": "vitest run",
     "e2e": "playwright test",
     "ingest": "tsx scripts/ingest-fixtures.ts",
-    "notify": "tsx scripts/send-notifications.ts"
+    "notify": "tsx scripts/send-notifications.ts",
+    "score": "tsx scripts/score-predictions.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

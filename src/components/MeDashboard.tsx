@@ -4,6 +4,9 @@ import Link from 'next/link'
 import { Flame, Zap, Trophy } from 'lucide-react'
 import ClubBadge from '@/components/ClubBadge'
 import ClubFeed from "@/components/ClubFeed"
+import NotifyToggle from "@/components/NotifyToggle"
+import { getBrowserClient } from "@/lib/supabase/client"
+import { useEffect, useState } from "react"
 import FollowButton from '@/components/FollowButton'
 import { useUserState } from '@/lib/state/store'
 import { footballIq, isDone, streakOf, totalXp, IQ_WEIGHTS } from '@/lib/state/model'
@@ -13,6 +16,12 @@ import { TRACKS, type Track } from '@/lib/content/schema'
 
 export default function MeDashboard() {
   const { state, ready, session, accountsEnabled } = useUserState()
+  const [predStats, setPredStats] = useState({ points: 0, made: 0 })
+  useEffect(() => {
+    const sb = getBrowserClient()
+    if (!sb || !session) return
+    sb.from('predictions').select('points').not('points', 'is', null).then(({ data }) => setPredStats({ points: (data ?? []).reduce((a, r) => a + (r.points ?? 0), 0), made: (data ?? []).length }))
+  }, [session])
   if (!ready) return <div className="h-96" aria-hidden />
 
   const streak = streakOf(state.activity, dayKey())
@@ -24,7 +33,7 @@ export default function MeDashboard() {
   const scored = Object.values(state.progress).filter((p) => p.total > 0 && p.completedAt)
   const avgQuiz = scored.length ? scored.reduce((a, p) => a + p.bestScore / p.total, 0) / scored.length : 0
   const dailySolved = Object.values(state.daily).filter((d) => d.solved).length
-  const iq = footballIq({ lessonsDone: done, lessonsTotal: total, avgQuiz, dailySolved, predictionPoints: 0, predictionsMade: 0 })
+  const iq = footballIq({ lessonsDone: done, lessonsTotal: total, avgQuiz, dailySolved, predictionPoints: predStats.points, predictionsMade: predStats.made })
   const followedClubs = state.follows.clubs.map(getClub).filter((c) => !!c)
   const followedPlayers = state.follows.players.map(getPlayer).filter((p) => !!p)
 
@@ -84,10 +93,11 @@ export default function MeDashboard() {
       </section>
 
       <section className="surface mt-12 p-6" aria-labelledby="acct-h">
-        <h2 id="acct-h" className="font-display text-xl font-semibold text-chalk-50">Account</h2>
+        <h2 id="acct-h" className="font-display text-xl font-semibold text-chalk-50">Account and notifications</h2>
         {!accountsEnabled ? <p className="mt-2 text-sm text-chalk-400">Progress is saved on this device. Cross-device sync turns on when accounts are enabled for this deployment.</p>
           : session ? <p className="mt-2 text-sm text-chalk-400">Signed in as {session.user.email}. Progress syncs across your devices. <Link href="/signin" className="text-grass-400">Manage</Link></p>
           : <p className="mt-2 text-sm text-chalk-400">You&apos;re a guest. <Link href="/signin" className="text-grass-400">Sign in</Link> to keep your streak and sync across devices.</p>}
+        <div className="mt-5 border-t border-white/10 pt-5"><NotifyToggle /></div>
       </section>
     </div>
   )

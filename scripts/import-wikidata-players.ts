@@ -18,80 +18,90 @@ const AS_OF = NOW.toISOString().slice(0, 10)
 const MIN = Number((process.argv.find((a) => a.startsWith('--min=')) ?? '--min=3').slice(6))
 mkdirSync(CACHE, { recursive: true })
 
-interface Chunk { y0: number | null; y1: number | null; s0: number; s1: number } // y: birth years [y0, y1), null = unknown birth; s: sitelink band
-const key = (c: Chunk) => `${c.y0 ?? 'nobirth'}-${c.y1 ?? 'x'}_s${c.s0}-${c.s1}`
+type B = Record<string, { value: string }>
+class Timeout extends Error {}
 
-const where = (c: Chunk) => `?p wdt:P106 wd:Q937857; wdt:P31 wd:Q5; wikibase:sitelinks ?sl. FILTER(?sl >= ${c.s0} && ?sl <= ${c.s1})
-  ${c.y0 === null ? 'FILTER NOT EXISTS { ?p wdt:P569 [] }' : `?p wdt:P569 ?b. FILTER(?b >= "${String(c.y0).padStart(4, '0')}-01-01T00:00:00Z"^^xsd:dateTime && ?b < "${String(c.y1).padStart(4, '0')}-01-01T00:00:00Z"^^xsd:dateTime)`}`
+async function sparql(q: string, accept = 'application/sparql-results+json', ms = 80_000): Promise<Response> {
+  for (let attempt = 1; ; attempt++) {
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms)
+    try {
+      const r = await fetch('https://query.wikidata.org/sparql?' + (accept.includes('json') ? 'format=json&' : '') + 'query=' + encodeURIComponent(q), { headers: { 'User-Agent': UA, Accept: accept }, signal: ctl.signal })
+      if (r.status === 429) { await new Promise((res) => setTimeout(res, 15_000 * attempt)); if (attempt < 5) continue }
+      if (!r.ok) throw new Timeout(`Wikidata ${r.status}`)
+      return r
+    } catch (e) {
+      if (attempt >= 3) throw new Timeout(String((e as Error)?.message ?? e))
+      await new Promise((res) => setTimeout(res, 10_000 * attempt))
+    } finally { clearTimeout(t) }
+  }
+}
+const rows = async (q: string): Promise<B[]> => {
+  // body can drop mid-transfer: read it inside the retry loop too
+  for (let attempt = 1; ; attempt++) {
+    try { return ((await (await sparql(q)).json()) as { results: { bindings: B[] } }).results.bindings }
+    catch (e) { if (attempt >= 3) throw new Timeout(String((e as Error)?.message ?? e)); await new Promise((res) => setTimeout(res, 10_000 * attempt)) }
+  }
+}
 
-const qCore = (c: Chunk) => `SELECT ?p ?pLabel ?sl (SAMPLE(?b2) AS ?birth) (SAMPLE(?d2) AS ?death) (SAMPLE(?g2) AS ?gender) (MAX(?we2) AS ?workEnd) WHERE {
-  ${where(c)}
+// Phase 1: every footballer id with 3+ language links, most notable first (one cheap query, ~45 s).
+async function loadIds(): Promise<{ id: string; sl: number }[]> {
+  const f = path.join(ROOT, 'data', `ids-min${MIN}.csv`)
+  if (!existsSync(f)) {
+    console.log('fetching the player id list...')
+    const r = await sparql(`SELECT ?p ?sl WHERE { ?p wdt:P106 wd:Q937857; wdt:P31 wd:Q5; wikibase:sitelinks ?sl. FILTER(?sl >= ${MIN}) }`, 'text/csv', 170_000)
+    writeFileSync(f, await r.text())
+  }
+  const out = readFileSync(f, 'utf8').split(String.fromCharCode(10)).slice(1).filter(Boolean).map((l) => { const [u, sl] = l.split(','); return { id: u.split('/').pop()!, sl: Number(sl) } })
+  return out.sort((a, b) => b.sl - a.sl || a.id.localeCompare(b.id))
+}
+
+// Phase 2: details for a few hundred ids at a time. VALUES-bound queries are cheap, unlike scans.
+const vals = (ids: string[]) => `VALUES ?p { ${ids.map((i) => 'wd:' + i).join(' ')} }`
+const qCore = (ids: string[]) => `SELECT ?p ?pLabel (SAMPLE(?b2) AS ?birth) (SAMPLE(?d2) AS ?death) (SAMPLE(?g2) AS ?gender) (MAX(?we2) AS ?workEnd) WHERE {
+  ${vals(ids)}
   OPTIONAL { ?p wdt:P569 ?b2 } OPTIONAL { ?p wdt:P570 ?d2 } OPTIONAL { ?p wdt:P21 ?g2 } OPTIONAL { ?p wdt:P2032 ?we2 }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-} GROUP BY ?p ?pLabel ?sl`
-const qAttr = (c: Chunk) => `SELECT ?p ?k ?xLabel WHERE {
-  ${where(c)}
+} GROUP BY ?p ?pLabel`
+const qAttr = (ids: string[]) => `SELECT ?p ?k ?xLabel WHERE {
+  ${vals(ids)}
   { ?p wdt:P27 ?x. BIND("n" AS ?k) } UNION { ?p wdt:P413 ?x. BIND("p" AS ?k) }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }`
-const qCareer = (c: Chunk) => `SELECT ?p ?team ?teamLabel ?from ?to ?club ?nat WHERE {
-  ${where(c)}
+const qCareer = (ids: string[]) => `SELECT ?p ?team ?teamLabel ?from ?to ?club ?nat WHERE {
+  ${vals(ids)}
   ?p p:P54 ?st. ?st ps:P54 ?team.
   OPTIONAL { ?st pq:P580 ?from } OPTIONAL { ?st pq:P582 ?to }
   BIND(EXISTS { ?team wdt:P31 wd:Q476028 } AS ?club) BIND(EXISTS { ?team wdt:P31 wd:Q6979593 } AS ?nat)
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }`
 
-type B = Record<string, { value: string }>
-class Timeout extends Error {}
-async function sparql(q: string): Promise<B[]> {
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 80_000)
-    try {
-      const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q), { headers: { 'User-Agent': UA, Accept: 'application/sparql-results+json' }, signal: ctl.signal })
-      if (r.ok) return ((await r.json()) as { results: { bindings: B[] } }).results.bindings
-      if (r.status === 429) { await new Promise((res) => setTimeout(res, 15_000 * attempt)); continue }
-      if (r.status >= 500) throw new Timeout(String(r.status))
-      throw new Error(`Wikidata ${r.status}`)
-    } catch (e) { if (e instanceof Timeout || (e as Error).name === 'AbortError') throw new Timeout('timeout'); throw e } finally { clearTimeout(t) }
-  }
-  throw new Timeout('rate limited')
-}
-
-function split(c: Chunk): Chunk[] {
-  if (c.y0 !== null && c.y1! - c.y0 > 1) { const m = Math.floor((c.y0 + c.y1!) / 2); return [{ ...c, y1: m }, { ...c, y0: m }] }
-  if (c.s1 - c.s0 >= 1) {
-    const hi = c.s1 > 5000 ? 12 : c.s1, m = Math.floor((c.s0 + hi) / 2)
-    return c.s1 > 5000 ? [{ ...c, s1: m }, { ...c, s0: m + 1 }] : [{ ...c, s1: m }, { ...c, s0: m + 1 }]
-  }
-  return []
-}
-
-async function fetchChunk(c: Chunk): Promise<void> {
-  const f = path.join(CACHE, key(c) + '.json')
+const sleep = () => new Promise((res) => setTimeout(res, 1200))
+let done = 0
+async function fetchBatch(ids: { id: string; sl: number }[], name: string, total: number): Promise<void> {
+  const f = path.join(CACHE, name + '.json')
   if (existsSync(f)) return
+  const list = ids.map((x) => x.id), sl = new Map(ids.map((x) => [x.id, x.sl]))
   try {
-    const core = await sparql(qCore(c)); await sleep()
-    const attr = await sparql(qAttr(c)); await sleep()
-    const career = await sparql(qCareer(c)); await sleep()
+    const core = await rows(qCore(list)); await sleep()
+    const attr = await rows(qAttr(list)); await sleep()
+    const career = await rows(qCareer(list)); await sleep()
+    for (const r of core) r.sl = { value: String(sl.get(r.p.value.split('/').pop()!) ?? MIN) }
     writeFileSync(f, JSON.stringify({ core, attr, career }))
-    console.log(`${key(c).padEnd(26)} ${core.length} players, ${career.length} stints`)
+    done += ids.length
+    console.log(`${name} ok (${done.toLocaleString('en-GB')} of ${total.toLocaleString('en-GB')} ids done)`)
   } catch (e) {
-    if (!(e instanceof Timeout)) throw e
-    const parts = split(c)
-    if (!parts.length) { console.log(`${key(c)} too big and cannot split, skipped`); return }
-    console.log(`${key(c)} timed out, splitting`)
-    for (const p of parts) await fetchChunk(p)
+    if (ids.length <= 25) { console.log(`${name} failed for ${ids.length} ids, skipped: ${(e as Error).message}`); return }
+    console.log(`${name} failed (${(e as Error).message}), splitting`)
+    const m = Math.floor(ids.length / 2)
+    await fetchBatch(ids.slice(0, m), name + 'a', total); await fetchBatch(ids.slice(m), name + 'b', total)
   }
 }
-const sleep = () => new Promise((res) => setTimeout(res, 1500))
 
 async function fetchAll() {
-  const chunks: Chunk[] = [{ y0: 1850, y1: 1940, s0: MIN, s1: 100000 }]
-  for (let y = 1940; y < NOW.getFullYear() - 14; y += 3) chunks.push({ y0: y, y1: y + 3, s0: MIN, s1: 100000 })
-  // Players with no recorded birth date go last: that query form is slow on Wikidata and they are rarely notable.
-  chunks.push({ y0: null, y1: null, s0: MIN, s1: 100000 })
-  for (const c of chunks) await fetchChunk(c)
+  const ids = await loadIds()
+  console.log(`${ids.length.toLocaleString('en-GB')} players to fetch`)
+  const BATCH = 400
+  for (let i = 0; i < ids.length; i += BATCH) await fetchBatch(ids.slice(i, i + BATCH), `b${String(i / BATCH).padStart(5, '0')}`, ids.length)
 }
 
 const slug = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')

@@ -1,0 +1,292 @@
+[
+ {
+  "id": "emirates-stadium",
+  "name": "Emirates Stadium",
+  "city": "London",
+  "country_id": "england",
+  "capacity": 60704,
+  "opened_year": 2006,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "old-trafford",
+  "name": "Old Trafford",
+  "city": "Manchester",
+  "country_id": "england",
+  "capacity": 74310,
+  "opened_year": 1910,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "anfield",
+  "name": "Anfield",
+  "city": "Liverpool",
+  "country_id": "england",
+  "capacity": 61276,
+  "opened_year": 1884,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "etihad-stadium",
+  "name": "Etihad Stadium",
+  "city": "Manchester",
+  "country_id": "england",
+  "capacity": 53400,
+  "opened_year": 2003,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "stamford-bridge",
+  "name": "Stamford Bridge",
+  "city": "London",
+  "country_id": "england",
+  "capacity": 40343,
+  "opened_year": 1877,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "santiago-bernabeu",
+  "name": "Santiago Bernabéu",
+  "city": "Madrid",
+  "country_id": "spain",
+  "capacity": 78297,
+  "opened_year": 1947,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "spotify-camp-nou",
+  "name": "Camp Nou",
+  "city": "Barcelona",
+  "country_id": "spain",
+  "capacity": null,
+  "opened_year": 1957,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "civitas-metropolitano",
+  "name": "Civitas Metropolitano",
+  "city": "Madrid",
+  "country_id": "spain",
+  "capacity": null,
+  "opened_year": 1994,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "allianz-arena",
+  "name": "Allianz Arena",
+  "city": "Munich",
+  "country_id": "germany",
+  "capacity": 75024,
+  "opened_year": 2005,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "signal-iduna-park",
+  "name": "Signal Iduna Park",
+  "city": "Dortmund",
+  "country_id": "germany",
+  "capacity": 81365,
+  "opened_year": 1974,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "san-siro",
+  "name": "San Siro",
+  "city": "Milan",
+  "country_id": "italy",
+  "capacity": 75923,
+  "opened_year": 1926,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "allianz-stadium-turin",
+  "name": "Allianz Stadium",
+  "city": "Turin",
+  "country_id": "italy",
+  "capacity": 41507,
+  "opened_year": 2011,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "parc-des-princes",
+  "name": "Parc des Princes",
+  "city": "Paris",
+  "country_id": "france",
+  "capacity": 47929,
+  "opened_year": 1972,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "johan-cruyff-arena",
+  "name": "Johan Cruyff Arena",
+  "city": "Amsterdam",
+  "country_id": "netherlands",
+  "capacity": 55865,
+  "opened_year": 1996,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "tottenham-hotspur-stadium",
+  "name": "Tottenham Hotspur Stadium",
+  "city": "London",
+  "country_id": "england",
+  "capacity": 62850,
+  "opened_year": 2019,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "st-james-park",
+  "name": "St James' Park",
+  "city": "Newcastle upon Tyne",
+  "country_id": "england",
+  "capacity": 52305,
+  "opened_year": 1892,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "villa-park",
+  "name": "Villa Park",
+  "city": "Birmingham",
+  "country_id": "england",
+  "capacity": null,
+  "opened_year": 1897,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "diego-armando-maradona",
+  "name": "Stadio Diego Armando Maradona",
+  "city": "Naples",
+  "country_id": "italy",
+  "capacity": null,
+  "opened_year": 1959,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "olimpico-roma",
+  "name": "Stadio Olimpico",
+  "city": "Rome",
+  "country_id": "italy",
+  "capacity": null,
+  "opened_year": 1953,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ramon-sanchez-pizjuan",
+  "name": "Ramón Sánchez-Pizjuán",
+  "city": "Seville",
+  "country_id": "spain",
+  "capacity": null,
+  "opened_year": 1958,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bay-arena",
+  "name": "BayArena",
+  "city": "Leverkusen",
+  "country_id": "germany",
+  "capacity": null,
+  "opened_year": 1958,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "estadio-da-luz",
+  "name": "Estádio da Luz",
+  "city": "Lisbon",
+  "country_id": "portugal",
+  "capacity": null,
+  "opened_year": 2003,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "estadio-do-dragao",
+  "name": "Estádio do Dragão",
+  "city": "Porto",
+  "country_id": "portugal",
+  "capacity": null,
+  "opened_year": 2003,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "celtic-park",
+  "name": "Celtic Park",
+  "city": "Glasgow",
+  "country_id": "scotland",
+  "capacity": null,
+  "opened_year": 1892,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ibrox",
+  "name": "Ibrox Stadium",
+  "city": "Glasgow",
+  "country_id": "scotland",
+  "capacity": null,
+  "opened_year": 1899,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "maracana",
+  "name": "Maracanã",
+  "city": "Rio de Janeiro",
+  "country_id": "brazil",
+  "capacity": null,
+  "opened_year": 1950,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "la-bombonera",
+  "name": "La Bombonera",
+  "city": "Buenos Aires",
+  "country_id": "argentina",
+  "capacity": null,
+  "opened_year": 1940,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "salt-lake-stadium",
+  "name": "Salt Lake Stadium (Vivekananda Yuba Bharati Krirangan)",
+  "city": "Kolkata",
+  "country_id": "india",
+  "capacity": null,
+  "opened_year": 1984,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "sree-kanteerava",
+  "name": "Sree Kanteerava Stadium",
+  "city": "Bengaluru",
+  "country_id": "india",
+  "capacity": null,
+  "opened_year": 1946,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

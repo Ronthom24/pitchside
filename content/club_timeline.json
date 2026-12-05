@@ -1,0 +1,90 @@
+[
+ {
+  "club_id": "arsenal",
+  "year": 1886,
+  "title": "Founded as Dial Square",
+  "description": "Formed by workers at the Royal Arsenal armaments factory in Woolwich, southeast London.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "arsenal",
+  "year": 1913,
+  "title": "Move to north London",
+  "description": "Relocated to Highbury, beginning the club's long association with north London.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "arsenal",
+  "year": 2004,
+  "title": "The Invincibles",
+  "description": "Arsène Wenger's side went the entire 38-game Premier League season unbeaten.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "arsenal",
+  "year": 2006,
+  "title": "Move to the Emirates Stadium",
+  "description": "Left Highbury after 93 years for the newly built 60,000-capacity Emirates Stadium.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "real-madrid",
+  "year": 1902,
+  "title": "Club founded",
+  "description": "Founded as Madrid Football Club; granted the 'Real' (Royal) title by King Alfonso XIII in 1920.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "real-madrid",
+  "year": 1956,
+  "title": "First of five straight European Cups",
+  "description": "Began a run of five consecutive European Cup titles (1956-1960), led by Alfredo Di Stéfano.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "real-madrid",
+  "year": 2018,
+  "title": "Three Champions Leagues in a row",
+  "description": "Completed a unique run of three consecutive Champions League titles (2016, 2017, 2018).",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "liverpool",
+  "year": 1892,
+  "title": "Club founded",
+  "description": "Formed after a dispute between Everton and their Anfield landlord led to Liverpool FC being created to play at the ground.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "liverpool",
+  "year": 1985,
+  "title": "Heysel disaster",
+  "description": "39 spectators died before the European Cup final in Brussels; English clubs were subsequently banned from European competition for five years.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "liverpool",
+  "year": 2019,
+  "title": "Champions League triumph",
+  "description": "Won a sixth European Cup under Jürgen Klopp, beating Tottenham Hotspur in the final.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_id": "liverpool",
+  "year": 2020,
+  "title": "First league title in 30 years",
+  "description": "Won the 2019-20 Premier League, ending a three-decade wait for the English top-flight title.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

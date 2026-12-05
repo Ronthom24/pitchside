@@ -1,0 +1,1261 @@
+[
+ {
+  "id": "lionel-messi",
+  "name": "Lionel Messi",
+  "full_name": "Lionel Andrés Messi",
+  "nationality_id": "argentina",
+  "position": "RW",
+  "current_club_id": "inter-miami",
+  "is_retired": false,
+  "playing_style": "Elite dribbler and playmaker who drops into pockets between the lines, combining close control with an exceptional passing range.",
+  "bio": "An eight-time Ballon d'Or winner who spent 2004-2021 at Barcelona before moving to Paris Saint-Germain and then Inter Miami; captained Argentina to the 2022 World Cup title.",
+  "birth_date": "1987-06-24",
+  "career": [
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2004,
+    "end_year": 2021
+   },
+   {
+    "club_name": "Paris Saint-Germain",
+    "club_id": "paris-saint-germain",
+    "start_year": 2021,
+    "end_year": 2023
+   },
+   {
+    "club_name": "Inter Miami",
+    "club_id": "inter-miami",
+    "start_year": 2023,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "full_name": "Cristiano Ronaldo dos Santos Aveiro",
+  "nationality_id": "portugal",
+  "position": "ST",
+  "current_club_id": "al-nassr",
+  "is_retired": false,
+  "playing_style": "Powerful, athletic forward known for aerial ability, finishing from range, and relentless goal-scoring output over two decades.",
+  "bio": "Won five Champions League titles across Manchester United and Real Madrid; the men's international game's all-time leading goalscorer for Portugal.",
+  "birth_date": "1985-02-05",
+  "career": [
+   {
+    "club_name": "Sporting CP",
+    "club_id": null,
+    "start_year": 2002,
+    "end_year": 2003
+   },
+   {
+    "club_name": "Manchester United",
+    "club_id": "manchester-united",
+    "start_year": 2003,
+    "end_year": 2009
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 2009,
+    "end_year": 2018
+   },
+   {
+    "club_name": "Juventus",
+    "club_id": "juventus",
+    "start_year": 2018,
+    "end_year": 2021
+   },
+   {
+    "club_name": "Manchester United",
+    "club_id": "manchester-united",
+    "start_year": 2021,
+    "end_year": 2022
+   },
+   {
+    "club_name": "Al Nassr",
+    "club_id": "al-nassr",
+    "start_year": 2023,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "kylian-mbappe",
+  "name": "Kylian Mbappé",
+  "full_name": "Kylian Mbappé Lottin",
+  "nationality_id": "france",
+  "position": "ST",
+  "current_club_id": "real-madrid",
+  "is_retired": false,
+  "playing_style": "Explosive pace in transition, capable of beating defenders one-on-one and finishing at speed.",
+  "bio": "Won the 2018 World Cup with France as a teenager at Monaco/PSG; moved to Real Madrid in 2024.",
+  "birth_date": "1998-12-20",
+  "career": [
+   {
+    "club_name": "Monaco",
+    "club_id": null,
+    "start_year": 2015,
+    "end_year": 2017
+   },
+   {
+    "club_name": "Paris Saint-Germain",
+    "club_id": "paris-saint-germain",
+    "start_year": 2017,
+    "end_year": 2024
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 2024,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "erling-haaland",
+  "name": "Erling Haaland",
+  "full_name": "Erling Braut Haaland",
+  "nationality_id": "norway",
+  "position": "ST",
+  "current_club_id": "manchester-city",
+  "is_retired": false,
+  "playing_style": "Physically dominant penalty-box striker with elite finishing and movement in behind defensive lines.",
+  "bio": "Broke the Premier League single-season goalscoring record (36 goals) in his debut 2022-23 campaign at Manchester City.",
+  "birth_date": "2000-07-21",
+  "career": [
+   {
+    "club_name": "Molde",
+    "club_id": null,
+    "start_year": 2017,
+    "end_year": 2019
+   },
+   {
+    "club_name": "Red Bull Salzburg",
+    "club_id": null,
+    "start_year": 2019,
+    "end_year": 2020
+   },
+   {
+    "club_name": "Borussia Dortmund",
+    "club_id": "borussia-dortmund",
+    "start_year": 2020,
+    "end_year": 2022
+   },
+   {
+    "club_name": "Manchester City",
+    "club_id": "manchester-city",
+    "start_year": 2022,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "jude-bellingham",
+  "name": "Jude Bellingham",
+  "full_name": "Jude Victor William Bellingham",
+  "nationality_id": "england",
+  "position": "AM",
+  "current_club_id": "real-madrid",
+  "is_retired": false,
+  "playing_style": "Box-crashing midfielder combining late runs into the area with ball-carrying and pressing intensity.",
+  "bio": "Came through Birmingham City's academy, starred at Borussia Dortmund, and moved to Real Madrid in 2023.",
+  "birth_date": "2003-06-29",
+  "career": [
+   {
+    "club_name": "Birmingham City",
+    "club_id": null,
+    "start_year": 2019,
+    "end_year": 2020
+   },
+   {
+    "club_name": "Borussia Dortmund",
+    "club_id": "borussia-dortmund",
+    "start_year": 2020,
+    "end_year": 2023
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 2023,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "vinicius-junior",
+  "name": "Vinícius Júnior",
+  "full_name": "Vinícius José Paixão de Oliveira Júnior",
+  "nationality_id": "brazil",
+  "position": "LW",
+  "current_club_id": "real-madrid",
+  "is_retired": false,
+  "playing_style": "Direct, pacey wide forward who attacks defenders one-on-one and cuts inside from the left.",
+  "bio": "Joined Real Madrid from Flamengo in 2018, becoming a key figure in the club's Champions League wins of 2022 and 2024.",
+  "birth_date": "2000-07-12",
+  "career": [
+   {
+    "club_name": "Flamengo",
+    "club_id": "flamengo",
+    "start_year": 2017,
+    "end_year": 2018
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 2018,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "mohamed-salah",
+  "name": "Mohamed Salah",
+  "full_name": "Mohamed Salah Hamed Mahrous Ghaly",
+  "nationality_id": "egypt",
+  "position": "RW",
+  "current_club_id": "liverpool",
+  "is_retired": false,
+  "playing_style": "Left-footed inverted winger who cuts in from the right to shoot; also a prolific creator of chances.",
+  "bio": "Joined Liverpool from AS Roma in 2017 and became the club's all-time record goalscorer, winning multiple Premier League Golden Boots.",
+  "birth_date": "1992-06-15",
+  "career": [
+   {
+    "club_name": "Basel",
+    "club_id": null,
+    "start_year": 2012,
+    "end_year": 2014
+   },
+   {
+    "club_name": "Chelsea",
+    "club_id": "chelsea",
+    "start_year": 2014,
+    "end_year": 2016
+   },
+   {
+    "club_name": "Roma",
+    "club_id": "as-roma",
+    "start_year": 2016,
+    "end_year": 2017
+   },
+   {
+    "club_name": "Liverpool",
+    "club_id": "liverpool",
+    "start_year": 2017,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "kevin-de-bruyne",
+  "name": "Kevin De Bruyne",
+  "full_name": "Kevin De Bruyne",
+  "nationality_id": "belgium",
+  "position": "AM",
+  "current_club_id": "napoli",
+  "is_retired": false,
+  "playing_style": "Elite passer and chance creator, known for driven crosses and long-range passing to break defensive lines.",
+  "bio": "Spent a decade as Manchester City's creative fulcrum, winning multiple Premier League titles and Player of the Season awards.",
+  "birth_date": "1991-06-28",
+  "career": [
+   {
+    "club_name": "Genk",
+    "club_id": null,
+    "start_year": 2008,
+    "end_year": 2012
+   },
+   {
+    "club_name": "Chelsea",
+    "club_id": "chelsea",
+    "start_year": 2012,
+    "end_year": 2014
+   },
+   {
+    "club_name": "Wolfsburg",
+    "club_id": null,
+    "start_year": 2014,
+    "end_year": 2015
+   },
+   {
+    "club_name": "Manchester City",
+    "club_id": "manchester-city",
+    "start_year": 2015,
+    "end_year": 2025
+   },
+   {
+    "club_name": "Napoli",
+    "club_id": "napoli",
+    "start_year": 2025,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "harry-kane",
+  "name": "Harry Kane",
+  "full_name": "Harry Edward Kane",
+  "nationality_id": "england",
+  "position": "ST",
+  "current_club_id": "bayern-munich",
+  "is_retired": false,
+  "playing_style": "Complete striker combining clinical finishing with deep link-up play and a wide range of passing.",
+  "bio": "Tottenham Hotspur's all-time record goalscorer before moving to Bayern Munich in 2023; England's all-time leading international goalscorer.",
+  "birth_date": "1993-07-28",
+  "career": [
+   {
+    "club_name": "Tottenham Hotspur",
+    "club_id": "tottenham-hotspur",
+    "start_year": 2011,
+    "end_year": 2023
+   },
+   {
+    "club_name": "Bayern Munich",
+    "club_id": "bayern-munich",
+    "start_year": 2023,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "lamine-yamal",
+  "name": "Lamine Yamal",
+  "full_name": "Lamine Yamal Nasraoui Ebana",
+  "nationality_id": "spain",
+  "position": "RW",
+  "current_club_id": "barcelona",
+  "is_retired": false,
+  "playing_style": "Technical right-footed winger who cuts inside from the right, in the mould of a classic inverted winger.",
+  "bio": "Came through La Masía to debut for Barcelona's first team in 2023 at 15, and was a breakout star of Spain's Euro 2024 title win.",
+  "birth_date": "2007-07-13",
+  "career": [
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2023,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "diego-maradona",
+  "name": "Diego Maradona",
+  "full_name": "Diego Armando Maradona",
+  "nationality_id": "argentina",
+  "position": "AM",
+  "current_club_id": null,
+  "is_retired": true,
+  "playing_style": "Iconic dribbler with extraordinary close control and vision, capable of single-handedly deciding matches.",
+  "bio": "Captained Argentina to the 1986 World Cup title, scoring the 'Goal of the Century' against England in the quarter-final; starred for Napoli in Serie A.",
+  "birth_date": "1960-10-30",
+  "death_date": "2020-11-25",
+  "career": [
+   {
+    "club_name": "Argentinos Juniors",
+    "club_id": null,
+    "start_year": 1976,
+    "end_year": 1981
+   },
+   {
+    "club_name": "Boca Juniors",
+    "club_id": "boca-juniors",
+    "start_year": 1981,
+    "end_year": 1982
+   },
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 1982,
+    "end_year": 1984
+   },
+   {
+    "club_name": "Napoli",
+    "club_id": "napoli",
+    "start_year": 1984,
+    "end_year": 1991
+   },
+   {
+    "club_name": "Sevilla",
+    "club_id": "sevilla",
+    "start_year": 1992,
+    "end_year": 1993
+   },
+   {
+    "club_name": "Boca Juniors",
+    "club_id": "boca-juniors",
+    "start_year": 1995,
+    "end_year": 1997
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "johan-cruyff",
+  "name": "Johan Cruyff",
+  "full_name": "Hendrik Johannes Cruijff",
+  "nationality_id": "netherlands",
+  "position": "CF",
+  "current_club_id": null,
+  "is_retired": true,
+  "playing_style": "Pioneer of Total Football, combining intelligent movement across the pitch with technical elegance.",
+  "bio": "Led Ajax and the Netherlands' Total Football sides of the early 1970s, later returning to manage Barcelona's 'Dream Team' of the early 1990s.",
+  "birth_date": "1947-04-25",
+  "death_date": "2016-03-24",
+  "career": [
+   {
+    "club_name": "Ajax",
+    "club_id": "ajax",
+    "start_year": 1964,
+    "end_year": 1973
+   },
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 1973,
+    "end_year": 1978
+   },
+   {
+    "club_name": "Ajax",
+    "club_id": "ajax",
+    "start_year": 1981,
+    "end_year": 1983
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "luka-modric",
+  "name": "Luka Modrić",
+  "full_name": "Luka Modrić",
+  "nationality_id": "croatia",
+  "position": "CM",
+  "birth_date": "1985-09-09",
+  "current_club_id": "ac-milan",
+  "playing_style": "A metronomic central midfielder who dictates tempo with elite passing and press resistance.",
+  "bio": "Won the 2018 Ballon d'Or after leading Croatia to the World Cup final, and won six Champions League titles with Real Madrid (2014, 2016, 2017, 2018, 2022, 2024) before moving to AC Milan.",
+  "career": [
+   {
+    "club_name": "Dinamo Zagreb",
+    "club_id": null,
+    "start_year": 2003,
+    "end_year": 2008
+   },
+   {
+    "club_name": "Tottenham Hotspur",
+    "club_id": "tottenham-hotspur",
+    "start_year": 2008,
+    "end_year": 2012
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 2012,
+    "end_year": 2025
+   },
+   {
+    "club_name": "AC Milan",
+    "club_id": "ac-milan",
+    "start_year": 2025,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "robert-lewandowski",
+  "name": "Robert Lewandowski",
+  "full_name": "Robert Lewandowski",
+  "nationality_id": "poland",
+  "position": "ST",
+  "birth_date": "1988-08-21",
+  "current_club_id": null,
+  "playing_style": "A complete centre-forward with clinical finishing, strong hold-up play and movement in the box.",
+  "bio": "Poland's all-time leading scorer. He scored 41 Bundesliga goals for Bayern Munich in 2020-21, breaking Gerd Müller's long-standing single-season record.",
+  "career": [
+   {
+    "club_name": "Borussia Dortmund",
+    "club_id": "borussia-dortmund",
+    "start_year": 2010,
+    "end_year": 2014
+   },
+   {
+    "club_name": "Bayern Munich",
+    "club_id": "bayern-munich",
+    "start_year": 2014,
+    "end_year": 2022
+   },
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2022,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "neymar",
+  "name": "Neymar",
+  "full_name": "Neymar da Silva Santos Júnior",
+  "nationality_id": "brazil",
+  "position": "LW",
+  "birth_date": "1992-02-05",
+  "current_club_id": null,
+  "playing_style": "A flamboyant, creative forward with outstanding dribbling and an eye for the final pass.",
+  "bio": "Rose through Santos, joined Barcelona in 2013 and moved to PSG in 2017 in a world-record transfer. He is Brazil's all-time record goalscorer.",
+  "career": [
+   {
+    "club_name": "Santos",
+    "club_id": null,
+    "start_year": 2009,
+    "end_year": 2013
+   },
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2013,
+    "end_year": 2017
+   },
+   {
+    "club_name": "Paris Saint-Germain",
+    "club_id": "paris-saint-germain",
+    "start_year": 2017,
+    "end_year": 2023
+   },
+   {
+    "club_name": "Al Hilal",
+    "club_id": "al-hilal",
+    "start_year": 2023,
+    "end_year": 2025
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "sunil-chhetri",
+  "name": "Sunil Chhetri",
+  "full_name": "Sunil Chhetri",
+  "nationality_id": "india",
+  "position": "ST",
+  "birth_date": "1984-08-03",
+  "current_club_id": "bengaluru-fc",
+  "playing_style": "An intelligent poacher with sharp movement and excellent finishing; a leader by example.",
+  "bio": "India's all-time leading international scorer and captain for over a decade, and one of the highest international goalscorers in the history of the men's game. He has been the face of Bengaluru FC since 2013.",
+  "career": [
+   {
+    "club_name": "Mohun Bagan",
+    "club_id": "mohun-bagan-super-giant",
+    "start_year": 2002,
+    "end_year": 2005
+   },
+   {
+    "club_name": "Bengaluru FC",
+    "club_id": "bengaluru-fc",
+    "start_year": 2013,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "virgil-van-dijk",
+  "name": "Virgil van Dijk",
+  "full_name": "Virgil van Dijk",
+  "nationality_id": "netherlands",
+  "position": "CB",
+  "birth_date": "1991-07-08",
+  "current_club_id": "liverpool",
+  "playing_style": "A commanding centre-back with outstanding aerial ability, recovery pace and long-range passing.",
+  "bio": "Joined Liverpool from Southampton in January 2018 and captained them to the 2024-25 Premier League title. He is regarded as one of the best defenders of his generation.",
+  "career": [
+   {
+    "club_name": "Southampton",
+    "club_id": null,
+    "start_year": 2015,
+    "end_year": 2018
+   },
+   {
+    "club_name": "Liverpool",
+    "club_id": "liverpool",
+    "start_year": 2018,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bukayo-saka",
+  "name": "Bukayo Saka",
+  "full_name": "Bukayo Ayoyinka Temidayo Saka",
+  "nationality_id": "england",
+  "position": "RW",
+  "birth_date": "2001-09-05",
+  "current_club_id": "arsenal",
+  "playing_style": "A right winger who combines direct dribbling, tireless pressing and accurate crossing and finishing.",
+  "bio": "An Arsenal academy graduate who has become a mainstay for club and country, reaching the finals of Euro 2020 and Euro 2024 with England.",
+  "career": [
+   {
+    "club_name": "Arsenal",
+    "club_id": "arsenal",
+    "start_year": 2018,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "phil-foden",
+  "name": "Phil Foden",
+  "full_name": "Philip Walter Foden",
+  "nationality_id": "england",
+  "position": "AM",
+  "birth_date": "2000-05-28",
+  "current_club_id": "manchester-city",
+  "playing_style": "A technically gifted attacking midfielder who thrives in tight spaces between the lines.",
+  "bio": "A Manchester City academy product who was named Premier League Player of the Season for 2023-24.",
+  "career": [
+   {
+    "club_name": "Manchester City",
+    "club_id": "manchester-city",
+    "start_year": 2017,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "rodri",
+  "name": "Rodri",
+  "full_name": "Rodrigo Hernández Cascante",
+  "nationality_id": "spain",
+  "position": "DM",
+  "birth_date": "1996-06-22",
+  "current_club_id": "manchester-city",
+  "playing_style": "A positionally perfect holding midfielder who dictates tempo and shields the defence.",
+  "bio": "Won the 2024 Ballon d'Or after a season in which he anchored both Manchester City and Spain's Euro 2024 title win, where he was named player of the tournament.",
+  "career": [
+   {
+    "club_name": "Atlético Madrid",
+    "club_id": "atletico-madrid",
+    "start_year": 2018,
+    "end_year": 2019
+   },
+   {
+    "club_name": "Manchester City",
+    "club_id": "manchester-city",
+    "start_year": 2019,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "florian-wirtz",
+  "name": "Florian Wirtz",
+  "full_name": "Florian Wirtz",
+  "nationality_id": "germany",
+  "position": "AM",
+  "birth_date": "2003-05-03",
+  "current_club_id": "liverpool",
+  "playing_style": "A creative playmaker with excellent close control, vision and a knack for late runs into the box.",
+  "bio": "Starred in Bayer Leverkusen's unbeaten 2023-24 Bundesliga title-winning side before joining Liverpool in 2025.",
+  "career": [
+   {
+    "club_name": "Bayer Leverkusen",
+    "club_id": "bayer-leverkusen",
+    "start_year": 2020,
+    "end_year": 2025
+   },
+   {
+    "club_name": "Liverpool",
+    "club_id": "liverpool",
+    "start_year": 2025,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "pedri",
+  "name": "Pedri",
+  "full_name": "Pedro González López",
+  "nationality_id": "spain",
+  "position": "CM",
+  "birth_date": "2002-11-25",
+  "current_club_id": "barcelona",
+  "playing_style": "A cerebral midfielder who combines close control, pressing and an uncanny sense of space.",
+  "bio": "Joined Barcelona from Las Palmas in 2020 and was named best young player of Euro 2020.",
+  "career": [
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2020,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "alisson-becker",
+  "name": "Alisson Becker",
+  "full_name": "Alisson Ramses Becker",
+  "nationality_id": "brazil",
+  "position": "GK",
+  "birth_date": "1992-10-02",
+  "current_club_id": "liverpool",
+  "playing_style": "A complete modern goalkeeper: excellent shot-stopper, commanding in the area and comfortable with the ball at his feet.",
+  "bio": "Joined Liverpool from AS Roma in 2018 and won the Premier League and Champions League with the club.",
+  "career": [
+   {
+    "club_name": "Roma",
+    "club_id": "as-roma",
+    "start_year": 2016,
+    "end_year": 2018
+   },
+   {
+    "club_name": "Liverpool",
+    "club_id": "liverpool",
+    "start_year": 2018,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "manuel-neuer",
+  "name": "Manuel Neuer",
+  "full_name": "Manuel Peter Neuer",
+  "nationality_id": "germany",
+  "position": "GK",
+  "birth_date": "1986-03-27",
+  "current_club_id": "bayern-munich",
+  "playing_style": "The archetypal sweeper-keeper: sweeping behind a high line and acting as an extra outfield passer.",
+  "bio": "Won the 2014 World Cup with Germany and has been Bayern Munich's number one since 2011, helping redefine what a modern goalkeeper does.",
+  "career": [
+   {
+    "club_name": "Bayern Munich",
+    "club_id": "bayern-munich",
+    "start_year": 2011,
+    "end_year": null
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "pele",
+  "name": "Pelé",
+  "full_name": "Edson Arantes do Nascimento",
+  "nationality_id": "brazil",
+  "position": "SS",
+  "birth_date": "1940-10-23",
+  "death_date": "2022-12-29",
+  "is_retired": true,
+  "playing_style": "A complete forward combining pace, power, vision and finishing; the first global football superstar.",
+  "bio": "The only player to win three World Cups (1958, 1962, 1970). He starred for Santos for most of his career before a spell at the New York Cosmos.",
+  "career": [
+   {
+    "club_name": "Santos",
+    "club_id": null,
+    "start_year": 1956,
+    "end_year": 1974
+   },
+   {
+    "club_name": "New York Cosmos",
+    "club_id": null,
+    "start_year": 1975,
+    "end_year": 1977
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "zinedine-zidane",
+  "name": "Zinedine Zidane",
+  "full_name": "Zinedine Yazid Zidane",
+  "nationality_id": "france",
+  "position": "AM",
+  "birth_date": "1972-06-23",
+  "is_retired": true,
+  "playing_style": "An elegant playmaker with sublime first touch, balance and vision.",
+  "bio": "Scored twice in the 1998 World Cup final, won Euro 2000 and the 1998 Ballon d'Or. As Real Madrid manager he won three consecutive Champions Leagues (2016-2018).",
+  "career": [
+   {
+    "club_name": "Cannes",
+    "club_id": null,
+    "start_year": 1989,
+    "end_year": 1992
+   },
+   {
+    "club_name": "Bordeaux",
+    "club_id": null,
+    "start_year": 1992,
+    "end_year": 1996
+   },
+   {
+    "club_name": "Juventus",
+    "club_id": "juventus",
+    "start_year": 1996,
+    "end_year": 2001
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 2001,
+    "end_year": 2006
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ronaldinho",
+  "name": "Ronaldinho",
+  "full_name": "Ronaldo de Assis Moreira",
+  "nationality_id": "brazil",
+  "position": "AM",
+  "birth_date": "1980-03-21",
+  "is_retired": true,
+  "playing_style": "A joyful, improvisational dribbler and passer who made football look like play.",
+  "bio": "Won the 2002 World Cup with Brazil and the 2005 Ballon d'Or while at Barcelona, where he starred from 2003 to 2008.",
+  "career": [
+   {
+    "club_name": "Grêmio",
+    "club_id": null,
+    "start_year": 1998,
+    "end_year": 2001
+   },
+   {
+    "club_name": "Paris Saint-Germain",
+    "club_id": "paris-saint-germain",
+    "start_year": 2001,
+    "end_year": 2003
+   },
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2003,
+    "end_year": 2008
+   },
+   {
+    "club_name": "AC Milan",
+    "club_id": "ac-milan",
+    "start_year": 2008,
+    "end_year": 2011
+   },
+   {
+    "club_name": "Flamengo",
+    "club_id": "flamengo",
+    "start_year": 2011,
+    "end_year": 2012
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "thierry-henry",
+  "name": "Thierry Henry",
+  "full_name": "Thierry Daniel Henry",
+  "nationality_id": "france",
+  "position": "ST",
+  "birth_date": "1977-08-17",
+  "is_retired": true,
+  "playing_style": "A devastating forward with explosive pace, close control and calm finishing from wide left positions.",
+  "bio": "Arsenal's all-time record goalscorer, a member of the 2003-04 Invincibles, and a World Cup (1998) and Euro (2000) winner with France.",
+  "career": [
+   {
+    "club_name": "Monaco",
+    "club_id": null,
+    "start_year": 1994,
+    "end_year": 1999
+   },
+   {
+    "club_name": "Juventus",
+    "club_id": "juventus",
+    "start_year": 1999,
+    "end_year": 1999
+   },
+   {
+    "club_name": "Arsenal",
+    "club_id": "arsenal",
+    "start_year": 1999,
+    "end_year": 2007
+   },
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2007,
+    "end_year": 2010
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "andres-iniesta",
+  "name": "Andrés Iniesta",
+  "full_name": "Andrés Iniesta Luján",
+  "nationality_id": "spain",
+  "position": "CM",
+  "birth_date": "1984-05-11",
+  "is_retired": true,
+  "playing_style": "A graceful midfielder with sublime balance and an ability to glide past pressure.",
+  "bio": "Scored the winning goal in the 2010 World Cup final and was the heartbeat of Barcelona's midfield for over a decade.",
+  "career": [
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 2002,
+    "end_year": 2018
+   },
+   {
+    "club_name": "Vissel Kobe",
+    "club_id": null,
+    "start_year": 2018,
+    "end_year": 2023
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "xavi",
+  "name": "Xavi",
+  "full_name": "Xavier Hernández Creus",
+  "nationality_id": "spain",
+  "position": "CM",
+  "birth_date": "1980-01-25",
+  "is_retired": true,
+  "playing_style": "The ultimate metronome of positional play, always scanning and recycling possession.",
+  "bio": "The architect of Barcelona and Spain's midfield during their golden era (2008-2012), later managing Barcelona from 2021 to 2024.",
+  "career": [
+   {
+    "club_name": "Barcelona",
+    "club_id": "barcelona",
+    "start_year": 1998,
+    "end_year": 2015
+   },
+   {
+    "club_name": "Al Sadd",
+    "club_id": null,
+    "start_year": 2015,
+    "end_year": 2019
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "gianluigi-buffon",
+  "name": "Gianluigi Buffon",
+  "full_name": "Gianluigi Buffon",
+  "nationality_id": "italy",
+  "position": "GK",
+  "birth_date": "1978-01-28",
+  "is_retired": true,
+  "playing_style": "A commanding goalkeeper with remarkable longevity and reflexes.",
+  "bio": "Won the 2006 World Cup with Italy and spent most of his career at Juventus (2001-2018, 2019-2021), retiring in 2023.",
+  "career": [
+   {
+    "club_name": "Parma",
+    "club_id": null,
+    "start_year": 1995,
+    "end_year": 2001
+   },
+   {
+    "club_name": "Juventus",
+    "club_id": "juventus",
+    "start_year": 2001,
+    "end_year": 2018
+   },
+   {
+    "club_name": "Paris Saint-Germain",
+    "club_id": "paris-saint-germain",
+    "start_year": 2018,
+    "end_year": 2019
+   },
+   {
+    "club_name": "Juventus",
+    "club_id": "juventus",
+    "start_year": 2019,
+    "end_year": 2021
+   },
+   {
+    "club_name": "Parma",
+    "club_id": null,
+    "start_year": 2021,
+    "end_year": 2023
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "paolo-maldini",
+  "name": "Paolo Maldini",
+  "full_name": "Paolo Cesare Maldini",
+  "nationality_id": "italy",
+  "position": "CB",
+  "birth_date": "1968-06-26",
+  "is_retired": true,
+  "playing_style": "An elegant, composed defender who read the game superbly and defended with timing rather than force.",
+  "bio": "Spent his entire senior career at AC Milan (1985-2009), winning five European Cups, and is regarded as one of the greatest defenders in history.",
+  "career": [
+   {
+    "club_name": "AC Milan",
+    "club_id": "ac-milan",
+    "start_year": 1985,
+    "end_year": 2009
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "franz-beckenbauer",
+  "name": "Franz Beckenbauer",
+  "full_name": "Franz Anton Beckenbauer",
+  "nationality_id": "germany",
+  "position": "CB",
+  "birth_date": "1945-09-11",
+  "death_date": "2024-01-07",
+  "is_retired": true,
+  "playing_style": "The pioneering attacking sweeper (libero): a defender who started attacks from deep with elegance.",
+  "bio": "Captained West Germany to the 1974 World Cup and later managed them to the 1990 title, one of only three men to win the tournament as both player and manager.",
+  "career": [
+   {
+    "club_name": "Bayern Munich",
+    "club_id": "bayern-munich",
+    "start_year": 1964,
+    "end_year": 1977
+   },
+   {
+    "club_name": "New York Cosmos",
+    "club_id": null,
+    "start_year": 1977,
+    "end_year": 1980
+   },
+   {
+    "club_name": "Hamburg",
+    "club_id": null,
+    "start_year": 1980,
+    "end_year": 1982
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "michel-platini",
+  "name": "Michel Platini",
+  "full_name": "Michel François Platini",
+  "nationality_id": "france",
+  "position": "AM",
+  "birth_date": "1955-06-21",
+  "is_retired": true,
+  "playing_style": "A technically superb playmaker and free-kick specialist with an elegant eye for goal.",
+  "bio": "Won three consecutive Ballons d'Or (1983-85) and led France to Euro 1984, scoring nine goals in the tournament.",
+  "career": [
+   {
+    "club_name": "Nancy",
+    "club_id": null,
+    "start_year": 1972,
+    "end_year": 1979
+   },
+   {
+    "club_name": "Saint-Étienne",
+    "club_id": null,
+    "start_year": 1979,
+    "end_year": 1982
+   },
+   {
+    "club_name": "Juventus",
+    "club_id": "juventus",
+    "start_year": 1982,
+    "end_year": 1987
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "alfredo-di-stefano",
+  "name": "Alfredo Di Stéfano",
+  "full_name": "Alfredo Stéfano Di Stéfano Laulhé",
+  "nationality_id": "argentina",
+  "position": "ST",
+  "birth_date": "1926-07-04",
+  "death_date": "2014-07-07",
+  "is_retired": true,
+  "playing_style": "A total forward who attacked, defended and orchestrated play across the pitch decades before 'Total Football'.",
+  "bio": "Led Real Madrid to the first five European Cups (1956-1960), scoring in every final.",
+  "career": [
+   {
+    "club_name": "River Plate",
+    "club_id": "river-plate",
+    "start_year": 1945,
+    "end_year": 1949
+   },
+   {
+    "club_name": "Millonarios",
+    "club_id": null,
+    "start_year": 1949,
+    "end_year": 1953
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 1953,
+    "end_year": 1964
+   },
+   {
+    "club_name": "Espanyol",
+    "club_id": null,
+    "start_year": 1964,
+    "end_year": 1966
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ferenc-puskas",
+  "name": "Ferenc Puskás",
+  "full_name": "Ferenc Puskás",
+  "nationality_id": "hungary",
+  "position": "ST",
+  "birth_date": "1927-04-01",
+  "death_date": "2006-11-17",
+  "is_retired": true,
+  "playing_style": "A left-footed goalscorer of remarkable power and precision.",
+  "bio": "Captain of Hungary's 'Golden Team' of the early 1950s and a prolific scorer for Real Madrid. FIFA's annual Puskás Award for the best goal is named after him.",
+  "career": [
+   {
+    "club_name": "Budapest Honvéd",
+    "club_id": null,
+    "start_year": 1943,
+    "end_year": 1956
+   },
+   {
+    "club_name": "Real Madrid",
+    "club_id": "real-madrid",
+    "start_year": 1958,
+    "end_year": 1966
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "lev-yashin",
+  "name": "Lev Yashin",
+  "full_name": "Lev Ivanovich Yashin",
+  "nationality_id": "russia",
+  "position": "GK",
+  "birth_date": "1929-10-22",
+  "death_date": "1990-03-20",
+  "is_retired": true,
+  "playing_style": "A commanding goalkeeper who pioneered the role of organiser and sweeper-keeper.",
+  "bio": "The only goalkeeper to win the Ballon d'Or (1963), nicknamed 'the Black Spider' for his all-black kit.",
+  "career": [
+   {
+    "club_name": "Dynamo Moscow",
+    "club_id": null,
+    "start_year": 1949,
+    "end_year": 1971
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bobby-charlton",
+  "name": "Bobby Charlton",
+  "full_name": "Robert Charlton",
+  "nationality_id": "england",
+  "position": "CM",
+  "birth_date": "1937-10-11",
+  "death_date": "2023-10-21",
+  "is_retired": true,
+  "playing_style": "A graceful midfielder famed for powerful long-range shooting.",
+  "bio": "Survived the 1958 Munich air disaster, then won the 1966 World Cup with England and the 1968 European Cup with Manchester United.",
+  "career": [
+   {
+    "club_name": "Manchester United",
+    "club_id": "manchester-united",
+    "start_year": 1956,
+    "end_year": 1973
+   },
+   {
+    "club_name": "Preston North End",
+    "club_id": null,
+    "start_year": 1974,
+    "end_year": 1975
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bhaichung-bhutia",
+  "name": "Bhaichung Bhutia",
+  "full_name": "Bhaichung Bhutia",
+  "nationality_id": "india",
+  "position": "ST",
+  "birth_date": "1976-12-15",
+  "is_retired": true,
+  "playing_style": "A sharp, quick forward with a poacher's instinct, known as 'the Sikkimese Sniper'.",
+  "bio": "Former India captain and one of the first Indian footballers to play professionally in Europe (Bury, 1999). He helped establish the modern profile of Indian football.",
+  "career": [
+   {
+    "club_name": "East Bengal",
+    "club_id": "east-bengal",
+    "start_year": 1993,
+    "end_year": 1995
+   },
+   {
+    "club_name": "Bury",
+    "club_id": null,
+    "start_year": 1999,
+    "end_year": 2002
+   }
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

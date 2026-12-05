@@ -1,0 +1,839 @@
+[
+ {
+  "id": "what-is-football",
+  "title": "What is football?",
+  "summary": "The idea of the game before any rules or tactics.",
+  "body_markdown": "Football (called **soccer** in some countries) is a team sport where two sides of eleven players each try to score more goals than the opponent.\n\nA goal is scored when the whole ball crosses the goal line between the posts and under the crossbar. Players can use any part of their body **except their hands and arms**. The exception is the **goalkeeper**, who may use their hands inside their own penalty area.\n\n## Why it is so popular\n- The rules are simple enough to play with a ball and two bags for goalposts.\n- Goals are rare, so every attack has tension.\n- It is played in almost every country, from village pitches to 80,000-seat stadiums.\n\n## The shape of a match\nA standard match lasts **90 minutes**, in two halves of 45, plus time added by the referee for stoppages.",
+  "quiz": [
+   {
+    "question": "Who is allowed to use their hands during open play?",
+    "options": [
+     "Any defender",
+     "Only the goalkeeper, inside their own penalty area",
+     "Any player near the touchline"
+    ],
+    "answer": 1,
+    "explanation": "Only the goalkeeper may handle the ball, and only inside their own penalty area."
+   }
+  ],
+  "related_glossary_ids": [
+   "clean-sheet"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "the-pitch",
+  "title": "The pitch and its markings",
+  "summary": "Every line on the pitch has a purpose.",
+  "body_markdown": "A football pitch is a rectangle of grass (or artificial turf) marked with white lines.\n\n- **Touchlines** run along the long sides; **goal lines** run along the short sides.\n- The **halfway line** splits the pitch into two halves, with the **centre circle** (9.15 m radius) around the **centre spot** used for kick-offs.\n- The **penalty area** (the \"18-yard box\", 16.5 m) is where the goalkeeper can handle the ball and where defensive fouls give a **penalty**.\n- The smaller **goal area** (the \"six-yard box\", 5.5 m) is used for goal kicks.\n- The **penalty spot** is 11 m from the goal line.\n- The **goals** are 7.32 m wide and 2.44 m high.\n\nPitch size is not fixed: in professional football it is typically 100-110 m long and 64-75 m wide for international matches.",
+  "quiz": [
+   {
+    "question": "How far is the penalty spot from the goal line?",
+    "options": [
+     "6 yards",
+     "12 yards (11 m)",
+     "18 yards"
+    ],
+    "answer": 1,
+    "explanation": "The penalty spot is 12 yards (11 metres) from the goal line."
+   }
+  ],
+  "related_glossary_ids": [
+   "penalty"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "how-a-match-works",
+  "title": "How a match works",
+  "summary": "Kick-off, halves, stoppage time, and substitutions.",
+  "body_markdown": "## Starting\nThe match starts with a **kick-off** from the centre spot. The team that wins a coin toss chooses which end to attack or to take the kick-off. After a goal, the team that conceded kicks off again.\n\n## Time\nTwo halves of **45 minutes** with a break of up to 15 minutes. The referee adds **stoppage time** (also called added time or injury time) at the end of each half to make up for time lost to injuries, substitutions, goal celebrations and time-wasting.\n\n## Teams and substitutions\nEach team fields **eleven players**. A match cannot continue if a team has fewer than seven. Most competitions allow **five substitutions** per team, made in at most three windows (plus half-time).\n\n## Restarts\nWhen the ball leaves the pitch, play restarts with a throw-in, goal kick or corner kick, depending on which team touched it last and where it went out.",
+  "quiz": [
+   {
+    "question": "Who decides how much stoppage time to add?",
+    "options": [
+     "The team captains",
+     "The referee",
+     "The scoreboard"
+    ],
+    "answer": 1,
+    "explanation": "The referee decides, and the fourth official shows the minimum added time on a board."
+   }
+  ],
+  "related_glossary_ids": [
+   "stoppage-time"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "winning-drawing-losing",
+  "title": "Winning, drawing and losing",
+  "summary": "How results work in leagues versus knockout cups.",
+  "body_markdown": "## In a league\nEach team plays every other team (usually twice, home and away). A **win earns 3 points, a draw 1, a loss 0**. At the end of the season, the team with the most points wins.\n\n## In a knockout cup\nSomeone has to go through, so a drawn match goes to **extra time** (two 15-minute periods), and if still level, a **penalty shoot-out**: each team takes five penalties alternately; the higher scorer wins, and if still level it goes to sudden death.\n\n## Two-leg ties and the away-goals rule\nSome competitions use two-leg ties decided on aggregate goals. UEFA abolished the away-goals rule in 2021, so level aggregate scores now go straight to extra time.",
+  "quiz": [
+   {
+    "question": "How many points does a draw earn in a league?",
+    "options": [
+     "0",
+     "1",
+     "2"
+    ],
+    "answer": 1,
+    "explanation": "A draw earns one point for each team; a win earns three."
+   },
+   {
+    "question": "What decides a drawn knockout match after extra time?",
+    "options": [
+     "A coin toss",
+     "A penalty shoot-out",
+     "The team with more corners"
+    ],
+    "answer": 1,
+    "explanation": "A penalty shoot-out decides it."
+   }
+  ],
+  "related_glossary_ids": [
+   "penalty",
+   "aggregate"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "positions-overview",
+  "title": "Positions on the pitch",
+  "summary": "Goalkeepers, defenders, midfielders and attackers, explained on an interactive pitch.",
+  "body_markdown": "Every team is built from four broad groups:\n\n- **Goalkeeper**: the last line of defence and the only player allowed to use their hands (in the box).\n- **Defenders** (centre-backs, full-backs, wing-backs): protect the goal and start attacks from the back.\n- **Midfielders** (defensive, central, attacking): link defence and attack and control the rhythm of play.\n- **Attackers** (wingers, second strikers, centre-forwards): create and score goals.\n\nUse the interactive pitch to explore each role in detail: where it plays, what it does with and without the ball, and who plays it best.",
+  "interactive_component": "PositionsPitch",
+  "related_glossary_ids": [
+   "box-to-box",
+   "trequartista"
+  ],
+  "track": "newcomer",
+  "quiz": [],
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ball-and-equipment",
+  "title": "The ball and equipment",
+  "summary": "What players wear and what they play with.",
+  "body_markdown": "## The ball\nA match ball (size 5) has a circumference of 68 to 70 cm and weighs 410 to 450 g at the start of the match.\n\n## What players must wear\n- A **shirt** and **shorts**\n- **Socks**\n- **Shin pads** (compulsory, and must be covered by the socks)\n- **Football boots**\n\nGoalkeepers wear a kit that distinguishes them from their teammates, the opposition and the officials. **Jewellery** is not permitted.\n\n## Technology\nModern match balls may contain sensors for **semi-automated offside technology**, used at the 2022 World Cup and in many top leagues, and **goal-line technology** confirms whether the ball fully crossed the line.",
+  "quiz": [
+   {
+    "question": "Which equipment is compulsory?",
+    "options": [
+     "Gloves",
+     "Shin pads",
+     "Helmets"
+    ],
+    "answer": 1,
+    "explanation": "Shin pads are compulsory for all outfield players and goalkeepers."
+   }
+  ],
+  "related_glossary_ids": [
+   "var"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "the-officials",
+  "title": "The referee and match officials",
+  "summary": "Who is on the pitch and what each person does.",
+  "body_markdown": "- **The referee** has full authority on the pitch and applies the Laws of the Game; their decisions on the match are final.\n- **Two assistant referees** (linesmen) patrol the touchlines, signalling offside, throw-ins and corners.\n- **The fourth official** manages the technical areas, substitutions and added-time board.\n- **The VAR team** sits in a video room and can advise the referee on clear errors in four categories: goals, penalties, direct red cards and mistaken identity.\n\nThe referee uses **cards** (yellow for a caution, red for a sending-off) and a **whistle** to control the game.",
+  "quiz": [
+   {
+    "question": "Who can recommend a video review?",
+    "options": [
+     "The video assistant referee (VAR)",
+     "The coach",
+     "The goalkeeper"
+    ],
+    "answer": 0,
+    "explanation": "The VAR can recommend a review to the referee; coaches cannot request one in most competitions."
+   }
+  ],
+  "related_glossary_ids": [
+   "var"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "a-season-explained",
+  "title": "A football season explained",
+  "summary": "Leagues, cups, European football and international breaks.",
+  "body_markdown": "Most European clubs play across several competitions in the same season, which runs roughly **August to May**:\n\n1. **A domestic league** (e.g. the Premier League): a long, points-based marathon.\n2. **A domestic cup** (e.g. the FA Cup): a knockout tournament open to teams from many levels.\n3. **European competition** (Champions League, Europa League or Conference League), for clubs that qualified via league position.\n\nIn between, there are **international breaks** when players leave their clubs to play for their countries, and **transfer windows** (summer and January in most leagues) when clubs can buy and sell players.",
+  "quiz": [
+   {
+    "question": "What is a transfer window?",
+    "options": [
+     "A time when clubs can register new players",
+     "A type of stadium door",
+     "A break between halves"
+    ],
+    "answer": 0,
+    "explanation": "It is a fixed period in which clubs may sign players."
+   }
+  ],
+  "related_glossary_ids": [
+   "transfer-window"
+  ],
+  "track": "newcomer",
+  "legacy_level": 1,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "offside",
+  "title": "Offside",
+  "summary": "The rule that trips up most beginners, with an interactive simulator.",
+  "body_markdown": "A player is in an **offside position** if, at the moment the ball is played to them by a teammate, **any part of their head, body or legs** is nearer to the opponents' goal line than **both the ball and the second-last opponent**. The goalkeeper counts as an opponent, which is why it is usually the last outfield defender who sets the line.\n\n## Key points\n- Being **level** with the second-last opponent is **not** offside.\n- Arms and hands do not count when judging position.\n- You cannot be offside in **your own half**.\n- You cannot be offside directly from a **goal kick, throw-in or corner kick**.\n- Being in an offside position is not an offence in itself. It is only penalised if you become **involved in active play** (receiving the ball, interfering with an opponent, or gaining an advantage).\n\n## Why does it exist?\nWithout it, attackers could simply wait next to the goal for long passes. The rule forces them to stay in the game.",
+  "interactive_component": "OffsideSimulator",
+  "quiz": [
+   {
+    "question": "A striker is exactly level with the last defender when the ball is played. Is this offside?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explanation": "Being level is not offside; the attacker must be nearer the goal line."
+   },
+   {
+    "question": "Can a player be offside from a throw-in?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explanation": "There is no offside offence directly from a throw-in, goal kick or corner."
+   },
+   {
+    "question": "Does the position of a player's arm count?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explanation": "Arms and hands are not considered when judging offside position."
+   }
+  ],
+  "related_glossary_ids": [
+   "offside",
+   "var"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "fouls-and-cards",
+  "title": "Fouls, yellow cards and red cards",
+  "summary": "What counts as a foul and how referees escalate punishment.",
+  "body_markdown": "A **foul** is an unfair challenge on an opponent that the referee judges to be careless, reckless or using excessive force.\n\n| Level | Consequence |\n|---|---|\n| Careless | Free kick |\n| Reckless | Free kick + **yellow card** (caution) |\n| Excessive force | Free kick + **red card** (sending-off) |\n\n## Typical yellow-card offences\nReckless tackles, time-wasting, dissent, unsporting behaviour, and stopping a promising attack.\n\n## Straight red-card offences\nSerious foul play, violent conduct, spitting, denying an obvious goal-scoring opportunity by handball or foul, and offensive or abusive language.\n\nA **second yellow card** in the same match is a red card. A sent-off player cannot be replaced, so the team plays with ten.",
+  "quiz": [
+   {
+    "question": "What happens after a second yellow card in the same match?",
+    "options": [
+     "Nothing",
+     "A red card and the player is sent off",
+     "A penalty"
+    ],
+    "answer": 1,
+    "explanation": "Two yellow cards equal a red card."
+   }
+  ],
+  "related_glossary_ids": [
+   "advantage"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "handball",
+  "title": "Handball",
+  "summary": "When touching the ball with the hand or arm is (and is not) an offence.",
+  "body_markdown": "Handball is **not** simply the ball touching a hand. It is an offence when:\n\n- A player **deliberately** touches the ball with their hand or arm.\n- A player's hand or arm makes their body **unnaturally bigger** and the ball hits it.\n- A player scores with their hand or arm, even **accidentally**.\n- A player gains control after the ball touched their hand/arm and then scores or creates a chance.\n\nFor handball purposes, the **upper limit of the arm** is the bottom of the armpit. Contact with the ball is judged by whether the arm position is a **natural silhouette** for the movement.\n\nA handball by a defender in their own penalty area leads to a **penalty**.",
+  "quiz": [
+   {
+    "question": "A player accidentally scores with their hand. Is the goal valid?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explanation": "An accidental handball that results directly in a goal disallows it."
+   }
+  ],
+  "related_glossary_ids": [
+   "penalty"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "free-kicks",
+  "title": "Free kicks",
+  "summary": "Direct and indirect free kicks and walls.",
+  "body_markdown": "After most fouls, the fouled team gets a **free kick**, taken from where the foul happened.\n\n## Direct vs indirect\n- A **direct** free kick can be scored from straight away.\n- An **indirect** free kick must touch another player before a goal can count (the referee raises an arm to signal it).\n\n## The wall\nDefenders can form a **wall** at least **9.15 m (10 yards)** from the ball. For a free kick close to their own goal, defenders may stand on their own goal line between the posts.\n\n## Direct free kick offences\nKicking, tripping, charging, jumping at, pushing, striking, tackling an opponent unfairly, and handball.\n\n## Indirect free kick offences\nDangerous play, obstruction, and some goalkeeper offences like handling a deliberate back-pass from a teammate's foot.",
+  "quiz": [
+   {
+    "question": "How far must the defending wall be from the ball?",
+    "options": [
+     "5 yards",
+     "10 yards (9.15 m)",
+     "15 yards"
+    ],
+    "answer": 1,
+    "explanation": "The wall must be at least 9.15 m away."
+   }
+  ],
+  "related_glossary_ids": [
+   "free-kick"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "penalties",
+  "title": "Penalty kicks",
+  "summary": "When a penalty is awarded and how it is taken.",
+  "body_markdown": "A **penalty kick** is awarded when a defender commits a direct-free-kick offence **inside their own penalty area**.\n\n## How it works\n- The ball is placed on the **penalty spot**, 11 m from goal.\n- Only the kicker and the goalkeeper are inside the area; everyone else stays outside the area and behind the ball.\n- The goalkeeper must have **one foot on or above the goal line** until the ball is kicked.\n- The kicker must kick the ball forward and cannot touch it again until another player does.\n\n## Shoot-outs\nIn knockout matches, five penalties each are taken alternately. If still level, it goes to **sudden death**, repeated until one team scores and the other does not.",
+  "quiz": [
+   {
+    "question": "Where is a penalty taken from?",
+    "options": [
+     "The edge of the box",
+     "The penalty spot, 12 yards out",
+     "The centre circle"
+    ],
+    "answer": 1,
+    "explanation": "From the penalty spot, 11 metres (12 yards) from goal."
+   }
+  ],
+  "related_glossary_ids": [
+   "penalty"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "restarts",
+  "title": "Throw-ins, goal kicks and corners",
+  "summary": "How play restarts after the ball leaves the pitch.",
+  "body_markdown": "| Restart | When | Rules |\n|---|---|---|\n| **Throw-in** | Ball crosses the touchline | Taken with both hands from behind and over the head, both feet on or behind the line. A goal cannot be scored directly from a throw-in. |\n| **Goal kick** | Attackers last touched it over the goal line | Taken from the goal area. The ball is in play as soon as it is kicked and clearly moves. |\n| **Corner kick** | Defenders last touched it over their own goal line | Taken from the corner arc. A goal can be scored directly. |\n\nThe team that did **not** touch the ball last takes the restart.",
+  "quiz": [
+   {
+    "question": "Can you score directly from a throw-in?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "explanation": "No. A goal cannot be scored directly from a throw-in."
+   }
+  ],
+  "related_glossary_ids": [
+   "corner"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "advantage-and-added-time",
+  "title": "Advantage and added time",
+  "summary": "Why referees sometimes let play continue after a foul.",
+  "body_markdown": "## Advantage\nWhen a team is fouled but still has a good attacking chance, the referee can **play advantage** (signalled by an outstretched arm) and let the game continue instead of stopping it. If the advantage does not develop within a few seconds, the referee can go back and award the original foul.\n\n## Added time\nReferees add **time** to the end of each half to compensate for stoppages such as injuries, substitutions, VAR checks and time-wasting. The fourth official shows the **minimum** additional time on an electronic board, and play can continue longer.",
+  "quiz": [
+   {
+    "question": "What does an outstretched arm from the referee after a foul mean?",
+    "options": [
+     "Play advantage",
+     "Penalty",
+     "Goal"
+    ],
+    "answer": 0,
+    "explanation": "It signals that the referee is allowing advantage."
+   }
+  ],
+  "related_glossary_ids": [
+   "advantage",
+   "stoppage-time"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "var",
+  "title": "VAR: the video assistant referee",
+  "summary": "What VAR can and cannot review.",
+  "body_markdown": "The **video assistant referee (VAR)** team watches the match on screens and can advise the on-pitch referee when there has been a **clear and obvious error** or a **serious missed incident** in four categories only:\n\n1. **Goals** (including offside, fouls or handball in the build-up)\n2. **Penalty decisions**\n3. **Direct red cards** (not second yellows)\n4. **Mistaken identity** when the referee punishes the wrong player\n\nThe final decision always rests with the on-pitch referee, who can watch the footage at a pitchside monitor. VAR was first used at a World Cup in **2018** and is now standard in most top leagues.",
+  "quiz": [
+   {
+    "question": "Which is NOT a VAR review category?",
+    "options": [
+     "Penalty decisions",
+     "Corner kicks",
+     "Direct red cards"
+    ],
+    "answer": 1,
+    "explanation": "Corner and throw-in decisions are not reviewed unless they lead directly to a goal."
+   }
+  ],
+  "related_glossary_ids": [
+   "var"
+  ],
+  "track": "fan",
+  "legacy_level": 2,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "how-leagues-work",
+  "title": "How leagues work",
+  "summary": "Tables, points and tie-breakers.",
+  "body_markdown": "In a league, every team plays each other **home and away**. Points decide the table: **3 for a win, 1 for a draw**.\n\nIf teams are level on points, tie-breakers apply. These vary by competition: in the Premier League it is **goal difference** then goals scored; in La Liga it is **head-to-head results** first.\n\nLeague systems are organised in **tiers**: for example, England's Premier League sits above the EFL Championship, League One and League Two.",
+  "quiz": [
+   {
+    "question": "In the Premier League, which tie-breaker comes first when points are level?",
+    "options": [
+     "Goal difference",
+     "Alphabetical order",
+     "Fewest yellow cards"
+    ],
+    "answer": 0,
+    "explanation": "Goal difference is first, then goals scored."
+   }
+  ],
+  "related_glossary_ids": [
+   "goal-difference"
+  ],
+  "track": "fan",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "promotion-and-relegation",
+  "title": "Promotion and relegation",
+  "summary": "How clubs move between divisions.",
+  "body_markdown": "Most countries use an **open pyramid**: the best clubs in a lower division are **promoted** to the division above, and the worst clubs in the top division are **relegated**.\n\nThis creates stakes at the bottom of the table as well as the top, and gives small clubs the chance, however unlikely, to reach the top flight. Some leagues are **closed** instead: Major League Soccer in the USA uses a franchise model with no relegation, and India's Indian Super League has historically operated without it too.",
+  "quiz": [
+   {
+    "question": "What happens to the bottom clubs in an open league system?",
+    "options": [
+     "They are relegated to a lower division",
+     "They win a prize",
+     "They are banned"
+    ],
+    "answer": 0,
+    "explanation": "They drop down a tier."
+   }
+  ],
+  "related_glossary_ids": [
+   "relegation"
+  ],
+  "track": "fan",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "cups-and-knockouts",
+  "title": "Cups and knockout football",
+  "summary": "Why cup competitions produce upsets.",
+  "body_markdown": "In a **knockout** competition, lose and you are out. Domestic cups such as the **FA Cup** mix teams from all levels, so a tiny non-league club can draw a giant.\n\nSingle-match ties give underdogs a real chance, creating **\"giant-killings\"**, while two-leg ties favour the stronger squad over time.",
+  "quiz": [
+   {
+    "question": "What is a giant-killing?",
+    "options": [
+     "A small team beating a much bigger team",
+     "A foul",
+     "A transfer"
+    ],
+    "answer": 0,
+    "explanation": "It is when a lower-ranked team eliminates a much stronger one."
+   }
+  ],
+  "related_glossary_ids": [
+   "aggregate"
+  ],
+  "track": "fan",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "champions-league",
+  "title": "The UEFA Champions League",
+  "summary": "Europe's top club tournament and its modern format.",
+  "body_markdown": "The **Champions League** brings together the best clubs in Europe, qualified through their domestic league positions (and the previous winners).\n\nSince the **2024-25 season**, the competition has used a **league phase** of 36 teams, each playing eight different opponents, instead of the older group stage. The top eight advance directly to the round of 16; teams ranked 9th to 24th play a knockout play-off round for the remaining places. The final is a single match.\n\nIt began in **1955** as the **European Cup**, open only to national champions, and was rebranded in **1992**. Real Madrid have won it a record 15 times as of 2025.",
+  "quiz": [
+   {
+    "question": "How many teams are in the Champions League league phase since 2024-25?",
+    "options": [
+     "16",
+     "32",
+     "36"
+    ],
+    "answer": 2,
+    "explanation": "The league phase has 36 teams."
+   }
+  ],
+  "related_glossary_ids": [
+   "aggregate"
+  ],
+  "track": "fan",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "international-football",
+  "title": "International football",
+  "summary": "World Cups, continental championships and qualifying.",
+  "body_markdown": "National teams compete in **qualifiers** and **final tournaments**. The biggest is the **FIFA World Cup**, held every four years. The 2026 edition in the USA, Canada and Mexico was the first with **48 teams**.\n\nEach continent has its own championship: the UEFA European Championship, Copa América (South America), the Africa Cup of Nations, the AFC Asian Cup and the CONCACAF Gold Cup.\n\nPlayers must represent a country they are eligible for through birth, parentage or residency, and can usually switch only under strict rules.",
+  "quiz": [
+   {
+    "question": "How often is the FIFA World Cup held?",
+    "options": [
+     "Every year",
+     "Every two years",
+     "Every four years"
+    ],
+    "answer": 2,
+    "explanation": "Every four years."
+   }
+  ],
+  "related_glossary_ids": [],
+  "track": "fan",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "understanding-formations",
+  "title": "Understanding formations",
+  "summary": "How the same eleven players can be arranged differently.",
+  "body_markdown": "A **formation** describes how a team's outfield players are grouped: **4-3-3** means four defenders, three midfielders and three forwards (the goalkeeper is not counted).\n\nNo formation is \"best\". Each one shapes **where players can pass**, **who covers which space**, and **how the team presses**. Most modern teams change shape between **attacking** and **defending** phases, for example defending in a 4-4-2 but attacking as a 3-2-5.\n\nUse the formation explorer to compare shapes and see strengths and weaknesses side by side.",
+  "interactive_component": "FormationExplorer",
+  "quiz": [
+   {
+    "question": "What does 4-3-3 describe?",
+    "options": [
+     "4 defenders, 3 midfielders, 3 forwards",
+     "4 forwards, 3 defenders, 3 midfielders",
+     "Four goals in three matches"
+    ],
+    "answer": 0,
+    "explanation": "It lists outfield players from defence to attack."
+   }
+  ],
+  "related_glossary_ids": [
+   "false-nine",
+   "half-space"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "phases-of-play",
+  "title": "The four phases of play",
+  "summary": "Build-up, attack, defence and transitions.",
+  "body_markdown": "Coaches break football into four phases:\n\n1. **Build-up**: starting from the goalkeeper, moving the ball past the first line of pressure.\n2. **Attack**: creating and finishing chances in the final third.\n3. **Defence**: organising to stop the opponent from reaching dangerous areas.\n4. **Transitions**: the instant a team **wins** (attacking transition) or **loses** (defensive transition) the ball.\n\nMost goals come from a **good transition**, which is why top teams practise the first five seconds after losing or winning the ball.",
+  "quiz": [
+   {
+    "question": "What is a transition?",
+    "options": [
+     "The moment possession changes sides",
+     "A substitution",
+     "A type of kick-off"
+    ],
+    "answer": 0,
+    "explanation": "It's the instant after a team wins or loses the ball."
+   }
+  ],
+  "related_glossary_ids": [
+   "transition"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "pressing-and-blocks",
+  "title": "Pressing and defensive blocks",
+  "summary": "High press, mid block and low block compared.",
+  "body_markdown": "How high a team defends sets its **block**:\n\n| Block | Where the team defends | Aim |\n|---|---|---|\n| **High press** | Opponent's half | Win the ball near their goal |\n| **Mid block** | Around the halfway line | Stay compact, spring counters |\n| **Low block** | Near your own goal | Deny space, stay organised |\n\n**Gegenpressing** (counter-pressing) is a variation: the instant a team loses the ball, they press immediately to win it back.\n\nPressing works best with **pressing triggers**: signals such as a heavy touch, a backward pass or a pass to a weak-footed player that tell the whole team to press together.",
+  "quiz": [
+   {
+    "question": "Which block sits deepest?",
+    "options": [
+     "High press",
+     "Mid block",
+     "Low block"
+    ],
+    "answer": 2,
+    "explanation": "A low block sits near the team's own goal."
+   }
+  ],
+  "related_glossary_ids": [
+   "gegenpressing",
+   "low-block",
+   "press"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "build-up-play",
+  "title": "Build-up play",
+  "summary": "How teams move the ball out from the back.",
+  "body_markdown": "Building from the back means starting attacks with short passes from the goalkeeper and defenders rather than long balls.\n\nTeams create **passing angles** with shapes such as a **back three** or by dropping a midfielder between the centre-backs (a **\"pivot\"**). The aim is to **draw the press** and then play through or around it.\n\nRisks: a mistake near your own goal is costly. Rewards: a team that beats the press arrives in the opposition half with defenders out of position.",
+  "quiz": [
+   {
+    "question": "Why do teams build from the back?",
+    "options": [
+     "To draw the press and create space",
+     "Because long passes are illegal",
+     "To waste time"
+    ],
+    "answer": 0,
+    "explanation": "It pulls opponents forward, opening space elsewhere."
+   }
+  ],
+  "related_glossary_ids": [
+   "ball-progression",
+   "sweeper-keeper"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "width-and-half-spaces",
+  "title": "Width, overlaps and half-spaces",
+  "summary": "Using the whole pitch to stretch defences.",
+  "body_markdown": "Dividing the pitch vertically into five lanes shows why attackers move where they do. The **wide lanes** next to the touchline and the two **half-spaces** between wide and central lanes are especially important.\n\n- **Width** stretches the defence horizontally, creating gaps.\n- An **overlap** is a run around the outside of a teammate on the ball.\n- An **underlap** is a run on the inside of a teammate.\n- A player in the **half-space** is hard to mark: stepping out leaves a gap, staying leaves them free.",
+  "quiz": [
+   {
+    "question": "What is an overlap?",
+    "options": [
+     "A run on the outside of a teammate on the ball",
+     "A foul",
+     "A tackle from behind"
+    ],
+    "answer": 0,
+    "explanation": "An overlapping player runs around the outside of the ball carrier."
+   }
+  ],
+  "related_glossary_ids": [
+   "overlap",
+   "underlap",
+   "half-space"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "transitions",
+  "title": "Transitions and counter-attacks",
+  "summary": "Why the seconds after a turnover decide so many matches.",
+  "body_markdown": "When possession changes, both teams are briefly out of shape. A **counter-attack** exploits that chaos by sprinting forward before the opponent can reorganise.\n\nA well-organised team keeps **rest defence**: a few players positioned behind the ball while the team attacks, so that if possession is lost, a counter is quickly stopped.",
+  "quiz": [
+   {
+    "question": "What is rest defence?",
+    "options": [
+     "Players kept back to deal with counter-attacks",
+     "A tactical formation for resting players",
+     "A defensive substitution"
+    ],
+    "answer": 0,
+    "explanation": "It is the defensive shape maintained while attacking."
+   }
+  ],
+  "related_glossary_ids": [
+   "transition",
+   "rest-defence"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "set-pieces",
+  "title": "Set pieces",
+  "summary": "Corners, free kicks and throw-ins as planned weapons.",
+  "body_markdown": "A large share of goals in professional football come from **set pieces**. Teams rehearse routines for corners, free kicks and long throw-ins: decoy runs, blocking defenders and targeting a specific zone.\n\nDefending set pieces uses either **zonal marking** (each defender guards an area), **man-marking**, or a hybrid.",
+  "quiz": [
+   {
+    "question": "What is zonal marking?",
+    "options": [
+     "Defenders guard areas rather than specific players",
+     "Defenders follow one attacker everywhere",
+     "Marking only the goalkeeper"
+    ],
+    "answer": 0,
+    "explanation": "Each defender is responsible for a zone."
+   }
+  ],
+  "related_glossary_ids": [
+   "corner",
+   "free-kick"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "modern-roles",
+  "title": "Modern roles: false nine, inverted full-back and more",
+  "summary": "Named roles that changed how positions work.",
+  "body_markdown": "- **False nine**: a striker who drops into midfield to drag a centre-back out of position.\n- **Inverted full-back**: a full-back who moves inside into midfield during build-up.\n- **Sweeper keeper**: a goalkeeper who plays high and acts as an extra passer.\n- **Deep-lying playmaker**: a midfielder who dictates tempo from deep.\n- **Target man**: a striker who holds up the ball and wins aerial duels.\n- **Trequartista**: a free-roaming creator behind the strikers.\n\nThese roles are descriptions of **behaviour**, not formal positions, and players switch between them during a match.",
+  "quiz": [
+   {
+    "question": "What does an inverted full-back do?",
+    "options": [
+     "Moves into midfield during build-up",
+     "Plays upside down",
+     "Only defends"
+    ],
+    "answer": 0,
+    "explanation": "They tuck inside to help control possession."
+   }
+  ],
+  "related_glossary_ids": [
+   "false-nine",
+   "inverted-full-back",
+   "sweeper-keeper",
+   "target-man",
+   "trequartista",
+   "deep-lying-playmaker"
+  ],
+  "track": "student",
+  "legacy_level": 3,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "transfers-and-contracts",
+  "title": "Transfers, contracts and loans",
+  "summary": "How players move between clubs.",
+  "body_markdown": "Players are signed to **contracts**. To buy a player under contract, a club pays a **transfer fee** to their current club. A player at the end of their contract is a **free agent** (after the 1995 **Bosman ruling**, out-of-contract EU players can move without a fee).\n\nA **loan** is a temporary move, sometimes with an option to buy. Transfers happen in **transfer windows**, typically summer and January.",
+  "quiz": [
+   {
+    "question": "What is a free agent?",
+    "options": [
+     "A player whose contract has ended",
+     "A player who pays no tax",
+     "A fan"
+    ],
+    "answer": 0,
+    "explanation": "Their contract has expired, so no fee is required."
+   }
+  ],
+  "related_glossary_ids": [
+   "transfer-window",
+   "free-agent",
+   "loan"
+  ],
+  "track": "student",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "club-culture",
+  "title": "Club culture: ultras, derbies and traditions",
+  "summary": "The identity side of football.",
+  "body_markdown": "Football is about **identity** as much as results. Clubs are tied to cities, communities and histories.\n\n- A **derby** is a match between local rivals, such as the **North London Derby** or **El Clásico**.\n- **Ultras** are organised supporter groups that create choreographies, banners and chants; common in Italy, Argentina, Turkey and, increasingly, India.\n- **Anthems** and **traditions** (like \"You'll Never Walk Alone\" at Liverpool) become part of the matchday ritual.",
+  "quiz": [
+   {
+    "question": "What is a derby?",
+    "options": [
+     "A match between local rivals",
+     "A type of cup",
+     "A kind of formation"
+    ],
+    "answer": 0,
+    "explanation": "It's a fixture between teams from the same area."
+   }
+  ],
+  "related_glossary_ids": [
+   "derby",
+   "ultras"
+  ],
+  "track": "student",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "stats-for-beginners",
+  "title": "Statistics for beginners: xG and more",
+  "summary": "What the numbers actually mean.",
+  "body_markdown": "Beyond goals and assists, analysts use stats to measure how a team plays:\n\n- **Expected goals (xG)** estimates the probability of a shot becoming a goal, using factors like distance and angle. A shot with 0.5 xG is expected to score half the time.\n- **Expected assists (xA)** measures the quality of chances a pass creates.\n- **Possession** is the share of time a team has the ball, not a guarantee of winning.\n- **Clean sheet** is a match without conceding a goal.\n\nNumbers help, but small samples are noisy. One match's xG can differ from the scoreline simply by luck.",
+  "quiz": [
+   {
+    "question": "What does xG estimate?",
+    "options": [
+     "The probability a shot scores",
+     "The number of fouls",
+     "Team possession"
+    ],
+    "answer": 0,
+    "explanation": "xG is the likelihood that a given shot becomes a goal."
+   }
+  ],
+  "related_glossary_ids": [
+   "xg",
+   "xa",
+   "clean-sheet"
+  ],
+  "track": "analyst",
+  "legacy_level": 4,
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

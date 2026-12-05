@@ -1,0 +1,171 @@
+[
+ {
+  "club_id": "arsenal",
+  "competition_name": "League titles (First Division / Premier League)",
+  "count": 13,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "arsenal",
+  "competition_name": "FA Cup",
+  "count": 14,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "real-madrid",
+  "competition_name": "European Cup / Champions League",
+  "count": 15,
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "real-madrid",
+  "competition_name": "La Liga",
+  "count": 36,
+  "scope": "domestic",
+  "as_of": "2023-24",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "barcelona",
+  "competition_name": "La Liga",
+  "count": 28,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "barcelona",
+  "competition_name": "European Cup / Champions League",
+  "count": 5,
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "liverpool",
+  "competition_name": "European Cup / Champions League",
+  "count": 6,
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "liverpool",
+  "competition_name": "League titles (First Division / Premier League)",
+  "count": 20,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "manchester-united",
+  "competition_name": "League titles (First Division / Premier League)",
+  "count": 20,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "manchester-united",
+  "competition_name": "European Cup / Champions League",
+  "count": 3,
+  "years": [
+   1968,
+   1999,
+   2008
+  ],
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "manchester-city",
+  "competition_name": "League titles (First Division / Premier League)",
+  "count": 10,
+  "scope": "domestic",
+  "as_of": "2023-24",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "manchester-city",
+  "competition_name": "Champions League",
+  "count": 1,
+  "years": [
+   2023
+  ],
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "bayern-munich",
+  "competition_name": "Bundesliga",
+  "count": 33,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "bayern-munich",
+  "competition_name": "European Cup / Champions League",
+  "count": 6,
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "juventus",
+  "competition_name": "Serie A (official count)",
+  "count": 36,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "ac-milan",
+  "competition_name": "European Cup / Champions League",
+  "count": 7,
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "paris-saint-germain",
+  "competition_name": "Champions League",
+  "count": 1,
+  "years": [
+   2025
+  ],
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "paris-saint-germain",
+  "competition_name": "Ligue 1",
+  "count": 13,
+  "scope": "domestic",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ },
+ {
+  "club_id": "ajax",
+  "competition_name": "European Cup / Champions League",
+  "count": 4,
+  "years": [
+   1971,
+   1972,
+   1973,
+   1995
+  ],
+  "scope": "continental",
+  "as_of": "2024-25",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)"
+ }
+]

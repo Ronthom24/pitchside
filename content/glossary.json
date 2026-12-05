@@ -1,0 +1,698 @@
+[
+ {
+  "id": "false-nine",
+  "term": "False nine",
+  "category": "tactics",
+  "short_definition": "A centre-forward who drops into midfield instead of staying on the last line of defence.",
+  "long_explanation": "It drags a centre-back out of position: follow the striker and leave a gap, or stay and give him space.",
+  "example": "Lionel Messi under Pep Guardiola at Barcelona, 2009-2012.",
+  "related_terms": [
+   "target-man",
+   "deep-lying-playmaker"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "gegenpressing",
+  "term": "Gegenpressing",
+  "category": "tactics",
+  "short_definition": "German for counter-pressing: pressing immediately after losing the ball.",
+  "long_explanation": "The goal is to win the ball back within seconds while the opponent is still disorganised from the turnover.",
+  "example": "Jürgen Klopp's Dortmund and Liverpool.",
+  "related_terms": [
+   "press",
+   "pressing-triggers"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "half-space",
+  "term": "Half-space",
+  "category": "tactics",
+  "short_definition": "The vertical channel between the central and wide lanes of the pitch.",
+  "long_explanation": "It is difficult for defenders to cover because it sits between a full-back and a centre-back.",
+  "example": null,
+  "related_terms": [
+   "overlap",
+   "underlap"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "offside",
+  "term": "Offside",
+  "category": "rules",
+  "short_definition": "An attacker is offside if, when the ball is played to them, they are nearer the opponents' goal line than both the ball and the second-last opponent.",
+  "long_explanation": "Judged at the moment the ball is played by a teammate, not when it is received. Being level is not offside. You can't be offside in your own half or directly from a throw-in, goal kick or corner.",
+  "example": "A striker sprints beyond the last defender before the through-ball is struck and the assistant referee raises the flag.",
+  "related_terms": [
+   "var",
+   "offside-trap"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "xg",
+  "term": "Expected goals (xG)",
+  "category": "stats",
+  "short_definition": "The probability, from 0 to 1, that a shot becomes a goal, based on similar historical shots.",
+  "long_explanation": "It accounts for distance, angle, body part and situation. Summed over a match, it indicates which team created better chances.",
+  "example": "A team can lose 1-0 while generating 2.5 xG to the opponent's 0.4.",
+  "related_terms": [
+   "xa"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "low-block",
+  "term": "Low block",
+  "category": "tactics",
+  "short_definition": "A compact defensive shape deep in a team's own half.",
+  "long_explanation": "It denies space between the lines and aims to counter-attack when the ball is won.",
+  "example": null,
+  "related_terms": [
+   "high-press"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "inverted-full-back",
+  "term": "Inverted full-back",
+  "category": "tactics",
+  "short_definition": "A full-back who tucks into midfield in possession.",
+  "long_explanation": "It adds central control and rest defence, while wingers provide the width.",
+  "example": "Popularised by Pep Guardiola.",
+  "related_terms": [
+   "half-space"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "offside-trap",
+  "term": "Offside trap",
+  "category": "tactics",
+  "short_definition": "A defensive tactic where defenders step up together to leave an attacker in an offside position.",
+  "long_explanation": "It requires perfect timing and communication. If one defender stays back, the whole trap fails.",
+  "example": "Arsenal's back four of the 1990s were famous for the offside trap.",
+  "related_terms": [
+   "offside"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "penalty",
+  "term": "Penalty",
+  "category": "rules",
+  "short_definition": "A kick from 12 yards (11 m) awarded when a defender commits a direct free-kick offence inside their own penalty area.",
+  "long_explanation": "Only the kicker and goalkeeper are involved. Penalties are also used to decide drawn knockout matches in a shoot-out.",
+  "example": "A shoot-out decided the 2022 World Cup final between Argentina and France.",
+  "related_terms": [
+   "free-kick"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "free-kick",
+  "term": "Free kick",
+  "category": "rules",
+  "short_definition": "A restart awarded to a team after a foul; direct (can score) or indirect (must touch another player first).",
+  "long_explanation": "Defenders must be at least 9.15 m from the ball.",
+  "example": "Direct free kicks from range are a specialist skill for players like Juninho and Beckham.",
+  "related_terms": [
+   "penalty"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "corner",
+  "term": "Corner kick",
+  "category": "rules",
+  "short_definition": "A restart from the corner arc when the defending team last touches the ball over their own goal line.",
+  "long_explanation": "A goal can be scored directly from a corner.",
+  "example": "A well-delivered corner into a crowded box is a major source of goals.",
+  "related_terms": [
+   "set-piece"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "advantage",
+  "term": "Advantage",
+  "category": "rules",
+  "short_definition": "When the referee lets play continue after a foul because the fouled team still has a good chance.",
+  "long_explanation": "If the advantage does not materialise within a few seconds, the referee can go back and award the foul.",
+  "example": null,
+  "related_terms": [
+   "free-kick"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "var",
+  "term": "VAR",
+  "category": "rules",
+  "short_definition": "Video assistant referee: officials who review key decisions on video and advise the on-pitch referee.",
+  "long_explanation": "VAR may only review goals, penalties, direct red cards and mistaken identity, and only for clear and obvious errors.",
+  "example": "Used at the 2018 World Cup for the first time.",
+  "related_terms": [
+   "offside"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "stoppage-time",
+  "term": "Stoppage time",
+  "category": "rules",
+  "short_definition": "Time added by the referee at the end of each half to make up for stoppages. Also called added or injury time.",
+  "long_explanation": null,
+  "example": "The referee signals seven minutes of stoppage time at the end of the second half.",
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "yellow-card",
+  "term": "Yellow card",
+  "category": "rules",
+  "short_definition": "A caution shown by the referee for misconduct. Two yellows in one match equal a red.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "red-card"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "red-card",
+  "term": "Red card",
+  "category": "rules",
+  "short_definition": "A sending-off shown for serious foul play, violent conduct, denying a clear goal-scoring chance, or a second yellow card.",
+  "long_explanation": "The player must leave the pitch and cannot be replaced, so the team plays with ten.",
+  "example": null,
+  "related_terms": [
+   "yellow-card"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "aggregate",
+  "term": "Aggregate",
+  "category": "competition",
+  "short_definition": "The combined score across two legs of a tie.",
+  "long_explanation": "UEFA abolished the away-goals rule in 2021, so level aggregates go to extra time.",
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "target-man",
+  "term": "Target man",
+  "category": "tactics",
+  "short_definition": "A tall, strong striker used to win aerial duels and hold up the ball.",
+  "long_explanation": null,
+  "example": "Didier Drogba was a classic example at Chelsea.",
+  "related_terms": [
+   "false-nine"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "press",
+  "term": "Press",
+  "category": "tactics",
+  "short_definition": "Applying pressure to the opponent with the ball to win it back or force a mistake.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "gegenpressing",
+   "high-press"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "high-press",
+  "term": "High press",
+  "category": "tactics",
+  "short_definition": "Pressing the opponent in their own half, even near their goal.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "press",
+   "low-block"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "pressing-triggers",
+  "term": "Pressing triggers",
+  "category": "tactics",
+  "short_definition": "Cues such as a backward pass or a poor touch that tell a team to press together.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "press"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "counter-attacking",
+  "term": "Counter-attacking",
+  "category": "tactics",
+  "short_definition": "Defending deep then breaking quickly the moment possession is won.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "transition"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "transition",
+  "term": "Transition",
+  "category": "tactics",
+  "short_definition": "The moment possession changes hands, before either team is organised.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "gegenpressing",
+   "rest-defence"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "rest-defence",
+  "term": "Rest defence",
+  "category": "tactics",
+  "short_definition": "The defensive shape maintained while attacking, so a lost ball can be countered quickly.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "transition"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "overlap",
+  "term": "Overlap",
+  "category": "tactics",
+  "short_definition": "A run around the outside of a teammate who has the ball.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "underlap"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "underlap",
+  "term": "Underlap",
+  "category": "tactics",
+  "short_definition": "A run on the inside of a teammate on the ball, often into the half-space.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "overlap",
+   "half-space"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "sweeper-keeper",
+  "term": "Sweeper keeper",
+  "category": "tactics",
+  "short_definition": "A goalkeeper who plays high and acts as an extra defender and passer.",
+  "long_explanation": null,
+  "example": "Manuel Neuer redefined the role.",
+  "related_terms": [
+   "ball-progression"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "deep-lying-playmaker",
+  "term": "Deep-lying playmaker",
+  "category": "tactics",
+  "short_definition": "A midfielder who controls tempo from deep with long and short passing.",
+  "long_explanation": null,
+  "example": "Andrea Pirlo, in Italy's 2012 Euros run, is a famous example.",
+  "related_terms": [
+   "false-nine"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "box-to-box",
+  "term": "Box-to-box midfielder",
+  "category": "tactics",
+  "short_definition": "A midfielder who contributes at both ends of the pitch.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "trequartista"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "trequartista",
+  "term": "Trequartista",
+  "category": "tactics",
+  "short_definition": "An Italian term for a free-roaming attacking midfielder who plays 'three-quarters' up the pitch.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "box-to-box"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ball-progression",
+  "term": "Ball progression",
+  "category": "tactics",
+  "short_definition": "Moving the ball forward from defence into dangerous areas, by pass or by carry.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "positional-play",
+  "term": "Positional play",
+  "category": "tactics",
+  "short_definition": "A tactical idea that divides the pitch into zones so players keep structure, spacing and passing angles.",
+  "long_explanation": null,
+  "example": "Associated with Pep Guardiola.",
+  "related_terms": [
+   "half-space"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "overload",
+  "term": "Overload",
+  "category": "tactics",
+  "short_definition": "Creating a numerical advantage in one zone of the pitch.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "positional-play"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "double-pivot",
+  "term": "Double pivot",
+  "category": "tactics",
+  "short_definition": "Two deeper midfielders working as a pair in front of the defence.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "tiki-taka",
+  "term": "Tiki-taka",
+  "category": "tactics",
+  "short_definition": "A style of short, quick passing and constant movement, associated with Barcelona and Spain.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "positional-play"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "total-football",
+  "term": "Total Football",
+  "category": "tactics",
+  "short_definition": "A fluid system in which any outfield player can take over the role of a teammate.",
+  "long_explanation": "Developed by Rinus Michels and Johan Cruyff at Ajax and the Netherlands in the early 1970s.",
+  "example": null,
+  "related_terms": [
+   "libero"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "libero",
+  "term": "Libero (sweeper)",
+  "category": "tactics",
+  "short_definition": "A free defender who plays behind or ahead of the back line, without a man-marking duty.",
+  "long_explanation": null,
+  "example": "Franz Beckenbauer.",
+  "related_terms": [
+   "total-football"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "catenaccio",
+  "term": "Catenaccio",
+  "category": "tactics",
+  "short_definition": "An Italian defensive system built around a sweeper and strict man-marking, with swift counter-attacks.",
+  "long_explanation": null,
+  "example": "Helenio Herrera's Inter in the 1960s.",
+  "related_terms": [
+   "libero"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "zonal-marking",
+  "term": "Zonal marking",
+  "category": "tactics",
+  "short_definition": "Defenders guard areas rather than specific opponents.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "set-piece"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "set-piece",
+  "term": "Set piece",
+  "category": "tactics",
+  "short_definition": "A planned restart such as a corner, free kick or throw-in.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "corner",
+   "free-kick"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "xa",
+  "term": "Expected assists (xA)",
+  "category": "stats",
+  "short_definition": "The likelihood that a pass becomes an assist, based on the xG of the resulting shot.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "xg"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "clean-sheet",
+  "term": "Clean sheet",
+  "category": "stats",
+  "short_definition": "A match in which a team concedes no goals.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "goal-difference",
+  "term": "Goal difference",
+  "category": "stats",
+  "short_definition": "Goals scored minus goals conceded, used as a league tie-breaker.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "assist",
+  "term": "Assist",
+  "category": "stats",
+  "short_definition": "The final pass or touch that leads directly to a goal.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "xa"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "hat-trick",
+  "term": "Hat-trick",
+  "category": "stats",
+  "short_definition": "Three goals by the same player in one match.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "derby",
+  "term": "Derby",
+  "category": "culture",
+  "short_definition": "A match between local rivals.",
+  "long_explanation": null,
+  "example": "El Clásico, the Old Firm and the Kolkata Derby.",
+  "related_terms": [
+   "ultras"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ultras",
+  "term": "Ultras",
+  "category": "culture",
+  "short_definition": "Organised, highly committed supporter groups known for chants, banners and choreographies.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "derby"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "transfer-window",
+  "term": "Transfer window",
+  "category": "business",
+  "short_definition": "The periods of the year when clubs may register new players.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "free-agent",
+   "loan"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "free-agent",
+  "term": "Free agent",
+  "category": "business",
+  "short_definition": "A player whose contract has expired and who can sign for any club without a fee.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "transfer-window"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "loan",
+  "term": "Loan",
+  "category": "business",
+  "short_definition": "A temporary transfer of a player to another club, sometimes with an option to buy.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "transfer-window"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "relegation",
+  "term": "Relegation",
+  "category": "competition",
+  "short_definition": "Demotion to a lower division after finishing at the bottom of the league table.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "nutmeg",
+  "term": "Nutmeg",
+  "category": "skills",
+  "short_definition": "Passing the ball through an opponent's legs.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "dribble"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "dribble",
+  "term": "Dribble",
+  "category": "skills",
+  "short_definition": "Running with the ball under close control, beating opponents.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "nutmeg"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "cross",
+  "term": "Cross",
+  "category": "skills",
+  "short_definition": "A pass from a wide area into the penalty area.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "overlap"
+  ],
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

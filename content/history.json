@@ -1,0 +1,635 @@
+[
+ {
+  "id": "sheffield-fc",
+  "year": 1857,
+  "era": "origins",
+  "category": "club",
+  "title": "Sheffield FC founded",
+  "summary": "Sheffield FC is formed and is recognised as the world's oldest independent football club.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "fa-founded",
+  "year": 1863,
+  "era": "origins",
+  "category": "rules",
+  "title": "The Football Association is founded",
+  "summary": "On 26 October 1863, clubs meet in London to agree common rules. Handling and hacking are outlawed, setting football apart from rugby.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "fa-cup-first",
+  "year": 1872,
+  "era": "origins",
+  "category": "tournament",
+  "title": "The first FA Cup final",
+  "summary": "Wanderers beat the Royal Engineers 1-0 at Kennington Oval in the first FA Cup final, in the oldest national football cup competition.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "first-international",
+  "year": 1872,
+  "era": "origins",
+  "category": "tournament",
+  "title": "The first international match",
+  "summary": "Scotland and England play out a 0-0 draw at Hamilton Crescent, Glasgow, in the first official international.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "football-league",
+  "year": 1888,
+  "era": "origins",
+  "category": "tournament",
+  "title": "The Football League begins",
+  "summary": "Twelve English clubs form the world's first professional football league. Preston North End win its first title without losing a league match.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "penalty-introduced",
+  "year": 1891,
+  "era": "origins",
+  "category": "rules",
+  "title": "The penalty kick is introduced",
+  "summary": "The penalty kick is added to the Laws of the Game after deliberate fouls on the goal line distort matches.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "fifa-founded",
+  "year": 1904,
+  "era": "early-international",
+  "category": "tournament",
+  "title": "FIFA is founded",
+  "summary": "FIFA is founded in Paris by seven national associations to govern international football.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "offside-1925",
+  "year": 1925,
+  "era": "early-international",
+  "category": "rules",
+  "title": "Offside law changes to two defenders",
+  "summary": "The offside law is changed from three defenders to two, causing a goal surge. Arsenal manager Herbert Chapman responds with the W-M system, a landmark tactical innovation.",
+  "related_club_ids": [
+   "arsenal"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "world-cup-1930",
+  "year": 1930,
+  "era": "early-international",
+  "category": "world-cup",
+  "title": "First World Cup",
+  "summary": "Uruguay host and win the first FIFA World Cup, beating Argentina 4-2 in the final in Montevideo.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "india-1950",
+  "year": 1950,
+  "era": "post-war",
+  "category": "people",
+  "title": "India's World Cup withdrawal",
+  "summary": "India qualify for the 1950 World Cup in Brazil after rivals withdraw, but do not travel, a missed opportunity that is still debated in Indian football.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "maracanazo",
+  "year": 1950,
+  "era": "post-war",
+  "category": "world-cup",
+  "title": "The Maracanazo",
+  "summary": "Uruguay beat hosts Brazil 2-1 in the deciding match of the 1950 World Cup in front of a vast crowd at the Maracanã.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "asian-games-1951",
+  "year": 1951,
+  "era": "post-war",
+  "category": "tournament",
+  "title": "India win Asian Games gold",
+  "summary": "India win the first Asian Games football title in New Delhi, beating Iran 1-0 in the final.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "miracle-of-bern",
+  "year": 1954,
+  "era": "post-war",
+  "category": "world-cup",
+  "title": "The Miracle of Bern",
+  "summary": "West Germany beat the great Hungarian side of Ferenc Puskás 3-2 in the World Cup final, ending Hungary's four-year unbeaten run.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "european-cup-1955",
+  "year": 1955,
+  "era": "post-war",
+  "category": "tournament",
+  "title": "European Cup launched",
+  "summary": "UEFA's European Champion Clubs' Cup begins. Real Madrid win the first five, from 1956 to 1960.",
+  "related_club_ids": [
+   "real-madrid"
+  ],
+  "related_competition_ids": [
+   "champions-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "munich-1958",
+  "year": 1958,
+  "era": "post-war",
+  "category": "club",
+  "title": "Munich air disaster",
+  "summary": "On 6 February 1958, a plane carrying Manchester United returns from a European Cup tie and crashes at Munich, killing 23. The club later rebuilds under Matt Busby.",
+  "related_club_ids": [
+   "manchester-united"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "brazil-1958",
+  "year": 1958,
+  "era": "post-war",
+  "category": "world-cup",
+  "title": "Pelé and Brazil's first World Cup",
+  "summary": "A 17-year-old Pelé helps Brazil win their first World Cup, in Sweden.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "india-1956",
+  "year": 1956,
+  "era": "post-war",
+  "category": "tournament",
+  "title": "India finish fourth at the Olympics",
+  "summary": "India reach the semi-finals of the 1956 Melbourne Olympics and finish fourth, their best Olympic football result.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "celtic-1967",
+  "year": 1967,
+  "era": "post-war",
+  "category": "club",
+  "title": "Celtic win the European Cup",
+  "summary": "Celtic become the first British club to win the European Cup, beating Inter Milan 2-1 in Lisbon with a team all born near Glasgow.",
+  "related_club_ids": [
+   "celtic"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "united-1968",
+  "year": 1968,
+  "era": "post-war",
+  "category": "club",
+  "title": "Manchester United win the European Cup",
+  "summary": "Ten years after Munich, United beat Benfica 4-1 at Wembley to become the first English European champions.",
+  "related_club_ids": [
+   "manchester-united",
+   "benfica"
+  ],
+  "related_competition_ids": [
+   "champions-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "cards-1970",
+  "year": 1970,
+  "era": "total-football",
+  "category": "rules",
+  "title": "Yellow and red cards arrive",
+  "summary": "Yellow and red cards are used for the first time at the 1970 World Cup, an idea attributed to referee Ken Aston, and substitutions are allowed at the tournament for the first time.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "brazil-1970",
+  "year": 1970,
+  "era": "total-football",
+  "category": "world-cup",
+  "title": "Brazil 1970",
+  "summary": "Brazil, with Pelé, Jairzinho, Tostão and Rivellino, win their third World Cup in a style still regarded as the pinnacle of attacking football.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ajax-total-football",
+  "year": 1971,
+  "era": "total-football",
+  "category": "tactics",
+  "title": "Ajax and Total Football",
+  "summary": "Under Rinus Michels and then Ștefan Kovács, with Johan Cruyff as the pivot, Ajax win three straight European Cups (1971-73) playing fluid, positionally interchangeable football.",
+  "related_club_ids": [
+   "ajax"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "wc-1974",
+  "year": 1974,
+  "era": "total-football",
+  "category": "world-cup",
+  "title": "The Netherlands lose the 1974 final",
+  "summary": "Cruyff's Netherlands dazzle but lose the World Cup final 2-1 to hosts West Germany.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "forest-1979",
+  "year": 1979,
+  "era": "total-football",
+  "category": "club",
+  "title": "Nottingham Forest win back-to-back European Cups",
+  "summary": "Brian Clough's Nottingham Forest win the European Cup in 1979 and 1980.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "maradona-1986",
+  "year": 1986,
+  "era": "total-football",
+  "category": "world-cup",
+  "title": "Maradona's World Cup",
+  "summary": "Diego Maradona drives Argentina to the 1986 World Cup, scoring the 'Hand of God' goal and then the 'Goal of the Century' against England in the quarter-final.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "milan-sacchi",
+  "year": 1989,
+  "era": "total-football",
+  "category": "tactics",
+  "title": "Sacchi's Milan",
+  "summary": "Arrigo Sacchi's AC Milan win the European Cup in 1989 and 1990 with a high line and zonal pressing, transforming defending.",
+  "related_club_ids": [
+   "ac-milan"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "pl-founded",
+  "year": 1992,
+  "era": "global",
+  "category": "tournament",
+  "title": "The Premier League begins",
+  "summary": "The top English clubs leave the Football League to form the Premier League and negotiate their own television deal.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "premier-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "backpass-1992",
+  "year": 1992,
+  "era": "global",
+  "category": "rules",
+  "title": "The back-pass rule",
+  "summary": "Goalkeepers are forbidden from handling deliberate passes from teammates' feet, speeding the game up.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ucl-rebrand-1992",
+  "year": 1992,
+  "era": "global",
+  "category": "tournament",
+  "title": "The Champions League is born",
+  "summary": "The European Cup is rebranded as the UEFA Champions League with a group stage in 1992-93.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "champions-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bosman-1995",
+  "year": 1995,
+  "era": "global",
+  "category": "rules",
+  "title": "The Bosman ruling",
+  "summary": "The European Court of Justice rules that out-of-contract players can move freely within the EU and that clubs cannot cap foreign EU players. Transfers and wages are transformed.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "invincibles-2004",
+  "year": 2004,
+  "era": "global",
+  "category": "club",
+  "title": "Arsenal's Invincibles",
+  "summary": "Arsène Wenger's Arsenal complete a 38-game Premier League season unbeaten.",
+  "related_club_ids": [
+   "arsenal"
+  ],
+  "related_competition_ids": [
+   "premier-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "istanbul-2005",
+  "year": 2005,
+  "era": "global",
+  "category": "club",
+  "title": "The Miracle of Istanbul",
+  "summary": "Liverpool come back from 3-0 down at half-time to draw 3-3 with AC Milan in the Champions League final, then win on penalties.",
+  "related_club_ids": [
+   "liverpool",
+   "ac-milan"
+  ],
+  "related_competition_ids": [
+   "champions-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "spain-2008-2012",
+  "year": 2010,
+  "era": "global",
+  "category": "tactics",
+  "title": "Spain's golden era",
+  "summary": "Spain win Euro 2008, the 2010 World Cup and Euro 2012 with a possession-based style built on Barcelona's midfield.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup",
+   "euros"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "psg-qsi",
+  "year": 2011,
+  "era": "global",
+  "category": "club",
+  "title": "Qatar Sports Investments buys PSG",
+  "summary": "A wave of state-backed investment transforms Paris Saint-Germain into a European force.",
+  "related_club_ids": [
+   "paris-saint-germain"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "isl-2014",
+  "year": 2014,
+  "era": "global",
+  "category": "club",
+  "title": "The Indian Super League begins",
+  "summary": "The ISL launches in 2014 as a franchise league designed to grow football in India.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "isl"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "germany-2014",
+  "year": 2014,
+  "era": "global",
+  "category": "world-cup",
+  "title": "Germany 7-1 Brazil",
+  "summary": "Germany beat hosts Brazil 7-1 in the 2014 World Cup semi-final on the way to the title. Goal-line technology is used at a World Cup for the first time.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "leicester-2016",
+  "year": 2016,
+  "era": "global",
+  "category": "club",
+  "title": "Leicester City win the Premier League",
+  "summary": "Leicester City, priced as 5,000-1 outsiders before the season, win the 2015-16 Premier League title.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "premier-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "var-2018",
+  "year": 2018,
+  "era": "global",
+  "category": "rules",
+  "title": "VAR at the World Cup",
+  "summary": "The video assistant referee is used at a World Cup for the first time, in Russia, where France win the title.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "liverpool-2019",
+  "year": 2019,
+  "era": "global",
+  "category": "club",
+  "title": "Liverpool: champions of Europe and England",
+  "summary": "Liverpool win the 2019 Champions League and the 2019-20 Premier League, their first English title in 30 years.",
+  "related_club_ids": [
+   "liverpool"
+  ],
+  "related_competition_ids": [
+   "champions-league",
+   "premier-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "superleague-2021",
+  "year": 2021,
+  "era": "global",
+  "category": "club",
+  "title": "The European Super League collapse",
+  "summary": "Twelve clubs announce a breakaway European Super League in April 2021 and the plan collapses within days after fan, government and UEFA opposition.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "wc-2022",
+  "year": 2022,
+  "era": "global",
+  "category": "world-cup",
+  "title": "Qatar 2022",
+  "summary": "The first World Cup in the Middle East and the first in winter. Argentina beat France on penalties after a 3-3 draw in a final many call the greatest, and Lionel Messi finally wins the trophy.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "city-treble-2023",
+  "year": 2023,
+  "era": "global",
+  "category": "club",
+  "title": "Manchester City's treble",
+  "summary": "Manchester City win the Premier League, FA Cup and Champions League in 2022-23, the first time for an English club since Manchester United in 1999.",
+  "related_club_ids": [
+   "manchester-city"
+  ],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "leverkusen-2024",
+  "year": 2024,
+  "era": "global",
+  "category": "club",
+  "title": "Leverkusen's unbeaten Bundesliga title",
+  "summary": "Xabi Alonso's Bayer Leverkusen win their first Bundesliga title and go the whole league season unbeaten.",
+  "related_club_ids": [
+   "bayer-leverkusen"
+  ],
+  "related_competition_ids": [
+   "bundesliga"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "spain-euro-2024",
+  "year": 2024,
+  "era": "global",
+  "category": "tournament",
+  "title": "Spain win Euro 2024",
+  "summary": "Spain beat England 2-1 in Berlin to win a record fourth European Championship. Lamine Yamal, 16, is named young player of the tournament.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "euros"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "psg-2025",
+  "year": 2025,
+  "era": "global",
+  "category": "club",
+  "title": "PSG win the Champions League",
+  "summary": "Paris Saint-Germain beat Inter Milan 5-0 in Munich to win their first Champions League.",
+  "related_club_ids": [
+   "paris-saint-germain",
+   "inter-milan"
+  ],
+  "related_competition_ids": [
+   "champions-league"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "wc-2026-expansion",
+  "year": 2026,
+  "era": "global",
+  "category": "world-cup",
+  "title": "The 48-team World Cup",
+  "summary": "The 2026 World Cup, hosted by Canada, Mexico and the USA, is the first to feature 48 national teams.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2025-26"
+ }
+]

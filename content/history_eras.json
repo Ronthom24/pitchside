@@ -1,0 +1,32 @@
+[
+ {
+  "id": "origins",
+  "label": "Origins",
+  "years": "to 1900",
+  "blurb": "Codified rules, the first clubs, the first leagues."
+ },
+ {
+  "id": "early-international",
+  "label": "The international era",
+  "years": "1900-1945",
+  "blurb": "FIFA, the first World Cup and tactical systems."
+ },
+ {
+  "id": "post-war",
+  "label": "Post-war boom",
+  "years": "1945-1970",
+  "blurb": "European Cups, Brazil's golden generation and floodlights."
+ },
+ {
+  "id": "total-football",
+  "label": "Total football & TV",
+  "years": "1970-1992",
+  "blurb": "Dutch innovation, Italian defence and global television."
+ },
+ {
+  "id": "global",
+  "label": "The global game",
+  "years": "1992-today",
+  "blurb": "The Premier League, Bosman, super-clubs and technology."
+ }
+]

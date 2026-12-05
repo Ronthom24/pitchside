@@ -1,0 +1,155 @@
+[
+ {
+  "id": "mikel-arteta",
+  "name": "Mikel Arteta",
+  "nationality_id": "spain",
+  "tactical_style": "Structured possession-based football with high defensive lines, inverted full-backs and coordinated pressing triggers.",
+  "bio": "Former Arsenal midfielder who returned as head coach in December 2019, rebuilding the club into Premier League title contenders.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "pep-guardiola",
+  "name": "Pep Guardiola",
+  "nationality_id": "spain",
+  "tactical_style": "Positional play built around possession, overloads in the half-spaces, and a high defensive line supported by aggressive pressing.",
+  "bio": "Won trophies at Barcelona, Bayern Munich, and Manchester City; widely regarded as one of the most influential tactical minds in the modern game.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "arne-slot",
+  "name": "Arne Slot",
+  "nationality_id": "netherlands",
+  "tactical_style": "Structured possession play with clear positional rules, inspired by Dutch positional-play traditions.",
+  "bio": "Took over Liverpool in 2024 after success at Feyenoord, winning the Premier League title in his first season in charge.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "carlo-ancelotti",
+  "name": "Carlo Ancelotti",
+  "nationality_id": "italy",
+  "tactical_style": "Pragmatic and adaptable, known for tailoring tactics to the players available rather than a single fixed system.",
+  "bio": "One of the most decorated managers in history, with Champions League titles at multiple clubs including a record-setting spell at Real Madrid.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "hansi-flick",
+  "name": "Hansi Flick",
+  "nationality_id": "germany",
+  "tactical_style": "High-intensity pressing and vertical, quick-transition attacking football.",
+  "bio": "Won a historic sextuple with Bayern Munich in 2020 before taking charge of Barcelona in 2024.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "alex-ferguson",
+  "name": "Sir Alex Ferguson",
+  "nationality_id": "scotland",
+  "tactical_style": "Relentless attacking football, intense man-management, and a gift for rebuilding sides every few years.",
+  "bio": "Managed Manchester United from 1986 to 2013, winning 13 Premier League titles and two Champions Leagues (1999, 2008).",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "arsene-wenger",
+  "name": "Arsène Wenger",
+  "nationality_id": "france",
+  "tactical_style": "Fluid, passing-based attacking football with an emphasis on technical players and modern sports science.",
+  "bio": "Managed Arsenal from 1996 to 2018, winning three league titles (including the unbeaten 2003-04 'Invincibles' season) and a record seven FA Cups.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "jurgen-klopp",
+  "name": "Jürgen Klopp",
+  "nationality_id": "germany",
+  "tactical_style": "Gegenpressing, high-tempo vertical football and emotional leadership.",
+  "bio": "Won two Bundesliga titles with Borussia Dortmund, then took Liverpool to Champions League (2019) and Premier League (2020) glory before leaving in 2024.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "rinus-michels",
+  "name": "Rinus Michels",
+  "nationality_id": "netherlands",
+  "tactical_style": "The architect of Total Football: interchangeable positions, high pressing and constant movement.",
+  "bio": "Coached Ajax to the 1971 European Cup and the Netherlands to the 1974 World Cup final; later managed Barcelona, where he helped lay the foundations for Cruyff's later influence.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "arrigo-sacchi",
+  "name": "Arrigo Sacchi",
+  "nationality_id": "italy",
+  "tactical_style": "Zonal marking, a high defensive line and collective pressing, a radical shift from Italian catenaccio.",
+  "bio": "Managed AC Milan from 1987 to 1991, winning back-to-back European Cups in 1989 and 1990 with a revolutionary pressing system.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "jose-mourinho",
+  "name": "José Mourinho",
+  "nationality_id": "portugal",
+  "tactical_style": "Pragmatic, tactically meticulous football built on defensive organisation and devastating counter-attacks.",
+  "bio": "Won the Champions League with Porto (2004) and Inter Milan (2010), and league titles in four countries.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "marcelo-bielsa",
+  "name": "Marcelo Bielsa",
+  "nationality_id": "argentina",
+  "tactical_style": "Man-to-man pressing, relentless intensity and intricate positional rotations; hugely influential on a generation of coaches.",
+  "bio": "Nicknamed 'El Loco', Bielsa managed Argentina, Chile, Athletic Club, Marseille and Leeds United; Pep Guardiola has called him the best manager in the world.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bill-shankly",
+  "name": "Bill Shankly",
+  "nationality_id": "scotland",
+  "tactical_style": "Simple, fast passing football built on collective belief and fitness.",
+  "bio": "Took Liverpool from the Second Division in 1959 to three league titles and an FA Cup, laying the foundations for the club's later European dominance.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "matt-busby",
+  "name": "Sir Matt Busby",
+  "nationality_id": "scotland",
+  "tactical_style": "Attacking football built on youth, famously with the 'Busby Babes'.",
+  "bio": "Rebuilt Manchester United after the 1958 Munich air disaster, leading them to the 1968 European Cup, the first won by an English club.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "brian-clough",
+  "name": "Brian Clough",
+  "nationality_id": "england",
+  "tactical_style": "Simple, disciplined football built on strong personalities and collective spirit.",
+  "bio": "Took Nottingham Forest from the Second Division to the league title and then back-to-back European Cups in 1979 and 1980.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "herbert-chapman",
+  "name": "Herbert Chapman",
+  "nationality_id": "england",
+  "tactical_style": "Pioneer of the W-M formation, a response to the 1925 offside rule change.",
+  "bio": "Won league titles with Huddersfield Town and Arsenal in the 1920s and 1930s and was among the first managers to embrace floodlights, numbered shirts and tactical innovation.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "helenio-herrera",
+  "name": "Helenio Herrera",
+  "nationality_id": "argentina",
+  "tactical_style": "Catenaccio: a sweeper behind a man-marking defence and swift counter-attacks.",
+  "bio": "Coached 'Grande Inter' to back-to-back European Cups in 1964 and 1965, defining Italian football's defensive reputation.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

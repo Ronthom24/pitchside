@@ -1,0 +1,82 @@
+[
+ {
+  "club_a_id": "real-madrid",
+  "club_b_id": "barcelona",
+  "name": "El Clásico",
+  "summary": "The biggest fixture in Spanish football, layered with historic political and cultural tension between Madrid (the Spanish capital/establishment) and Barcelona (a symbol of Catalan identity).",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "manchester-united",
+  "club_b_id": "liverpool",
+  "name": "Manchester United v Liverpool",
+  "summary": "A rivalry rooted in the two cities' industrial-era competition, intensified by both clubs' status as England's most decorated sides by trophy count.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "ac-milan",
+  "club_b_id": "inter-milan",
+  "name": "Derby della Madonnina",
+  "summary": "Milan's two clubs share the San Siro stadium; the derby is named after the Madonnina statue visible from the ground.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "arsenal",
+  "club_b_id": "manchester-united",
+  "name": "Arsenal v Manchester United",
+  "summary": "Defined by title-race collisions through the late 1990s and 2000s between Arsène Wenger's and Sir Alex Ferguson's sides.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "celtic",
+  "club_b_id": "rangers",
+  "name": "The Old Firm",
+  "summary": "Glasgow's two giants have dominated Scottish football for over a century; the rivalry is entwined with the city's religious and social history.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "boca-juniors",
+  "club_b_id": "river-plate",
+  "name": "Superclásico",
+  "summary": "Buenos Aires' great derby, often named among the most intense in world sport; both clubs come from the city's port and working-class districts.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "mohun-bagan-super-giant",
+  "club_b_id": "east-bengal",
+  "name": "Kolkata Derby",
+  "summary": "One of Asia's oldest football rivalries, dating back to the 1920s; it traditionally split Kolkata along regional-origin lines (the 'Ghoti' and 'Bangal' communities).",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "tottenham-hotspur",
+  "club_b_id": "arsenal",
+  "name": "North London Derby",
+  "summary": "A neighbourhood rivalry intensified when Arsenal moved from south-east to north London in 1913; both clubs have competed for top-four places for decades.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "liverpool",
+  "club_b_id": "everton",
+  "name": "Merseyside Derby",
+  "summary": "Both clubs share a city and a history: Liverpool were founded in 1892 after Everton left Anfield, so the rivalry began with a dispute over the very ground Liverpool now call home.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "club_a_id": "manchester-united",
+  "club_b_id": "manchester-city",
+  "name": "Manchester Derby",
+  "summary": "The city rivalry grew from a one-sided affair into a title race, particularly after City's rise in the 2010s.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

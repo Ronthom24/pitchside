@@ -1,0 +1,164 @@
+[
+ {
+  "id": "premier-league",
+  "name": "Premier League",
+  "category": "domestic_league",
+  "external_ids": {
+   "football-data.org": "PL"
+  },
+  "country_id": "england",
+  "tier": 1,
+  "founded_year": 1992,
+  "format_summary": "20 clubs play each other home and away (38 matches each) across a single table; the champion is crowned on points, with relegation for the bottom three.",
+  "history_summary": "Formed in 1992 when the old First Division clubs broke away from the Football League to negotiate their own TV rights, turning English top-flight football into the world's richest league.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "la-liga",
+  "name": "La Liga",
+  "category": "domestic_league",
+  "external_ids": {
+   "football-data.org": "PD"
+  },
+  "country_id": "spain",
+  "tier": 1,
+  "founded_year": 1929,
+  "format_summary": "20 clubs play a double round-robin (38 games each); top finisher wins the title, bottom three are relegated.",
+  "history_summary": "Spain's top division since 1929, historically dominated by Real Madrid and Barcelona, whose rivalry (El Clásico) is one of the biggest fixtures in world football.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "serie-a",
+  "name": "Serie A",
+  "category": "domestic_league",
+  "external_ids": {
+   "football-data.org": "SA"
+  },
+  "country_id": "italy",
+  "tier": 1,
+  "founded_year": 1898,
+  "format_summary": "20 clubs, double round-robin, 38 matches each; champion decided by points, bottom three relegated.",
+  "history_summary": "Italy's top flight, famous for its tactical, defensively disciplined football through the 1990s-2000s ('Catenaccio' era) and historically one of Europe's strongest leagues.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "bundesliga",
+  "name": "Bundesliga",
+  "category": "domestic_league",
+  "external_ids": {
+   "football-data.org": "BL1"
+  },
+  "country_id": "germany",
+  "tier": 1,
+  "founded_year": 1963,
+  "format_summary": "18 clubs play 34 matches each in a double round-robin; bottom two are relegated and the third-from-bottom enters a relegation play-off.",
+  "history_summary": "West Germany's clubs unified into a single national top division in 1963; Bayern Munich have been its dominant force for decades.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "ligue-1",
+  "name": "Ligue 1",
+  "category": "domestic_league",
+  "external_ids": {
+   "football-data.org": "FL1"
+  },
+  "country_id": "france",
+  "tier": 1,
+  "founded_year": 1932,
+  "format_summary": "18 clubs play a double round-robin (34 matches each); champion by points, bottom clubs relegated.",
+  "history_summary": "France's top division, long known as a proving ground for young talent before big-money moves abroad; Paris Saint-Germain have dominated since Qatari investment arrived in 2011.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "champions-league",
+  "name": "UEFA Champions League",
+  "category": "continental_club",
+  "external_ids": {
+   "football-data.org": "CL"
+  },
+  "country_id": null,
+  "founded_year": 1955,
+  "format_summary": "Europe's top clubs (qualified via domestic league position) play a league phase against several opponents, then progress through knockout rounds to a single-match final.",
+  "history_summary": "Originally the European Cup (1955), open only to national champions; rebranded and expanded into the Champions League in 1992. The most prestigious club competition in world football.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "europa-league",
+  "name": "UEFA Europa League",
+  "category": "continental_club",
+  "country_id": null,
+  "founded_year": 1971,
+  "format_summary": "Europe's second-tier continental club competition, run in parallel to the Champions League with clubs entering via domestic league position or cup performance.",
+  "history_summary": "Grew out of the UEFA Cup (1971), rebranded as the Europa League in 2009.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "conference-league",
+  "name": "UEFA Conference League",
+  "category": "continental_club",
+  "country_id": null,
+  "founded_year": 2021,
+  "format_summary": "UEFA's third-tier continental club competition, giving smaller/lower-ranked clubs a European pathway.",
+  "history_summary": "Launched in 2021 as the newest of UEFA's three club competitions.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "world-cup",
+  "name": "FIFA World Cup",
+  "category": "international",
+  "external_ids": {
+   "football-data.org": "WC"
+  },
+  "country_id": null,
+  "founded_year": 1930,
+  "format_summary": "National teams qualify by confederation; the finals run group stages followed by knockout rounds to a single final, held every four years.",
+  "history_summary": "First held in Uruguay in 1930. The most-watched sporting event on Earth; Brazil have won a record five titles.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "euros",
+  "name": "UEFA European Championship",
+  "category": "international",
+  "external_ids": {
+   "football-data.org": "EC"
+  },
+  "country_id": null,
+  "founded_year": 1960,
+  "format_summary": "European national teams qualify, then contest group stages and knockout rounds every four years.",
+  "history_summary": "First held in 1960 as the European Nations' Cup; Spain has won a record four titles.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "copa-america",
+  "name": "Copa América",
+  "category": "international",
+  "country_id": null,
+  "founded_year": 1916,
+  "format_summary": "South American national teams (often joined by invited guest nations) play group and knockout stages.",
+  "history_summary": "The oldest international continental football competition in the world, first held in 1916; Argentina and Uruguay share the most titles.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ },
+ {
+  "id": "isl",
+  "name": "Indian Super League",
+  "category": "domestic_league",
+  "country_id": "india",
+  "tier": 1,
+  "founded_year": 2013,
+  "format_summary": "Clubs play a round-robin regular season followed by playoffs to determine the champion.",
+  "history_summary": "Launched in 2014 (founded 2013) to grow football's profile in India alongside cricket; recognised by the AIFF as the country's top division.",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2025-26"
+ }
+]

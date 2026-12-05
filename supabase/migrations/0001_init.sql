@@ -21,6 +21,7 @@ create table if not exists public.fixtures (
   home_goals int, away_goals int,
   winner text,
   lineups jsonb,                               -- null unless the feed supplies it
+  detail jsonb,                                -- goals with minutes, red cards: null unless supplied
   source text not null default 'football-data.org',
   fetched_at timestamptz not null default now()
 );

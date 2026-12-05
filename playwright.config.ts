@@ -11,5 +11,5 @@ export default defineConfig({
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
     { name: 'mobile-375', use: { ...devices['Desktop Chrome'], viewport: { width: 375, height: 800 }, isMobile: true, hasTouch: true } },
   ],
-  webServer: { command: 'npm run build && npm run start', url: 'http://localhost:3100', reuseExistingServer: !process.env.CI, timeout: 240_000 },
+  webServer: { command: 'npm run build && npm run start', env: { PITCHSIDE_FAKE_DATA: '1' }, url: 'http://localhost:3100', reuseExistingServer: !process.env.CI, timeout: 240_000 },
 })

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { Flame, Zap, Trophy } from 'lucide-react'
 import ClubBadge from '@/components/ClubBadge'
+import ClubFeed from "@/components/ClubFeed"
 import FollowButton from '@/components/FollowButton'
 import { useUserState } from '@/lib/state/store'
 import { footballIq, isDone, streakOf, totalXp, IQ_WEIGHTS } from '@/lib/state/model'
@@ -68,7 +69,7 @@ export default function MeDashboard() {
             ))}
           </ul>
         )}
-        <div id="club-feed" data-slot="club-feed" />
+        <ClubFeed />
       </section>
 
       <section className="mt-12" aria-labelledby="players-h">

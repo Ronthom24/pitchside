@@ -543,6 +543,38 @@
   "as_of": "2025-26"
  },
  {
+  "id": "womens-football",
+  "title": "Women's football: history and how it is organised",
+  "summary": "A long history, a ban, and a fast-growing modern game.",
+  "body_markdown": "Women have played organised football for over a century. In England, a match between Dick, Kerr Ladies and St Helens Ladies on Boxing Day 1920 at Goodison Park drew a crowd widely reported at around 53,000.\n\n## The ban\nIn December 1921 the English Football Association told its member clubs to refuse their grounds to women's matches. The ban stayed until 1971, and it held the English women's game back for fifty years. Other countries followed different paths, which is part of why the United States and Scandinavia built strong women's teams early.\n\n## The modern game\n- The first FIFA Women's World Cup was played in 1991 in China. The United States won it.\n- England's top division, the Women's Super League, launched in 2011 and its top tier has been fully professional since the 2018-19 season.\n- The United States has the National Women's Soccer League (NWSL), and Spain has Liga F. Spanish club Barcelona have been a dominant force in Europe in recent years.\n- The UEFA Women's Champions League is the continental club competition. It replaced the UEFA Women's Cup in 2009-10.\n- Spain won the 2023 Women's World Cup, and England won Euro 2022 at Wembley.\n\n## What is the same, what is different\nThe Laws of the Game are the same: the same pitch, goals and offside rule. What differs is mostly the structure around the game: budgets, how many matches are televised, and how many clubs are fully professional. Pitchside covers women's competitions in the learning path, clubs and history. Live fixtures are not available from our free data source yet.",
+  "quiz": [
+   {
+    "question": "In what year was the first FIFA Women's World Cup played?",
+    "options": [
+     "1971",
+     "1991",
+     "2011"
+    ],
+    "answer": 1,
+    "explanation": "The first FIFA Women's World Cup was in China in 1991, won by the United States."
+   },
+   {
+    "question": "What did the English FA do in December 1921?",
+    "options": [
+     "Created a women's league",
+     "Banned women's matches from member clubs' grounds",
+     "Merged with the men's league"
+    ],
+    "answer": 1,
+    "explanation": "The ban lasted until 1971."
+   }
+  ],
+  "related_glossary_ids": [],
+  "track": "fan",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
   "id": "understanding-formations",
   "title": "Understanding formations",
   "summary": "How the same eleven players can be arranged differently.",
@@ -835,5 +867,233 @@
   "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
   "as_of": "2025-26"
+ },
+ {
+  "id": "xg-explained",
+  "title": "Expected goals: what xG can and cannot tell you",
+  "summary": "How shot quality is measured, and the traps in reading it.",
+  "body_markdown": "Expected goals (xG) gives every shot a number between 0 and 1: the chance that a typical shot like it becomes a goal. A header from six yards might be 0.35. A shot from 35 yards might be 0.02. A penalty is usually around 0.76 to 0.79.\n\n## How it is built\nA model looks at many thousands of past shots and learns which features predict goals: distance, angle, body part, whether it came from a set piece, and, in richer models, the position of the goalkeeper and defenders. Different data providers use different models, so **the same shot can have slightly different xG in different sources**. Never compare one provider's numbers with another's.\n\n## Using it well\n- **Add up a match.** If one team had 2.4 xG and the other 0.6, the first created much better chances, whatever the score was.\n- **Use npxG for attackers.** Penalties inflate xG; non-penalty xG shows open-play threat.\n- **Compare xG with goals.** A striker who scores far more than his xG may be an excellent finisher, or may be lucky. Over one season it is mostly noise; over several seasons it becomes informative.\n- **Use xG against, too.** A goalkeeper who concedes fewer goals than the xG on target they faced is performing above average.\n\n## Traps\n1. **Small samples.** One match tells you little. Ten matches tell you more.\n2. **Quality is not quantity.** Twenty shots of 0.03 xG each is still under one goal.\n3. **It ignores game state.** A team that leads 2-0 will often have lower xG simply because it stops attacking.\n4. **It is not a prediction.** xG describes chances created, not who will win next week.\n\nYou can see all of this in our classic-match pages, where every shot is plotted and sized by its xG.",
+  "quiz": [
+   {
+    "question": "Which result tells you more about chance quality?",
+    "options": [
+     "A 1-0 scoreline",
+     "2.4 xG against 0.6 xG",
+     "Possession percentages"
+    ],
+    "answer": 1,
+    "explanation": "xG sums the quality of each shot, so it says who created the better chances."
+   },
+   {
+    "question": "Why use npxG for a striker?",
+    "options": [
+     "Penalties are excluded, so it shows open-play threat",
+     "It counts only headers",
+     "It includes the goalkeeper's saves"
+    ],
+    "answer": 0,
+    "explanation": "A penalty carries a very high xG, which can flatter a striker."
+   },
+   {
+    "question": "Two providers give the same shot different xG. What does that mean?",
+    "options": [
+     "One of them is broken",
+     "They use different models, so don't mix their numbers",
+     "xG is random"
+    ],
+    "answer": 1,
+    "explanation": "Models differ; stay within one source."
+   }
+  ],
+  "related_glossary_ids": [
+   "xg",
+   "xa",
+   "npxg",
+   "shot-map"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "measuring-the-press",
+  "title": "Measuring the press",
+  "summary": "PPDA, recoveries and why a number alone can mislead.",
+  "body_markdown": "Earlier lessons showed what a press looks like. Analysts try to put a number on it.\n\n## PPDA\n**Passes allowed Per Defensive Action (PPDA)** counts how many passes the opposition makes in its build-up zone for each tackle, interception, challenge or foul by the pressing team. Lower means they interrupt play sooner. A team with a PPDA near 8 is pressing hard; one near 14 is happy to let the opponent have the ball.\n\n## Other measures\n- **High turnovers**: possessions won in the attacking part of the pitch, especially those that lead to a shot within a few seconds. This is the *result* of a press.\n- **Pressures**: how many times a player closes down an opponent in possession (available from event data providers).\n- **Time to recover the ball** after losing it: central to gegenpressing.\n\n## Why one number misleads\n1. **Style is not quality.** Some excellent teams defend deep on purpose, so their PPDA is high and that is fine.\n2. **Game state matters.** Teams that lead press less; teams that trail press more.\n3. **Opposition matters.** Pressing a goalkeeper who kicks long is pointless; pressing a team that insists on short passing is easy.\n4. **Pressing and winning the ball are different.** A team can press all game and win few turnovers if the opponent beats the press.\n\nTreat PPDA as the start of a question (how and where does this team win the ball?) and then watch the matches.",
+  "quiz": [
+   {
+    "question": "A lower PPDA means...",
+    "options": [
+     "A less aggressive press",
+     "A more intense press",
+     "More possession"
+    ],
+    "answer": 1,
+    "explanation": "Fewer passes are allowed per defensive action, so the team interrupts play sooner."
+   },
+   {
+    "question": "Why can a good team have a high PPDA?",
+    "options": [
+     "It is lazy",
+     "It chooses to defend deep and counter-attack",
+     "PPDA is only for goalkeepers"
+    ],
+    "answer": 1,
+    "explanation": "Style is not quality: a low block produces a high PPDA by design."
+   }
+  ],
+  "related_glossary_ids": [
+   "ppda",
+   "press",
+   "high-press"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "reading-build-up",
+  "title": "Reading build-up play with data",
+  "summary": "Progressive passes, passing networks and what they show.",
+  "body_markdown": "Build-up is how a team moves the ball from its own goal towards the opponent's. Data can show the *shape* of that movement.\n\n## Passing networks\nA **passing network** plots each starter at his average passing position and draws lines between players who pass to each other often; thicker lines mean more passes. It shows who the play runs through and how wide or narrow the team plays. Open any of our classic matches to see two side by side. A few reading rules:\n- The networks are drawn from the first minutes of the match, before substitutions, so every player on the pitch is the same.\n- Full-backs who sit very high and central on the diagram are probably playing as midfielders in possession (an **inverted full-back**).\n- A network with one fat line between two centre-backs but few lines forward suggests the team struggles to progress.\n\n## Progression\n**Progressive passes and carries** move the ball a set distance towards the opponent's goal (providers define the distance differently). They help identify the players who actually advance the play, rather than just recycle it.\n\n## What the numbers can't say\nPossession can be sterile. A team can make hundreds of passes in front of the opposition block and create nothing. That's why we pair passing networks with shot maps: the network shows how the ball moved, the shot map shows what it produced.",
+  "quiz": [
+   {
+    "question": "What does a thicker line in a passing network mean?",
+    "options": [
+     "A longer pass",
+     "More passes between those two players",
+     "A goal was assisted"
+    ],
+    "answer": 1,
+    "explanation": "Thickness scales with the number of passes between the pair."
+   },
+   {
+    "question": "Why are networks drawn only until the first substitution?",
+    "options": [
+     "Substitutes can't pass",
+     "So all players shown were on the pitch the whole time",
+     "To save space"
+    ],
+    "answer": 1,
+    "explanation": "Averages would otherwise mix different players in the same role."
+   }
+  ],
+  "related_glossary_ids": [
+   "pass-network",
+   "ball-progression",
+   "inverted-full-back",
+   "positional-play"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "roles-and-scouting",
+  "title": "Roles and scouting",
+  "summary": "Why a position is not a role, and how clubs compare players fairly.",
+  "body_markdown": "Two midfielders can both be listed as \"CM\" and do completely different jobs. A **role** describes what a player does in a team's system: a deep-lying playmaker, a box-to-box runner, a pressing forward.\n\n## From role to shortlist\nScouting usually starts with the job, not the name:\n1. **Define the role** the team needs (\"a left-footed centre-back who is comfortable receiving under pressure\").\n2. **Pick the measures** that describe that job (progressive passes, aerial duels won, pressures).\n3. **Compare with peers** using **percentile ranks**: how does the player compare with others in the same position?\n4. **Adjust for context.** Strong numbers in a weaker league or a dominant team do not automatically transfer.\n5. **Watch the player.** Data narrows the list, video and live scouting decide.\n\n## Pitfalls\n- **Sample size.** A few hundred minutes can mislead.\n- **System effects.** A winger who looks like a creative genius in a team that sees a lot of the ball may have fewer chances in a more balanced side.\n- **Age curves and injuries**, which numbers hide.\n- **Fit.** A star in one system may be a poor fit in another.\n\nThe same method works in reverse: it is how you can judge whether your own club's signings were good ones.",
+  "quiz": [
+   {
+    "question": "What is a percentile rank?",
+    "options": [
+     "A player's league position",
+     "How a player compares with peers on a measure",
+     "The price paid"
+    ],
+    "answer": 1,
+    "explanation": "The 90th percentile means better than 90% of comparable players."
+   },
+   {
+    "question": "What should scouting start with?",
+    "options": [
+     "The most famous names",
+     "The role the team needs",
+     "The cheapest players"
+    ],
+    "answer": 1,
+    "explanation": "Define the job first, then find people who do it."
+   }
+  ],
+  "related_glossary_ids": [
+   "percentile-rank",
+   "deep-lying-playmaker",
+   "box-to-box"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "club-finance",
+  "title": "Club finance: where the money comes from and goes",
+  "summary": "Revenue, wages, transfer accounting and the rules that limit spending.",
+  "body_markdown": "## Where clubs earn\n- **Broadcasting**: money from television and streaming rights, often the largest share, and heavily dependent on the league.\n- **Commercial**: sponsorship, shirt deals, merchandise.\n- **Matchday**: tickets and hospitality. Big for stadium-rich clubs, small for others.\n- **Player trading and prize money** (for example Champions League participation).\n\n## Where it goes\nThe biggest cost is usually **wages**. Analysts watch the **wage-to-revenue ratio**; a high ratio leaves little room for error.\n\n## How transfer fees appear in accounts\nUnder **amortisation**, a fee is spread over the length of the player's contract. A club signing someone for 50 million on a five-year deal books about 10 million per year, while the cash may leave in instalments. This is why contract length matters in modern finance rules.\n\n## The rules\nLeagues and UEFA limit how much clubs can lose or spend. The Premier League's **profit and sustainability rules** limit losses over a rolling three-year period; UEFA has rules that cap squad costs relative to revenue. The limits and definitions change over time, so check the current regulations before quoting numbers.\n\n## Ownership\nModels differ: investor-owned clubs, listed clubs, and **member-owned** clubs such as Real Madrid and Barcelona. Germany's \"50+1\" rule normally gives members control of voting rights, with exceptions.",
+  "quiz": [
+   {
+    "question": "A 50 million fee on a five-year contract appears in accounts as about...",
+    "options": [
+     "50 million in year one",
+     "10 million a year",
+     "Nothing"
+    ],
+    "answer": 1,
+    "explanation": "Amortisation spreads the fee evenly across the contract."
+   },
+   {
+    "question": "What is typically a club's largest cost?",
+    "options": [
+     "Stadium food",
+     "Player wages",
+     "Travel"
+    ],
+    "answer": 1,
+    "explanation": "Wages dominate most clubs' costs."
+   }
+  ],
+  "related_glossary_ids": [
+   "amortisation",
+   "psr",
+   "socios",
+   "transfer-window"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "competition-formats",
+  "title": "Competition formats and why they matter",
+  "summary": "Leagues, groups and knockouts: what each format rewards.",
+  "body_markdown": "The format of a competition decides what kind of team wins it.\n\n## Round-robin leagues\nEvery team plays everyone, home and away. Over 38 matches luck evens out, so the **best team usually wins**. This is why a league title is considered the truest test.\n\n## Knockouts\nOne bad day ends your tournament. Knockouts reward resilience and tactical flexibility, and they produce upsets. Ties level after 90 minutes may go to extra time and a penalty shootout. Since 2021, UEFA competitions no longer use the away-goals rule.\n\n## Groups into knockouts\nThe World Cup mixes both: small groups, then knockouts. From 2026 the World Cup has 48 teams in 12 groups of four; the top two in each group and the eight best third-placed teams reach a round of 32.\n\n## The Champions League league phase\nFrom 2024-25 the Champions League replaced its group stage with a single league phase of 36 teams. Each club plays eight different opponents, then the table decides who goes straight to the knockouts and who goes through a play-off round.\n\n## What to ask of any format\n- How many matches does a team play, and against whom? (Strength of schedule differs.)\n- How much does a single match decide?\n- Does the format punish losing early, or allow recovery?",
+  "quiz": [
+   {
+    "question": "Which format most often crowns the best team?",
+    "options": [
+     "Single knockout",
+     "A full home-and-away league",
+     "A penalty shootout"
+    ],
+    "answer": 1,
+    "explanation": "Over many matches, luck evens out."
+   },
+   {
+    "question": "How many teams are in the World Cup from 2026?",
+    "options": [
+     "32",
+     "36",
+     "48"
+    ],
+    "answer": 2,
+    "explanation": "The 2026 World Cup has 48 teams."
+   }
+  ],
+  "related_glossary_ids": [
+   "aggregate",
+   "relegation"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
  }
 ]

@@ -9,7 +9,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 10,
+  "day": 24
  },
  {
   "id": "fa-founded",
@@ -21,7 +23,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 10,
+  "day": 26
  },
  {
   "id": "fa-cup-first",
@@ -33,7 +37,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 3,
+  "day": 16
  },
  {
   "id": "first-international",
@@ -45,7 +51,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 11,
+  "day": 30
  },
  {
   "id": "football-league",
@@ -57,7 +65,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 9,
+  "day": 8
  },
  {
   "id": "penalty-introduced",
@@ -81,7 +91,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 5,
+  "day": 21
  },
  {
   "id": "offside-1925",
@@ -109,7 +121,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 7,
+  "day": 13
  },
  {
   "id": "india-1950",
@@ -135,7 +149,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 7,
+  "day": 16
  },
  {
   "id": "asian-games-1951",
@@ -161,7 +177,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 7,
+  "day": 4
  },
  {
   "id": "european-cup-1955",
@@ -191,7 +209,9 @@
   ],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 2,
+  "day": 6
  },
  {
   "id": "brazil-1958",
@@ -205,7 +225,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 6,
+  "day": 29
  },
  {
   "id": "india-1956",
@@ -231,7 +253,9 @@
   ],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 5,
+  "day": 25
  },
  {
   "id": "united-1968",
@@ -248,7 +272,9 @@
    "champions-league"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 5,
+  "day": 29
  },
  {
   "id": "cards-1970",
@@ -274,7 +300,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 6,
+  "day": 21
  },
  {
   "id": "ajax-total-football",
@@ -302,7 +330,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 7,
+  "day": 7
  },
  {
   "id": "forest-1979",
@@ -328,7 +358,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 6,
+  "day": 29
  },
  {
   "id": "milan-sacchi",
@@ -356,7 +388,9 @@
    "premier-league"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 8,
+  "day": 15
  },
  {
   "id": "backpass-1992",
@@ -394,7 +428,9 @@
   "related_club_ids": [],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 12,
+  "day": 15
  },
  {
   "id": "invincibles-2004",
@@ -427,7 +463,9 @@
    "champions-league"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 5,
+  "day": 25
  },
  {
   "id": "spain-2008-2012",
@@ -470,7 +508,9 @@
    "isl"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 10,
+  "day": 12
  },
  {
   "id": "germany-2014",
@@ -484,7 +524,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 7,
+  "day": 8
  },
  {
   "id": "leicester-2016",
@@ -555,7 +597,9 @@
    "world-cup"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 12,
+  "day": 18
  },
  {
   "id": "city-treble-2023",
@@ -569,7 +613,9 @@
   ],
   "related_competition_ids": [],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 6,
+  "day": 10
  },
  {
   "id": "leverkusen-2024",
@@ -599,7 +645,9 @@
    "euros"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 7,
+  "day": 14
  },
  {
   "id": "psg-2025",
@@ -616,7 +664,9 @@
    "champions-league"
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "month": 5,
+  "day": 31
  },
  {
   "id": "wc-2026-expansion",
@@ -631,5 +681,109 @@
   ],
   "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
   "as_of": "2025-26"
+ },
+ {
+  "id": "dick-kerr-1920",
+  "year": 1920,
+  "era": "early-international",
+  "category": "womens-football",
+  "title": "Dick, Kerr Ladies draw a huge crowd",
+  "summary": "A women's match at Goodison Park on Boxing Day 1920 drew a crowd widely reported at around 53,000, showing how popular the women's game had become.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12",
+  "month": 12,
+  "day": 26
+ },
+ {
+  "id": "fa-ban-1921",
+  "year": 1921,
+  "era": "early-international",
+  "category": "womens-football",
+  "title": "The FA bans women's football from its clubs' grounds",
+  "summary": "In December 1921 the English FA told its member clubs to refuse their grounds to women's matches. The ban lasted until 1971.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12",
+  "month": 12,
+  "day": 5
+ },
+ {
+  "id": "wwc-1991",
+  "year": 1991,
+  "era": "total-football",
+  "category": "womens-football",
+  "title": "The first FIFA Women's World Cup",
+  "summary": "Played in China in 1991, with the United States beating Norway in the final.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "womens-world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12",
+  "month": 11,
+  "day": 30
+ },
+ {
+  "id": "wsl-2011",
+  "year": 2011,
+  "era": "global",
+  "category": "womens-football",
+  "title": "The Women's Super League launches",
+  "summary": "England's top women's league began in 2011; its top tier has been fully professional since 2018-19.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "wsl"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "ballon-dor-feminin-2018",
+  "year": 2018,
+  "era": "global",
+  "category": "womens-football",
+  "title": "The first Ballon d'Or Féminin",
+  "summary": "Norway's Ada Hegerberg won the first women's Ballon d'Or in December 2018.",
+  "related_club_ids": [],
+  "related_competition_ids": [],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12",
+  "month": 12,
+  "day": 3
+ },
+ {
+  "id": "euro-2022-women",
+  "year": 2022,
+  "era": "global",
+  "category": "womens-football",
+  "title": "England win Women's Euro 2022",
+  "summary": "England beat Germany 2-1 after extra time in front of a record crowd at Wembley to win their first major women's title.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "womens-euros"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12",
+  "month": 7,
+  "day": 31
+ },
+ {
+  "id": "wwc-2023",
+  "year": 2023,
+  "era": "global",
+  "category": "womens-football",
+  "title": "Spain win the Women's World Cup",
+  "summary": "Spain beat England 1-0 in the 2023 final in Sydney to win their first Women's World Cup.",
+  "related_club_ids": [],
+  "related_competition_ids": [
+   "womens-world-cup"
+  ],
+  "source": "Widely documented historical record; cross-check against FIFA/UEFA/federation archives",
+  "as_of": "2026-12",
+  "month": 8,
+  "day": 20
  }
 ]

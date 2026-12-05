@@ -166,5 +166,13 @@
   "confederation": "UEFA",
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
   "as_of": "2025-26"
+ },
+ {
+  "id": "australia",
+  "name": "Australia",
+  "flag_emoji": "🇦🇺",
+  "confederation": "AFC",
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
  }
 ]

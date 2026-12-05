@@ -15,7 +15,7 @@ export const Stadium = z.object({
 export const Competition = z.object({
   id: z.string(), name: z.string(), category: z.string(), external_ids: z.record(z.string(), z.string()).default({}),
   country_id: z.string().nullable(), tier: z.number().nullish(), founded_year: nn,
-  format_summary: ns, history_summary: ns, ...Base,
+  format_summary: ns, history_summary: ns, women: z.boolean().default(false), ...Base,
 })
 export const Manager = z.object({
   id: z.string(), name: z.string(), nationality_id: ns, tactical_style: ns, bio: ns, ...Base,
@@ -32,7 +32,7 @@ export const CareerStint = z.object({ club_name: z.string(), club_id: ns, start_
 export const Player = z.object({
   id: z.string(), name: z.string(), full_name: ns, nationality_id: z.string(), position: z.string(),
   current_club_id: ns, is_retired: z.boolean().default(false), playing_style: ns, bio: ns,
-  birth_date: ns, death_date: ns, career: z.array(CareerStint), ...Base,
+  birth_date: ns, death_date: ns, career: z.array(CareerStint), women: z.boolean().default(false), ...Base,
 })
 export const Honour = z.object({
   club_id: z.string(), competition_name: z.string(), count: z.number(), scope: z.string(), years: z.array(z.number()).optional(), ...Base,

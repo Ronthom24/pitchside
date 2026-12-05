@@ -694,5 +694,106 @@
   ],
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
   "as_of": "2025-26"
+ },
+ {
+  "id": "ppda",
+  "term": "PPDA",
+  "category": "analysis",
+  "short_definition": "Passes allowed Per Defensive Action: how many passes a team lets the opponent make before it tackles, intercepts or fouls, in the opponent's build-up zone. Lower means a more intense press.",
+  "long_explanation": "It is usually counted in the part of the pitch furthest from the pressing team's own goal. It measures how quickly a team tries to win the ball, not whether the press works, and it is distorted by teams who sit deep on purpose.",
+  "example": null,
+  "related_terms": [
+   "press",
+   "high-press"
+  ],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "npxg",
+  "term": "Non-penalty xG (npxG)",
+  "category": "analysis",
+  "short_definition": "Expected goals with penalties removed.",
+  "long_explanation": "A penalty is worth a very high xG on its own, so including it can flatter a striker. npxG shows open-play and set-piece threat only.",
+  "example": null,
+  "related_terms": [
+   "xg"
+  ],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "pass-network",
+  "term": "Passing network",
+  "category": "analysis",
+  "short_definition": "A diagram of a team's average passing positions with lines showing how often players pass to each other.",
+  "long_explanation": "It reveals a team's shape in possession and which players the play runs through. It says nothing about passes that were not completed, or about what happened after substitutions.",
+  "example": null,
+  "related_terms": [
+   "positional-play"
+  ],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "shot-map",
+  "term": "Shot map",
+  "category": "analysis",
+  "short_definition": "A pitch diagram showing where each shot was taken from, usually sized by its xG.",
+  "long_explanation": null,
+  "example": null,
+  "related_terms": [
+   "xg"
+  ],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "amortisation",
+  "term": "Amortisation",
+  "category": "finance",
+  "short_definition": "Accounting for a transfer fee by spreading it evenly over the length of the player's contract.",
+  "long_explanation": "A club that pays 60 million for a player on a five-year deal books 12 million a year in its accounts, even though the cash may be paid in instalments. This is why long contracts make signings look cheaper on paper.",
+  "example": null,
+  "related_terms": [
+   "transfer-window"
+  ],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "psr",
+  "term": "Profit and sustainability rules (PSR)",
+  "category": "finance",
+  "short_definition": "Premier League rules that limit how much a club can lose over a rolling three-year period.",
+  "long_explanation": "UEFA has its own rules that cap what clubs spend on their squads relative to what they earn. The exact limits change, so check the current regulations before quoting a number.",
+  "example": null,
+  "related_terms": [
+   "transfer-window"
+  ],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "percentile-rank",
+  "term": "Percentile rank",
+  "category": "analysis",
+  "short_definition": "Where a player sits compared with peers: the 90th percentile means better than 90% of comparable players on that measure.",
+  "long_explanation": "Scouts compare players in the same position and, ideally, similar leagues. A great percentile in a weaker league may not carry over.",
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "socios",
+  "term": "Member-owned club",
+  "category": "finance",
+  "short_definition": "A club owned by its members rather than by a company or an individual.",
+  "long_explanation": "Real Madrid and Barcelona are the best-known examples. In Germany the \"50+1\" rule means members normally keep a controlling share of the club's voting rights, with some exceptions.",
+  "example": null,
+  "related_terms": [],
+  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+  "as_of": "2026-12"
  }
 ]

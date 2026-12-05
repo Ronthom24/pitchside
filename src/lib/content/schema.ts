@@ -28,6 +28,11 @@ export const Club = z.object({
   typical_formation: ns, playing_style_summary: ns,
   history_summary: ns, culture_summary: ns, identity_tags: z.array(z.string()), ...Base,
 })
+// Light record imported from Wikidata for clubs we have not written up. Anything unknown stays null.
+export const ClubListing = z.object({
+  id: z.string(), name: z.string(), country_id: z.string(), city: ns, founded_year: nn, league: ns, stadium: ns,
+  wikidata: z.string().regex(/^Q\d+$/), ...Base,
+})
 export const CareerStint = z.object({ club_name: z.string(), club_id: ns, start_year: z.number(), end_year: nn })
 export const Player = z.object({
   id: z.string(), name: z.string(), full_name: ns, nationality_id: z.string(), position: z.string(),
@@ -60,6 +65,7 @@ export const HistoryEvent = z.object({
 export const HistoryEra = z.object({ id: z.string(), label: z.string(), years: z.string(), blurb: z.string() })
 
 export type Club = z.infer<typeof Club>
+export type ClubListing = z.infer<typeof ClubListing>
 export type Player = z.infer<typeof Player>
 export type Competition = z.infer<typeof Competition>
 export type Lesson = z.infer<typeof Lesson>

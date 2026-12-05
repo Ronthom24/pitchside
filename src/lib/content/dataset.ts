@@ -5,6 +5,7 @@ import stadiums from '../../../content/stadiums.json'
 import competitions from '../../../content/competitions.json'
 import managers from '../../../content/managers.json'
 import clubs from '../../../content/clubs.json'
+import clubDirectory from '../../../content/club_directory.json'
 import players from '../../../content/players.json'
 import honours from '../../../content/honours.json'
 import rivalries from '../../../content/rivalries.json'
@@ -16,7 +17,7 @@ import historyEras from '../../../content/history_eras.json'
 
 export interface Dataset {
   countries: S.Country[]; stadiums: S.Stadium[]; competitions: S.Competition[]; managers: S.Manager[]
-  clubs: S.Club[]; players: S.Player[]; honours: S.Honour[]; rivalries: S.Rivalry[]; clubTimeline: z.infer<typeof S.ClubTimelineEvent>[]
+  clubs: S.Club[]; clubDirectory: S.ClubListing[]; players: S.Player[]; honours: S.Honour[]; rivalries: S.Rivalry[]; clubTimeline: z.infer<typeof S.ClubTimelineEvent>[]
   lessons: S.Lesson[]; glossary: S.GlossaryTerm[]; history: S.HistoryEvent[]; historyEras: z.infer<typeof S.HistoryEra>[]
 }
 
@@ -27,6 +28,7 @@ export function loadDataset(): Dataset {
     competitions: z.array(S.Competition).parse(competitions),
     managers: z.array(S.Manager).parse(managers),
     clubs: z.array(S.Club).parse(clubs),
+    clubDirectory: z.array(S.ClubListing).parse(clubDirectory),
     players: z.array(S.Player).parse(players),
     honours: z.array(S.Honour).parse(honours),
     rivalries: z.array(S.Rivalry).parse(rivalries),

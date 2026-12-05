@@ -1,178 +1,482 @@
 [
- {
-  "id": "england",
-  "name": "England",
-  "flag_emoji": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "spain",
-  "name": "Spain",
-  "flag_emoji": "🇪🇸",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "germany",
-  "name": "Germany",
-  "flag_emoji": "🇩🇪",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "italy",
-  "name": "Italy",
-  "flag_emoji": "🇮🇹",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "france",
-  "name": "France",
-  "flag_emoji": "🇫🇷",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "netherlands",
-  "name": "Netherlands",
-  "flag_emoji": "🇳🇱",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "portugal",
-  "name": "Portugal",
-  "flag_emoji": "🇵🇹",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "argentina",
-  "name": "Argentina",
-  "flag_emoji": "🇦🇷",
-  "confederation": "CONMEBOL",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "brazil",
-  "name": "Brazil",
-  "flag_emoji": "🇧🇷",
-  "confederation": "CONMEBOL",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "norway",
-  "name": "Norway",
-  "flag_emoji": "🇳🇴",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "belgium",
-  "name": "Belgium",
-  "flag_emoji": "🇧🇪",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "egypt",
-  "name": "Egypt",
-  "flag_emoji": "🇪🇬",
-  "confederation": "CAF",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "india",
-  "name": "India",
-  "flag_emoji": "🇮🇳",
-  "confederation": "AFC",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "usa",
-  "name": "United States",
-  "flag_emoji": "🇺🇸",
-  "confederation": "CONCACAF",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "scotland",
-  "name": "Scotland",
-  "flag_emoji": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "turkey",
-  "name": "Türkiye",
-  "flag_emoji": "🇹🇷",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "saudi-arabia",
-  "name": "Saudi Arabia",
-  "flag_emoji": "🇸🇦",
-  "confederation": "AFC",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "croatia",
-  "name": "Croatia",
-  "flag_emoji": "🇭🇷",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "poland",
-  "name": "Poland",
-  "flag_emoji": "🇵🇱",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "hungary",
-  "name": "Hungary",
-  "flag_emoji": "🇭🇺",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "russia",
-  "name": "Russia",
-  "flag_emoji": "🇷🇺",
-  "confederation": "UEFA",
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "australia",
-  "name": "Australia",
-  "flag_emoji": "🇦🇺",
-  "confederation": "AFC",
-  "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
-  "as_of": "2026-12"
- }
+  {
+    "id": "england",
+    "name": "England",
+    "flag_emoji": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "spain",
+    "name": "Spain",
+    "flag_emoji": "🇪🇸",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "flag_emoji": "🇩🇪",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "italy",
+    "name": "Italy",
+    "flag_emoji": "🇮🇹",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "flag_emoji": "🇫🇷",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "netherlands",
+    "name": "Netherlands",
+    "flag_emoji": "🇳🇱",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "portugal",
+    "name": "Portugal",
+    "flag_emoji": "🇵🇹",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "argentina",
+    "name": "Argentina",
+    "flag_emoji": "🇦🇷",
+    "confederation": "CONMEBOL",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "flag_emoji": "🇧🇷",
+    "confederation": "CONMEBOL",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "norway",
+    "name": "Norway",
+    "flag_emoji": "🇳🇴",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "belgium",
+    "name": "Belgium",
+    "flag_emoji": "🇧🇪",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt",
+    "flag_emoji": "🇪🇬",
+    "confederation": "CAF",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "india",
+    "name": "India",
+    "flag_emoji": "🇮🇳",
+    "confederation": "AFC",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "usa",
+    "name": "United States",
+    "flag_emoji": "🇺🇸",
+    "confederation": "CONCACAF",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "scotland",
+    "name": "Scotland",
+    "flag_emoji": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "turkey",
+    "name": "Türkiye",
+    "flag_emoji": "🇹🇷",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "saudi-arabia",
+    "name": "Saudi Arabia",
+    "flag_emoji": "🇸🇦",
+    "confederation": "AFC",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "croatia",
+    "name": "Croatia",
+    "flag_emoji": "🇭🇷",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "poland",
+    "name": "Poland",
+    "flag_emoji": "🇵🇱",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "hungary",
+    "name": "Hungary",
+    "flag_emoji": "🇭🇺",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "russia",
+    "name": "Russia",
+    "flag_emoji": "🇷🇺",
+    "confederation": "UEFA",
+    "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+    "as_of": "2025-26"
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "flag_emoji": "🇦🇺",
+    "confederation": "AFC",
+    "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "ukraine",
+    "name": "Ukraine",
+    "flag_emoji": "🇺🇦",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "czech-republic",
+    "name": "Czech Republic",
+    "flag_emoji": "🇨🇿",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "austria",
+    "name": "Austria",
+    "flag_emoji": "🇦🇹",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "switzerland",
+    "name": "Switzerland",
+    "flag_emoji": "🇨🇭",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "greece",
+    "name": "Greece",
+    "flag_emoji": "🇬🇷",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "sweden",
+    "name": "Sweden",
+    "flag_emoji": "🇸🇪",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "denmark",
+    "name": "Denmark",
+    "flag_emoji": "🇩🇰",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "finland",
+    "name": "Finland",
+    "flag_emoji": "🇫🇮",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "iceland",
+    "name": "Iceland",
+    "flag_emoji": "🇮🇸",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "ireland",
+    "name": "Republic of Ireland",
+    "flag_emoji": "🇮🇪",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "serbia",
+    "name": "Serbia",
+    "flag_emoji": "🇷🇸",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "romania",
+    "name": "Romania",
+    "flag_emoji": "🇷🇴",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "bulgaria",
+    "name": "Bulgaria",
+    "flag_emoji": "🇧🇬",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "slovakia",
+    "name": "Slovakia",
+    "flag_emoji": "🇸🇰",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "slovenia",
+    "name": "Slovenia",
+    "flag_emoji": "🇸🇮",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "bosnia-and-herzegovina",
+    "name": "Bosnia and Herzegovina",
+    "flag_emoji": "🇧🇦",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "montenegro",
+    "name": "Montenegro",
+    "flag_emoji": "🇲🇪",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "north-macedonia",
+    "name": "North Macedonia",
+    "flag_emoji": "🇲🇰",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "albania",
+    "name": "Albania",
+    "flag_emoji": "🇦🇱",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "kosovo",
+    "name": "Kosovo",
+    "flag_emoji": "🇽🇰",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "belarus",
+    "name": "Belarus",
+    "flag_emoji": "🇧🇾",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "moldova",
+    "name": "Moldova",
+    "flag_emoji": "🇲🇩",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "lithuania",
+    "name": "Lithuania",
+    "flag_emoji": "🇱🇹",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "latvia",
+    "name": "Latvia",
+    "flag_emoji": "🇱🇻",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "estonia",
+    "name": "Estonia",
+    "flag_emoji": "🇪🇪",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "cyprus",
+    "name": "Cyprus",
+    "flag_emoji": "🇨🇾",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "malta",
+    "name": "Malta",
+    "flag_emoji": "🇲🇹",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "luxembourg",
+    "name": "Luxembourg",
+    "flag_emoji": "🇱🇺",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "azerbaijan",
+    "name": "Azerbaijan",
+    "flag_emoji": "🇦🇿",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "armenia",
+    "name": "Armenia",
+    "flag_emoji": "🇦🇲",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "georgia",
+    "name": "Georgia",
+    "flag_emoji": "🇬🇪",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "kazakhstan",
+    "name": "Kazakhstan",
+    "flag_emoji": "🇰🇿",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "liechtenstein",
+    "name": "Liechtenstein",
+    "flag_emoji": "🇱🇮",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "flag_emoji": "🇲🇨",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "san-marino",
+    "name": "San Marino",
+    "flag_emoji": "🇸🇲",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "andorra",
+    "name": "Andorra",
+    "flag_emoji": "🇦🇩",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "wales",
+    "name": "Wales",
+    "flag_emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  },
+  {
+    "id": "northern-ireland",
+    "name": "Northern Ireland",
+    "flag_emoji": "🇬🇧",
+    "confederation": "UEFA",
+    "source": "Wikidata (CC0), club item linked on each page",
+    "as_of": "2026-12-05"
+  }
 ]

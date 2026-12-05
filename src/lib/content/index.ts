@@ -11,11 +11,15 @@ const countryMap = by(data.countries), stadiumMap = by(data.stadiums), managerMa
 const lessonMap = by(data.lessons), glossMap = by(data.glossary)
 
 export const clubs = data.clubs
+export const clubDirectory = data.clubDirectory
 export const players = data.players
 export const competitions = data.competitions
 export const lessons = data.lessons
 export const glossary = data.glossary
 export const history = data.history
+const listingMap = by(data.clubDirectory)
+export const getListing = (id: string) => listingMap.get(id)
+export const listingsByCountry = (countryId: string) => data.clubDirectory.filter((c) => c.country_id === countryId)
 export const getClub = (id: string) => clubMap.get(id)
 export const getPlayer = (id: string) => playerMap.get(id)
 export const getCompetition = (id: string) => compMap.get(id)

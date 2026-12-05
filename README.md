@@ -21,6 +21,7 @@ The match list above shows synthetic development data (the "TEST DATA" banner is
 - **Onboarding in 60 seconds** (`/start`): five questions produce a starting level and a shortlist of clubs.
 - **Learn** (`/learn`): 39 lessons across four levels. Season 1 (Newcomer + Fan) is the beginner path; Student of the game and Analyst keep people after it. Quizzes, progress, streaks, interactive explainers (an offside simulator, formation and positions explorers).
 - **My Club** (`/me`): follow clubs and players; a feed of what is coming and what it means.
+- **Every club** (`/clubs/all`): about 5,700 more clubs across Europe, India, the United States and Saudi Arabia, listed by country and league with search, from Wikidata. A few dozen are written up in depth; the rest show only the facts Wikidata has.
 - **Match companion** (`/matches`, `/context`): a primer before kick-off, a "what decided it" note after, a lineup diagram when the feed has lineups, and a plain-language title-race / relegation context page per competition. All text is rule-based from the table and fixtures, never free-written by a model.
 - **Habit loops**: daily puzzle, score predictions with friend leagues (locked at kick-off), Football IQ (a transparent 0-1000 score with its formula shown), and optional web-push.
 - **Evergreen and analyst content**: classic matches with shot maps, xG and passing networks (StatsBomb open data, labelled historic), on this day, club histories, glossary (62 terms), history, tactics, positions and formations. Women's football and the ISL are first-class in the content.
@@ -81,6 +82,7 @@ Stated plainly, because a portfolio piece should not pretend.
 - **The account-backed paths are not verified against a live Supabase project.** Sign-in, state sync, predictions, leagues and push are implemented, and the pure logic (merging guest state, scoring, notification selection) is unit-tested, but nothing has been run end to end against a real project yet. The migration is in `supabase/migrations/0001_init.sql`. Expect to fix small things on first deploy.
 - **Fixture coverage is narrow.** The free football-data.org tier has no Indian Super League and no women's leagues, so those have content (clubs, players, history) but no fixtures, primers or predictions. See DQ-010.
 - **No live scores, no xG for current matches.** The free feed has neither; xG appears only on classic matches, from historic open data.
+- **The club directory is Wikidata-thin and uneven** (DQ-019): name, city, founded, league and stadium only, no badges, no follow button, and no players yet.
 - **Some club facts are thin.** 37 of 41 clubs have no recorded manager and 26 have no style summary (DQ-002, DQ-003). Pages omit what is missing instead of guessing.
 - **Volatile facts are dated 2025-26** and the season has moved on (DQ-005); the freshness check will start failing the build in 2027 unless they are re-verified.
 - **Three classic matches only** (2018 and 2022 World Cup finals, Euro 2024 final). The pipeline is general; the selection is small.

@@ -3,20 +3,43 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import ClubBadge from '@/components/ClubBadge'
 import FollowButton from '@/components/FollowButton'
-import { clubs, getClub, getCountry, getStadium, getManager, getCompetition, playersOfClub, rivalriesOfClub, honoursOfClub, timelineOfClub } from '@/lib/content'
+import { clubs, getClub, getListing, getCountry, getStadium, getManager, getCompetition, playersOfClub, rivalriesOfClub, honoursOfClub, timelineOfClub } from '@/lib/content'
 import { TAG_LABEL } from '@/lib/onboarding'
 import { SITE_URL } from '@/lib/site'
 
-export const dynamicParams = false
+// Curated clubs are prebuilt; directory clubs (Wikidata) render on first request and are then cached.
+export const dynamicParams = true
 export function generateStaticParams() { return clubs.map((c) => ({ id: c.id })) }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
-  const c = getClub((await params).id)
+  const id = (await params).id
+  const l = getListing(id)
+  if (l) return { title: l.name, description: `${l.name}${l.city ? `, ${l.city}` : ''}: club facts from Wikidata.`, alternates: { canonical: `/clubs/${l.id}` } }
+  const c = getClub(id)
   if (!c) return {}
   return { title: c.name, description: c.playing_style_summary ?? `${c.name}: history, style and identity.`, alternates: { canonical: `/clubs/${c.id}` } }
 }
 
 export default async function ClubPage({ params }: { params: Promise<{ id: string }> }) {
-  const c = getClub((await params).id)
+  const id = (await params).id
+  const l = getListing(id)
+  if (l) {
+    const country = getCountry(l.country_id)
+    const facts: [string, string | null][] = [['Country', country?.name ?? null], ['City', l.city], ['Founded', l.founded_year ? String(l.founded_year) : null], ['League', l.league], ['Stadium', l.stadium]]
+    const ld = { '@context': 'https://schema.org', '@type': 'SportsTeam', name: l.name, sport: 'Football', url: `${SITE_URL}/clubs/${l.id}`, sameAs: `https://www.wikidata.org/wiki/${l.wikidata}`, ...(l.founded_year ? { foundingDate: String(l.founded_year) } : {}), ...(l.city ? { location: l.city } : {}) }
+    return (
+      <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+        <p className="eyebrow"><Link href={`/clubs/country/${l.country_id}`}>{country?.name ?? 'Clubs'}</Link></p>
+        <h1 className="mt-1 font-display text-4xl font-semibold text-chalk-50 sm:text-5xl">{l.name}</h1>
+        <dl className="mt-8 grid gap-3 sm:grid-cols-2">
+          {facts.filter(([, v]) => v).map(([k, v]) => <div key={k} className="surface p-4"><dt className="text-xs uppercase tracking-wide text-chalk-500">{k}</dt><dd className="mt-1 text-chalk-50">{v}</dd></div>)}
+        </dl>
+        <p className="mt-8 text-sm text-chalk-400">This club has not been written up yet, so we show only what Wikidata records. Anything missing above is missing there. Full write-ups, such as <Link href="/clubs" className="text-grass-400 underline underline-offset-2">these clubs</Link>, add style, history and culture.</p>
+        <p className="mt-3 text-xs text-chalk-500">Data: <a href={`https://www.wikidata.org/wiki/${l.wikidata}`} className="underline underline-offset-2" rel="noopener">Wikidata {l.wikidata}</a> (CC0), as of {l.as_of}.</p>
+      </article>
+    )
+  }
+  const c = getClub(id)
   if (!c) notFound()
   const stadium = getStadium(c.stadium_id), manager = getManager(c.current_manager_id), comp = getCompetition(c.current_competition_id ?? '')
   const squad = playersOfClub(c.id), rivals = rivalriesOfClub(c.id), honours = honoursOfClub(c.id), timeline = timelineOfClub(c.id)

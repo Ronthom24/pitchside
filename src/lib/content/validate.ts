@@ -46,6 +46,14 @@ export function validateDataset(d: Dataset, today = new Date()): Issue[] {
     if (c.current_manager_id && !mgr.has(c.current_manager_id)) err(`clubs/${c.id}`, `unknown manager ${c.current_manager_id}`)
     if (c.typical_formation && !/^\d(-\d){1,4}$/.test(c.typical_formation)) err(`clubs/${c.id}`, `bad formation ${c.typical_formation}`)
   }
+  dup('clubDirectory', d.clubDirectory)
+  const seenQ = new Set<string>()
+  for (const c of d.clubDirectory) {
+    if (club.has(c.id)) err(`clubDirectory/${c.id}`, 'id clashes with a curated club')
+    if (!country.has(c.country_id)) err(`clubDirectory/${c.id}`, `unknown country ${c.country_id}`)
+    if (seenQ.has(c.wikidata)) err(`clubDirectory/${c.id}`, `duplicate wikidata ${c.wikidata}`)
+    seenQ.add(c.wikidata)
+  }
   for (const s of d.stadiums) if (!country.has(s.country_id)) err(`stadiums/${s.id}`, `unknown country ${s.country_id}`)
   for (const c of d.competitions) if (c.country_id && !country.has(c.country_id)) err(`competitions/${c.id}`, `unknown country ${c.country_id}`)
   for (const m of d.managers) if (m.nationality_id && !country.has(m.nationality_id)) err(`managers/${m.id}`, `unknown country ${m.nationality_id}`)

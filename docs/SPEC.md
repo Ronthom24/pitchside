@@ -28,7 +28,7 @@ Newcomer + Fan together are **Season 1**, the beginner path. Season 2 (Student) 
 | Match companion | `/matches`, `/matches/[id]` | primer before, "what decided it" after, formation diagram when lineups exist |
 | Context | `/context/[competition]` | title race / relegation fight in plain language, computed from standings |
 | Daily puzzle | `/daily` | text-only, shareable |
-| Predict | `/predict`, `/leagues/[code]` | predictions and friend leagues |
+| Predict | `/predict`, `/predict/leagues` | predictions and friend leagues |
 | Football IQ | on `/me` | derived score, see section 6 |
 | Classics | `/classics`, `/classics/[id]` | historic matches from openly licensed event data |
 | On this day | `/today` | from the verified history table |
@@ -94,17 +94,17 @@ data in `content/classics/LICENSE.statsbomb.md` and the credit is shown on every
 
 ## 5. Data model (Postgres)
 
-`profiles` (user_id, display_name, level, onboarding jsonb, created_at)
-`lesson_progress` (user_id, lesson_id, completed_at, best_score, attempts)
-`activity_days` (user_id, day, xp) → streaks are derived, never stored
-`follows` (user_id, kind 'club'|'player', entity_id)
-`fixtures` (id, competition, season, matchday, kickoff, home, away, status, score, source, fetched_at)
-`standings` (competition, season, table jsonb, source, fetched_at)
-`predictions` (user_id, fixture_id, home_goals, away_goals, points, created_at); locked at kickoff by a trigger
-`leagues` (id, code, name, owner), `league_members` (league_id, user_id)
-`daily_results` (user_id, puzzle_day, guesses, solved)
-`push_subscriptions` (user_id, endpoint, keys jsonb)
-All user tables have RLS: a user reads/writes only their own rows; league tables expose member scores to league members.
+Implemented in `supabase/migrations/0001_init.sql`.
+
+`profiles` (user_id, display_name, `state` jsonb): the whole user state (progress, follows, activity days, daily results, onboarding) in one document, the same shape as the guest `localStorage` state. Streaks and Football IQ are derived, never stored. Sign-in merges guest state with `mergeStates` (max progress, union of follows); sync is debounced.
+`fixtures` (id, competition, season, matchday, kickoff, home, away, status, score, `lineups` jsonb, `detail` jsonb, source, fetched_at)
+`standings` (competition, season, table jsonb, source, fetched_at), `scorers` (competition, season, rows, source, fetched_at)
+`predictions` (user_id, fixture_id, home_goals, away_goals, points): insert and update allowed only before kickoff (RLS)
+`leagues` (id, code, name, owner), `league_members` (league_id, user_id, nickname); RPCs `join_league(code, nickname)` and `league_table(league)`
+`push_subscriptions` (user_id, endpoint, keys jsonb), `notification_log` (dedupes sends)
+RLS on every table: a user reads and writes only their own rows; league members can read each other's scores through `league_table`; fixtures, standings and scorers are public-read and service-role-write.
+
+A single jsonb state document was chosen over `lesson_progress` / `activity_days` / `follows` tables because the app is offline-first and the same merge logic runs for guests and signed-in users. The cost is that cross-user queries on progress (leaderboards by lessons done) are not possible without a later migration.
 
 ## 6. Football IQ
 A transparent 0-1000 score: lessons completed (weighted by track), best quiz scores, daily-puzzle solves, and

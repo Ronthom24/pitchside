@@ -22,7 +22,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ id: str
         <div className="min-w-0 flex-1">
           <p className="eyebrow">{p.position} · {getCountry(p.nationality_id)?.name}</p>
           <h1 className="mt-1 font-display text-4xl font-semibold text-chalk-50 sm:text-5xl">{p.name}</h1>
-          <p className="mt-2 text-chalk-400">{p.is_retired ? 'Retired' : club ? <>Plays for <Link href={`/clubs/${club.id}`} className="text-grass-400">{club.name}</Link> <span className="text-chalk-500">(as of {p.as_of})</span></> : null}{born && <> · Born {born}</>}</p>
+          <p className="mt-2 text-chalk-400">{p.is_retired ? 'Retired' : club ? <>Plays for <Link href={`/clubs/${club.id}`} className="text-grass-400 underline underline-offset-2">{club.name}</Link> <span className="text-chalk-500">(as of {p.as_of})</span></> : null}{born && <> · Born {born}</>}</p>
         </div>
         <FollowButton kind="players" id={p.id} name={p.name} />
       </div>

@@ -14,7 +14,7 @@ export default function Home() {
         <div>
           <p className="eyebrow">Football, explained</p>
           <h1 className="mt-3 font-display text-4xl font-semibold leading-[1.08] text-chalk-50 sm:text-5xl lg:text-6xl">
-            Other apps tell you what happened. <span className="text-grass-400">We tell you why.</span>
+            Other apps tell you what happened. <span className="text-grass-400 underline underline-offset-2">We tell you why.</span>
           </h1>
           <p className="mt-5 max-w-xl text-lg text-chalk-400">
             New to football? Answer six quick questions and get a path that takes you from &ldquo;what is offside?&rdquo; to reading a title race.
@@ -38,7 +38,7 @@ export default function Home() {
           { icon: Gamepad2, title: 'A reason to come back', body: 'A daily football puzzle, score predictions with friends, and a Football IQ that grows as you learn.', href: '/play' },
         ].map((c) => (
           <Link key={c.title} href={c.href} className="surface surface-hover p-6">
-            <c.icon className="text-grass-400" size={24} aria-hidden />
+            <c.icon className="text-grass-400 underline underline-offset-2" size={24} aria-hidden />
             <h2 className="mt-4 font-display text-xl font-semibold text-chalk-50">{c.title}</h2>
             <p className="mt-2 text-sm leading-relaxed text-chalk-400">{c.body}</p>
           </Link>
@@ -67,11 +67,11 @@ export default function Home() {
             <p className="mt-2 text-sm text-chalk-400">Every fact in Pitchside carries its source and the season it was true for. If we can&apos;t verify something, we leave it blank.</p>
             <Link href="/about" className="mt-3 inline-block text-sm text-grass-400">How we handle data →</Link>
           </div>
-          <dl className="grid grid-cols-3 gap-4 text-center md:col-span-2">
+          <ul className="grid grid-cols-3 gap-4 text-center md:col-span-2">
             {[[clubs.length, 'clubs, incl. the ISL'], [players.length, 'players'], [glossary.length, 'glossary terms']].map(([n, l]) => (
-              <div key={l as string}><dt className="sr-only">{l}</dt><dd className="font-display text-4xl text-chalk-50">{n}</dd><p className="text-xs text-chalk-400">{l}</p></div>
+              <li key={l as string}><p className="font-display text-4xl text-chalk-50">{n}</p><p className="text-xs text-chalk-400">{l}</p></li>
             ))}
-          </dl>
+          </ul>
         </div>
       </section>
     </>

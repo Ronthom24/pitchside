@@ -20,7 +20,7 @@ export default function OnThisDay({ events }: { events: Dated[] }) {
       {today.length > 0 ? <ul className="mt-4 space-y-3" data-testid="today-list">{today.map((e) => card(e, false))}</ul> : (
         <><p className="mt-4 text-chalk-200" data-testid="today-none">Nothing in our verified timeline happened on this date. Coming up next:</p><ul className="mt-4 space-y-3">{next.map((e) => card(e, true))}</ul></>
       )}
-      <p className="mt-8 text-sm text-chalk-500">We only list events with a firmly documented date, so some days are empty. <Link href="/history" className="text-grass-400">Browse the full timeline</Link>.</p>
+      <p className="mt-8 text-sm text-chalk-500">We only list events with a firmly documented date, so some days are empty. <Link href="/history" className="text-grass-400 underline underline-offset-2">Browse the full timeline</Link>.</p>
     </div>
   )
 }

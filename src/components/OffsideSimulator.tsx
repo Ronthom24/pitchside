@@ -25,7 +25,7 @@ export default function OffsideSimulator() {
         </div>
         <div
           className={`absolute -translate-x-1/2 -translate-y-1/2 top-[65%] flex items-center justify-center w-9 h-9 rounded-full text-[10px] font-bold border-2 transition-colors ${
-            isOffside ? 'bg-red-500 border-red-300 text-white' : 'bg-grass-500 border-grass-300 text-pitch-950'
+            isOffside ? 'bg-red-700 border-red-300 text-white' : 'bg-grass-500 border-grass-300 text-pitch-950'
           }`}
           style={{ left: `${attackerX}%` }}
         >
@@ -38,13 +38,13 @@ export default function OffsideSimulator() {
           <label className="flex justify-between text-sm text-chalk-200 mb-1">
             <span>Attacker position</span><span className="text-chalk-400">{attackerX}%</span>
           </label>
-          <input type="range" min={20} max={95} value={attackerX} onChange={(e) => setAttackerX(Number(e.target.value))} className="w-full accent-grass-500" />
+          <input type="range" min={20} max={95} value={attackerX} aria-label="Attacker position" onChange={(e) => setAttackerX(Number(e.target.value))} className="w-full accent-grass-500" />
         </div>
         <div>
           <label className="flex justify-between text-sm text-chalk-200 mb-1">
             <span>Last defender position</span><span className="text-chalk-400">{defenderX}%</span>
           </label>
-          <input type="range" min={20} max={95} value={defenderX} onChange={(e) => setDefenderX(Number(e.target.value))} className="w-full accent-gold-500" />
+          <input type="range" min={20} max={95} value={defenderX} aria-label="Last defender position" onChange={(e) => setDefenderX(Number(e.target.value))} className="w-full accent-gold-500" />
         </div>
       </div>
 

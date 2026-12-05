@@ -17,7 +17,7 @@ export default function ShotMap({ c }: { c: Classic }) {
         }))}
       </StatsPitch>
       <figcaption className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-xs text-chalk-400">
-        <span><span className="text-grass-400">●</span> {home.name} (attacking right)</span><span><span className="text-[#7ab8ff]">●</span> {away.name} (attacking left)</span>
+        <span><span className="text-grass-400 underline underline-offset-2">●</span> {home.name} (attacking right)</span><span><span className="text-[#7ab8ff]">●</span> {away.name} (attacking left)</span>
         <span><span className="text-gold-400">●</span> goal</span><span>Bigger circle = better chance (higher xG)</span>
       </figcaption>
     </figure>

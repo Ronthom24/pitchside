@@ -27,7 +27,7 @@ export default async function ClassicPage({ params }: { params: Promise<{ id: st
       <section className="surface mt-8 p-6" aria-labelledby="verdict"><h2 id="verdict" className="eyebrow">What the numbers say</h2>
         <p className="mt-2 text-xl text-chalk-50">{ex.headline}</p>
         <ul className="mt-4 space-y-2 text-chalk-300">{ex.points.map((p) => <li key={p}>{p}</li>)}</ul>
-        <p className="mt-4 text-sm text-chalk-500">New to xG? Read the <Link href="/glossary#xg" className="text-grass-400">glossary entry</Link> or the <Link href="/learn/stats-for-beginners" className="text-grass-400">lesson</Link>.</p></section>
+        <p className="mt-4 text-sm text-chalk-500">New to xG? Read the <Link href="/glossary#xg" className="text-grass-400 underline underline-offset-2">glossary entry</Link> or the <Link href="/learn/stats-for-beginners" className="text-grass-400 underline underline-offset-2">lesson</Link>.</p></section>
 
       <section className="mt-10" aria-labelledby="shots"><h2 id="shots" className="font-display text-2xl font-semibold text-chalk-50">Shot map</h2>
         <p className="mb-4 mt-1 text-sm text-chalk-400">Where every shot came from. Hover or focus a circle for the player, minute and xG.</p><ShotMap c={c} /></section>

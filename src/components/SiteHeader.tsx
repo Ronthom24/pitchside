@@ -34,7 +34,7 @@ export default function SiteHeader() {
       <header className="sticky top-0 z-40 border-b border-white/[0.07] bg-ink-950/85 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4 sm:px-6">
           <Link href="/" className="font-display text-xl font-semibold tracking-tight text-chalk-50">
-            Pitch<span className="text-grass-400">side</span>
+            Pitch<span className="text-grass-400 underline underline-offset-2">side</span>
           </Link>
           <nav aria-label="Main" className="ml-4 hidden items-center gap-1 md:flex">
             {NAV.map((n) => (

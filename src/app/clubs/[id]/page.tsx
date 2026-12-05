@@ -42,7 +42,7 @@ export default async function ClubPage({ params }: { params: Promise<{ id: strin
         <section className="surface mt-8 p-6" aria-labelledby="style-h">
           <h2 id="style-h" className="eyebrow">How they play</h2>
           <p className="mt-2 text-lg text-chalk-50">{c.playing_style_summary}</p>
-          {c.typical_formation && <p className="mt-2 text-sm text-chalk-400">Usual shape: <Link href={`/formations?f=${c.typical_formation}`} className="text-grass-400">{c.typical_formation}</Link></p>}
+          {c.typical_formation && <p className="mt-2 text-sm text-chalk-400">Usual shape: <Link href={`/formations?f=${c.typical_formation}`} className="text-grass-400 underline underline-offset-2">{c.typical_formation}</Link></p>}
         </section>
       )}
 
@@ -66,7 +66,7 @@ export default async function ClubPage({ params }: { params: Promise<{ id: strin
       {rivals.length > 0 && (
         <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Rivalries</h2>
           <ul className="mt-3 space-y-3">{rivals.map((r) => { const other = getClub(r.club_a_id === c.id ? r.club_b_id : r.club_a_id)
-            return <li key={r.name} className="surface p-4"><p className="font-semibold text-chalk-50">{r.name}{other && <> · vs <Link href={`/clubs/${other.id}`} className="text-grass-400">{other.name}</Link></>}</p><p className="mt-1 text-sm text-chalk-400">{r.summary}</p></li> })}</ul></section>
+            return <li key={r.name} className="surface p-4"><p className="font-semibold text-chalk-50">{r.name}{other && <> · vs <Link href={`/clubs/${other.id}`} className="text-grass-400 underline underline-offset-2">{other.name}</Link></>}</p><p className="mt-1 text-sm text-chalk-400">{r.summary}</p></li> })}</ul></section>
       )}
       {timeline.length > 0 && (
         <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Key moments</h2>

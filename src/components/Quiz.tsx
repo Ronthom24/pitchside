@@ -21,7 +21,7 @@ export default function Quiz({ lessonId, questions, next }: { lessonId: string; 
       <section className="surface mt-10 p-6" aria-labelledby="done-h">
         <h2 id="done-h" className="font-display text-xl font-semibold text-chalk-50">Finished reading?</h2>
         {result || alreadyDone ? (
-          <div className="mt-4 flex flex-wrap items-center gap-3"><span className="chip" role="status"><CheckCircle2 size={14} className="text-grass-400" aria-hidden /> Lesson complete</span><Link href={nextLink.href} className="btn btn-primary">{nextLink.label} <ArrowRight size={16} aria-hidden /></Link></div>
+          <div className="mt-4 flex flex-wrap items-center gap-3"><span className="chip" role="status"><CheckCircle2 size={14} className="text-grass-400 underline underline-offset-2" aria-hidden /> Lesson complete</span><Link href={nextLink.href} className="btn btn-primary">{nextLink.label} <ArrowRight size={16} aria-hidden /></Link></div>
         ) : (
           <button className="btn btn-primary mt-4" onClick={() => setResult(finishLesson(lessonId, 0, 0))}>Mark as done</button>
         )}

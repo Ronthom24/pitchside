@@ -15,7 +15,7 @@ export function FixtureRow({ f }: { f: FixtureListItem }) {
     <Link href={`/matches/${f.id}`} className="surface surface-hover flex items-center gap-3 p-4">
       <span className="w-12 shrink-0 text-xs text-chalk-500">{done ? 'FT' : fmtTime(f.kickoff)}</span>
       <span className="min-w-0 flex-1">
-        <span className="block truncate font-semibold text-chalk-50">{f.home} <span className="font-normal text-chalk-500">v</span> {f.away}</span>
+        <span className="block font-semibold leading-snug text-chalk-50">{f.home} <span className="font-normal text-chalk-500">v</span> {f.away}</span>
         <span className="block text-xs text-chalk-500">{COMPETITION_NAMES[f.competition] ?? f.competition}</span>
       </span>
       {done ? <span className="font-display text-xl text-chalk-50">{f.homeGoals}-{f.awayGoals}</span> : <span className="text-sm text-grass-400">Primer →</span>}

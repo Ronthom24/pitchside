@@ -12,7 +12,7 @@ export default function StandingsTable({ rows, code }: { rows: StandingRow[]; co
         <tbody>{rows.map((r) => (
           <tr key={r.team} className={`border-l-4 border-t border-t-white/[0.06] ${tone(r.position)}`}><td className="py-2 pl-3 text-chalk-400">{r.position}</td><td className="font-medium text-chalk-50">{r.team}</td><td className="text-right">{r.played}</td><td className="text-right">{r.won}</td><td className="text-right">{r.draw}</td><td className="text-right">{r.lost}</td><td className="text-right">{r.gd > 0 ? '+' : ''}{r.gd}</td><td className="pr-3 text-right font-semibold text-chalk-50">{r.points}</td></tr>))}</tbody>
       </table>
-      {rules && <p className="mt-3 text-xs text-chalk-500"><span className="text-gold-400">■</span> leader · <span className="text-grass-400">■</span> top {rules.europe}, typically Champions League · <span className="text-red-card">■</span> bottom {rules.relegation}, relegated. Qualification places can vary with cup results.</p>}
+      {rules && <p className="mt-3 text-xs text-chalk-500"><span className="text-gold-400">■</span> leader · <span className="text-grass-400 underline underline-offset-2">■</span> top {rules.europe}, typically Champions League · <span className="text-red-card">■</span> bottom {rules.relegation}, relegated. Qualification places can vary with cup results.</p>}
     </div>
   )
 }

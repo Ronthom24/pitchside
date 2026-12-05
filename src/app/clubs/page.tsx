@@ -14,7 +14,7 @@ export default function Clubs() {
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <p className="eyebrow">Clubs</p>
       <h1 className="mt-2 font-display text-4xl font-semibold text-chalk-50">{clubs.length} clubs, explained</h1>
-      <p className="mt-3 max-w-2xl text-chalk-400">Including the Indian Super League. Not sure where to start? <a href="/start" className="text-grass-400">Answer six questions</a> and we will suggest a few.</p>
+      <p className="mt-3 max-w-2xl text-chalk-400">Including the Indian Super League. Not sure where to start? <a href="/start" className="text-grass-400 underline underline-offset-2">Answer six questions</a> and we will suggest a few.</p>
       <div className="mt-8"><ClubsBrowser rows={rows} competitions={comps} /></div>
     </div>
   )

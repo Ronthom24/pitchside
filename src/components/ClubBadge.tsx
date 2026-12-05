@@ -2,11 +2,13 @@
 
 import { useId } from 'react'
 import type { Club } from '@/lib/content'
+
+export type BadgeClub = Pick<Club, 'id' | 'name' | 'short_name' | 'primary_color' | 'secondary_color'>
 import { BADGES, relativeLuminance, type BadgeSpec } from '@/content/badges'
 
 const SHIELD = 'M7 5 H93 V56 C93 86 72 105 50 116 C28 105 7 86 7 56 Z'
 
-function fallbackSpec(club: Club): BadgeSpec {
+function fallbackSpec(club: BadgeClub): BadgeSpec {
   const name = (club.short_name || club.name).replace(/[^A-Za-z ]/g, '')
   const words = name.split(' ').filter(Boolean)
   const code = (words.length > 1 ? words.map((w) => w[0]).join('') : name).slice(0, 3).toUpperCase()
@@ -33,7 +35,7 @@ function Pattern({ spec }: { spec: BadgeSpec }) {
   }
 }
 
-export default function ClubBadge({ club, size = 44 }: { club: Club; size?: number }) {
+export default function ClubBadge({ club, size = 44 }: { club: BadgeClub; size?: number }) {
   const uid = useId().replace(/:/g, '')
   const spec = BADGES[club.id] ?? fallbackSpec(club)
   const trim = spec.trim ?? spec.colors[1]

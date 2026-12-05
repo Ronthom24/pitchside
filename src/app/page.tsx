@@ -17,7 +17,7 @@ export default function Home() {
             Other apps tell you what happened. <span className="text-grass-400">We tell you why.</span>
           </h1>
           <p className="mt-5 max-w-xl text-lg text-chalk-400">
-            New to football? Answer five questions and get a path that takes you from &ldquo;what is offside?&rdquo; to reading a title race.
+            New to football? Answer six quick questions and get a path that takes you from &ldquo;what is offside?&rdquo; to reading a title race.
             Already a fan? Match primers, daily puzzles and the tactics behind the goals.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

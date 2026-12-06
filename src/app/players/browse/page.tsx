@@ -37,7 +37,7 @@ export default async function Browse({ searchParams }: { searchParams: Promise<{
       <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter by status">
         {[['', 'All'], ...Object.entries(STATUS_LABEL)].map(([k, l]) => (
           <Link key={k} href={q({ status: k || undefined, page: undefined })} aria-current={(status ?? '') === k ? 'true' : undefined}
-            className={`rounded-full px-3.5 py-1.5 text-sm ring-1 ${(status ?? '') === k ? 'bg-grass-500 font-semibold text-pitch-950 ring-grass-400' : 'text-chalk-200 ring-white/15 hover:bg-white/5'}`}>{l}</Link>
+            className={`rounded-full px-3.5 py-1.5 text-sm ring-1 ${(status ?? '') === k ? 'bg-grass-500 font-semibold text-white ring-grass-400' : 'text-chalk-200 ring-black/15 hover:bg-black/5'}`}>{l}</Link>
         ))}
       </div>
       {nationality && <p className="mt-4 text-sm text-chalk-400">Nationality: {nationality} · <Link href={q({ country: undefined })} className="text-grass-400 underline underline-offset-2">clear</Link></p>}

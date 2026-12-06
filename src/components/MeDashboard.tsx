@@ -57,7 +57,7 @@ export default function MeDashboard() {
         <ul className="mt-4 grid gap-3 sm:grid-cols-2">
           {TRACKS.map((t) => (
             <li key={t} className="surface p-4"><div className="flex items-baseline justify-between"><p className="font-semibold text-chalk-50">{TRACK_META[t].label}</p><p className="text-sm text-chalk-400">{done[t]}/{total[t]}</p></div>
-              <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-grass-400" style={{ width: `${(done[t] / total[t]) * 100}%` }} /></div></li>
+              <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-black/10"><div className="h-full rounded-full bg-grass-400" style={{ width: `${(done[t] / total[t]) * 100}%` }} /></div></li>
           ))}
         </ul>
         <Link href="/learn" className="mt-4 inline-block text-sm text-grass-400">Open the learning path →</Link>
@@ -97,7 +97,7 @@ export default function MeDashboard() {
         {!accountsEnabled ? <p className="mt-2 text-sm text-chalk-400">Progress is saved on this device. Cross-device sync turns on when accounts are enabled for this deployment.</p>
           : session ? <p className="mt-2 text-sm text-chalk-400">Signed in as {session.user.email}. Progress syncs across your devices. <Link href="/signin" className="text-grass-400 underline underline-offset-2">Manage</Link></p>
           : <p className="mt-2 text-sm text-chalk-400">You&apos;re a guest. <Link href="/signin" className="text-grass-400 underline underline-offset-2">Sign in</Link> to keep your streak and sync across devices.</p>}
-        <div className="mt-5 border-t border-white/10 pt-5"><NotifyToggle /></div>
+        <div className="mt-5 border-t border-black/10 pt-5"><NotifyToggle /></div>
       </section>
     </div>
   )

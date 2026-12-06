@@ -2,7 +2,7 @@
 export default function StatsPitch({ children, label }: { children?: React.ReactNode; label: string }) {
   const line = 'rgba(255,255,255,0.3)'
   return (
-    <svg viewBox="-2 -2 124 84" className="w-full rounded-2xl ring-1 ring-white/10" role="img" aria-label={label}>
+    <svg viewBox="-2 -2 124 84" className="on-dark w-full rounded-2xl ring-1 ring-black/30" role="img" aria-label={label}>
       <rect x="-2" y="-2" width="124" height="84" fill="#0f2018" />
       {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={i * 10} y="0" width="10" height="80" fill={i % 2 ? '#0f2018' : '#122619'} />)}
       <g stroke={line} strokeWidth="0.35" fill="none">

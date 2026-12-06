@@ -70,7 +70,7 @@ export default function TacticDiagram({ id }: { id: string }) {
   const last = i === frames.length - 1
 
   return (
-    <div className="surface p-4 sm:p-5">
+    <div className="surface on-dark p-4 sm:p-5">
       <div className="relative">
         <svg viewBox={`-6 -4 ${L + 12} ${W + 8}`} className="w-full rounded-xl bg-[#0e1f17]" role="img" aria-label={f.caption}>
           <defs>

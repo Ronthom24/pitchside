@@ -8,7 +8,7 @@ export default function OffsideSimulator() {
   const isOffside = attackerX > defenderX
 
   return (
-    <div className="rounded-2xl ring-1 ring-white/10 bg-pitch-900 p-5 sm:p-6">
+    <div className="on-dark rounded-2xl ring-1 ring-white/10 bg-pitch-900 p-5 sm:p-6">
       <div className="relative w-full h-48 sm:h-56 rounded-xl overflow-hidden bg-[#0f2018] mb-6">
         <div className="absolute inset-y-0 right-0 w-2 bg-white/40" />
         <div

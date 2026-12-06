@@ -53,7 +53,7 @@ export default function NotifyToggle() {
     <div>
       <button onClick={on ? disable : enable} aria-pressed={on} className="btn btn-ghost">{on ? <BellOff size={16} aria-hidden /> : <Bell size={16} aria-hidden />} {on ? 'Turn off match-day notifications' : 'Turn on match-day notifications'}</button>
       <p className="mt-2 text-xs text-chalk-500">A short primer before kick-off and a recap after full time, only for clubs you follow.</p>
-      {msg && <p role="alert" className="mt-2 text-sm text-red-300">{msg}</p>}
+      {msg && <p role="alert" className="mt-2 text-sm text-red-700">{msg}</p>}
     </div>
   )
 }

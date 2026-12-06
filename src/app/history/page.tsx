@@ -16,7 +16,7 @@ export default function History() {
             <p className="eyebrow">{era.years}</p>
             <h2 id={era.id} className="font-display text-2xl font-semibold text-chalk-50">{era.label}</h2>
             <p className="mt-1 text-sm text-chalk-400">{era.blurb}</p>
-            <ol className="mt-4 border-l border-white/10 pl-5">
+            <ol className="mt-4 border-l border-black/10 pl-5">
               {events.map((e) => (
                 <li key={e.id} className="relative pb-5"><span className="absolute -left-[1.62rem] top-1.5 size-2.5 rounded-full bg-grass-400" />
                   <p className="text-sm font-semibold text-grass-400">{e.year}</p><p className="font-semibold text-chalk-50">{e.title}</p><p className="mt-0.5 text-sm text-chalk-400">{e.summary}</p>

@@ -20,7 +20,7 @@ export default function FormationsExplorer({ initial = '4-3-3' }: { initial?: st
       <div className="mb-5 flex flex-wrap gap-1.5" role="group" aria-label="Formation">
         {FORMATIONS.map((f) => (
           <button key={f.id} onClick={() => { setId(f.id); setCompareId('') }} aria-pressed={active.id === f.id}
-            className={`min-h-10 rounded-full px-3.5 text-sm font-semibold ring-1 transition-colors ${active.id === f.id ? 'bg-grass-500 text-pitch-950 ring-grass-400' : 'text-chalk-200 ring-white/15 hover:bg-white/5'}`}>{f.name}</button>
+            className={`min-h-10 rounded-full px-3.5 text-sm font-semibold ring-1 transition-colors ${active.id === f.id ? 'bg-grass-500 text-white ring-grass-400' : 'text-chalk-200 ring-black/15 hover:bg-black/5'}`}>{f.name}</button>
         ))}
       </div>
       {compare ? (
@@ -37,7 +37,7 @@ export default function FormationsExplorer({ initial = '4-3-3' }: { initial?: st
             <div className="mb-1 flex flex-wrap items-baseline justify-between gap-3">
               <h2 className="font-display text-3xl font-semibold text-chalk-50">{active.name}</h2>
               <label className="text-sm text-chalk-400">Compare with{' '}
-                <select value={compareId} onChange={(e) => setCompareId(e.target.value)} className="ml-1 rounded-lg bg-pitch-800 px-2 py-1 text-chalk-50 ring-1 ring-white/10">
+                <select value={compareId} onChange={(e) => setCompareId(e.target.value)} className="ml-1 rounded-lg bg-pitch-800 px-2 py-1 text-chalk-50 ring-1 ring-black/10">
                   <option value="">choose…</option>
                   {FORMATIONS.filter((f) => f.id !== active.id).map((f) => <option key={f.id} value={f.id}>{f.name}</option>)}
                 </select>
@@ -48,7 +48,7 @@ export default function FormationsExplorer({ initial = '4-3-3' }: { initial?: st
               <Block title="Strengths"><ul className={list}>{active.strengths.map((s) => <li key={s}>{s}</li>)}</ul></Block>
               <Block title="Weaknesses"><ul className={list}>{active.weaknesses.map((s) => <li key={s}>{s}</li>)}</ul></Block>
             </div>
-            <div className="space-y-3 border-t border-white/10 pt-4">
+            <div className="space-y-3 border-t border-black/10 pt-4">
               <Block title="Build-up"><p className={para}>{active.buildUp}</p></Block>
               <Block title="Pressing"><p className={para}>{active.pressing}</p></Block>
               <Block title="Famous users"><p className={para}>{active.famousUsers}</p></Block>

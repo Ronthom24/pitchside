@@ -13,9 +13,9 @@ export default function GlossaryBrowser({ rows }: { rows: GlossRow[] }) {
   return (
     <div>
       <label className="block"><span className="sr-only">Search the glossary</span>
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search terms…" className="w-full max-w-md rounded-xl border border-white/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500" /></label>
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search terms…" className="w-full max-w-md rounded-xl border border-black/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500" /></label>
       <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Category">
-        {cats.map((c) => <button key={c} onClick={() => setCat(c)} aria-pressed={cat === c} className={`min-h-9 rounded-full px-3.5 text-sm capitalize ring-1 ${cat === c ? 'bg-grass-500 font-semibold text-pitch-950 ring-grass-400' : 'text-chalk-200 ring-white/15 hover:bg-white/5'}`}>{c}</button>)}
+        {cats.map((c) => <button key={c} onClick={() => setCat(c)} aria-pressed={cat === c} className={`min-h-9 rounded-full px-3.5 text-sm capitalize ring-1 ${cat === c ? 'bg-grass-500 font-semibold text-white ring-grass-400' : 'text-chalk-200 ring-black/15 hover:bg-black/5'}`}>{c}</button>)}
       </div>
       <dl className="mt-8 space-y-4">
         {shown.map((r) => (

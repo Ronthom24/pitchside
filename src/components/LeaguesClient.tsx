@@ -54,10 +54,10 @@ export default function LeaguesClient() {
   if (!accountsEnabled) return <p className="surface p-6 text-chalk-400">Leagues need accounts, which are not switched on in this deployment yet.</p>
   if (!session) return <div className="surface p-6"><p className="text-chalk-200">Sign in to create or join a league.</p><Link href="/signin" className="btn btn-primary mt-4">Sign in</Link></div>
 
-  const input = 'w-full rounded-xl border border-white/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500'
+  const input = 'w-full rounded-xl border border-black/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500'
   return (
     <div className="space-y-10">
-      {err && <p role="alert" className="text-sm text-red-300">{err}</p>}
+      {err && <p role="alert" className="text-sm text-red-700">{err}</p>}
       <section aria-labelledby="mine"><h2 id="mine" className="font-display text-2xl font-semibold text-chalk-50">My leagues</h2>
         <ul className="mt-3 space-y-2">{leagues.map((l) => <li key={l.id}><button onClick={() => show(l)} className="surface surface-hover flex w-full items-center justify-between p-4 text-left"><span className="font-semibold text-chalk-50">{l.name}</span><span className="chip">code {l.code}</span></button></li>)}
           {leagues.length === 0 && <li className="text-chalk-400">None yet.</li>}</ul></section>

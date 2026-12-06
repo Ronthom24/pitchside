@@ -1,68 +1,87 @@
 @import 'tailwindcss';
 
+/* Pitchside design system: "matchday programme". Warm paper, hard ink lines, a deep pitch green and a
+   floodlight orange. Token names are historical (ink = page/surface tones, chalk = text tones, grass = accent):
+   the values below are the light theme. Anything drawn on a dark pitch gets .on-dark, which restores dark tokens. */
 @theme {
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-head), ui-serif, Georgia, serif;
-  --color-ink-950: #080d0b;
-  --color-ink-900: #0d1512;
-  --color-ink-850: #111c18;
-  --color-ink-800: #172420;
-  --color-ink-700: #22332d;
-  --color-chalk-50: #f4f7f5;
-  --color-chalk-200: #d3dcd7;
-  --color-chalk-400: #98a8a0;
-  --color-chalk-500: #7a8b83;
-  --color-grass-300: #7be3a6;
-  --color-grass-400: #3ddc84;
-  --color-grass-500: #25b866;
-  --color-grass-700: #17653b;
-  --color-gold-400: #f5c451;
-  --color-pitch-950: #080d0b;
+  --font-display: var(--font-head), ui-sans-serif, system-ui, sans-serif;
+  --color-ink-950: #f5f1e8;
+  --color-ink-900: #ffffff;
+  --color-ink-850: #efe9db;
+  --color-ink-800: #e7dfcd;
+  --color-ink-700: #d6ccb4;
+  --color-chalk-50: #0e1a14;
+  --color-chalk-200: #26362e;
+  --color-chalk-300: #384a41;
+  --color-chalk-400: #4a5c53;
+  --color-chalk-500: #5b6c63;
+  --color-grass-300: #1f9d5f;
+  --color-grass-400: #0b7a45;
+  --color-grass-500: #0b7a45;
+  --color-grass-700: #0a5632;
+  --color-gold-300: #f5c451;
+  --color-gold-400: #a86a00;
+  --color-gold-500: #c98200;
+  --color-pitch-950: #ffffff;
   --color-pitch-900: #0d1512;
   --color-pitch-800: #172420;
-  --color-chalk-300: #b9c6bf;
-  --color-gold-500: #d9a62e;
-  --color-red-card: #ef4444;
-  --radius-card: 1rem;
+  --color-red-card: #c62828;
+  --color-flood-400: #ff5a1f;
+  --color-flood-500: #e8480f;
+  --radius-card: 1.25rem;
 }
 
-:root { color-scheme: dark; }
+:root { color-scheme: light; --line: #0e1a14; }
 
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
 
 body {
   background: var(--color-ink-950);
+  background-image: radial-gradient(rgb(14 26 20 / .06) 1px, transparent 1px);
+  background-size: 22px 22px;
   color: var(--color-chalk-200);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   min-height: 100dvh;
 }
 
-:focus-visible { outline: 2px solid var(--color-grass-400); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; }
+:focus-visible { outline: 3px solid var(--color-flood-400); outline-offset: 2px; border-radius: 4px; }
+::selection { background: var(--color-flood-400); color: #fff; }
+
+/* Anything drawn on a dark pitch or dark panel */
+.on-dark {
+  --color-ink-950: #080d0b; --color-ink-900: #0d1512; --color-ink-850: #111c18; --color-ink-800: #172420; --color-ink-700: #22332d;
+  --color-chalk-50: #f4f7f5; --color-chalk-200: #d3dcd7; --color-chalk-300: #b9c6bf; --color-chalk-400: #a3b3ab; --color-chalk-500: #8a9b93;
+  --color-grass-300: #7be3a6; --color-grass-400: #3ddc84; --color-grass-500: #25b866;
+  --color-gold-400: #f5c451; --color-gold-500: #d9a62e; --color-pitch-950: #080d0b;
+  color: var(--color-chalk-200);
+}
 
 @layer components {
-  .surface { background: var(--color-ink-900); border: 1px solid rgb(255 255 255 / 0.07); border-radius: var(--radius-card); }
-  .surface-hover { transition: border-color .15s, background .15s, transform .15s; }
-  .surface-hover:hover { border-color: rgb(61 220 132 / .45); background: var(--color-ink-850); }
-  .eyebrow { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--color-grass-400); font-weight: 600; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .55rem 1.1rem; border-radius: 999px; font-weight: 600; font-size: .95rem; transition: background .15s, transform .1s; cursor: pointer; }
-  .btn:active { transform: scale(.98); }
-  .btn-primary { background: var(--color-grass-400); color: #04140b; }
-  .btn-primary:hover { background: var(--color-grass-300); }
-  .btn-ghost { background: rgb(255 255 255 / .05); color: var(--color-chalk-50); border: 1px solid rgb(255 255 255 / .12); }
-  .btn-ghost:hover { background: rgb(255 255 255 / .1); }
-  .chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .75rem; padding: .2rem .65rem; border-radius: 999px; background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .1); color: var(--color-chalk-200); }
+  .surface { background: var(--color-ink-900); border: 2px solid var(--line); border-radius: var(--radius-card); box-shadow: 4px 4px 0 var(--line); }
+  .surface.on-dark { background: #0d1512; }
+  .surface-hover { transition: transform .12s, box-shadow .12s; }
+  .surface-hover:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--color-flood-400); }
+  .eyebrow { display: inline-block; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: #fff; background: var(--line); padding: .25rem .6rem; border-radius: 4px; font-weight: 700; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .55rem 1.25rem; border-radius: 999px; font-weight: 700; font-size: .95rem; border: 2px solid var(--line); transition: transform .12s, box-shadow .12s; cursor: pointer; box-shadow: 3px 3px 0 var(--line); }
+  .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--line); }
+  .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--line); }
+  .btn-primary { background: var(--color-flood-400); color: #1a0a02; }
+  .btn-ghost { background: var(--color-ink-900); color: var(--color-chalk-50); }
+  .chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .75rem; font-weight: 600; padding: .2rem .65rem; border-radius: 999px; background: var(--color-ink-900); border: 1.5px solid var(--color-chalk-50); color: var(--color-chalk-50); }
   .prose-ps { line-height: 1.75; }
-  .prose-ps h2 { font-family: var(--font-display); color: var(--color-chalk-50); font-size: 1.45rem; font-weight: 600; margin: 2rem 0 .6rem; }
-  .prose-ps h3 { color: var(--color-chalk-50); font-weight: 600; margin: 1.4rem 0 .4rem; }
+  .prose-ps h2 { font-family: var(--font-display); color: var(--color-chalk-50); font-size: 1.6rem; font-weight: 800; margin: 2rem 0 .6rem; }
+  .prose-ps h3 { color: var(--color-chalk-50); font-weight: 700; margin: 1.4rem 0 .4rem; }
   .prose-ps p { margin: .85rem 0; }
   .prose-ps ul { list-style: disc; padding-left: 1.3rem; margin: .8rem 0; }
   .prose-ps ol { list-style: decimal; padding-left: 1.3rem; margin: .8rem 0; }
   .prose-ps li { margin: .3rem 0; }
   .prose-ps strong { color: var(--color-chalk-50); }
-  .prose-ps a { color: var(--color-grass-400); text-decoration: underline; text-underline-offset: 3px; }
-  .prose-ps blockquote { border-left: 3px solid var(--color-grass-500); padding-left: 1rem; color: var(--color-chalk-400); }
+  .prose-ps a { color: var(--color-grass-400); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+  .prose-ps blockquote { border-left: 4px solid var(--color-flood-400); padding-left: 1rem; color: var(--color-chalk-400); }
   .prose-ps table { width: 100%; border-collapse: collapse; font-size: .9rem; display: block; overflow-x: auto; }
-  .prose-ps th, .prose-ps td { text-align: left; padding: .45rem .7rem; border-bottom: 1px solid rgb(255 255 255 / .08); }
+  .prose-ps th, .prose-ps td { text-align: left; padding: .45rem .7rem; border-bottom: 1px solid rgb(14 26 20 / .15); }
 }

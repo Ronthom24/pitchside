@@ -67,7 +67,7 @@ export default function Quiz({ lessonId, questions, next }: { lessonId: string; 
           const isPick = picked === n, isAns = answered && n === q.answer
           return (
             <button key={n} type="button" onClick={() => choose(n)} aria-pressed={isPick} disabled={answered && !isPick && !isAns}
-              className={`min-h-12 rounded-xl border px-4 py-3 text-left text-[15px] transition-colors ${isAns ? 'border-grass-400 bg-grass-500/15 text-chalk-50' : isPick ? 'border-red-300 bg-red-500/15 text-chalk-50' : 'border-white/12 bg-white/[0.03] text-chalk-200 hover:bg-white/[0.07] disabled:opacity-50'}`}>
+              className={`min-h-12 rounded-xl border px-4 py-3 text-left text-[15px] transition-colors ${isAns ? 'border-grass-400 bg-grass-500/15 text-chalk-50' : isPick ? 'border-red-300 bg-red-500/15 text-chalk-50' : 'border-black/12 bg-black/[0.03] text-chalk-200 hover:bg-black/[0.07] disabled:opacity-50'}`}>
               {o}
             </button>
           )
@@ -75,7 +75,7 @@ export default function Quiz({ lessonId, questions, next }: { lessonId: string; 
       </div>
       {answered && (
         <div className="mt-4" role="status">
-          <p className={`flex items-center gap-2 font-semibold ${correct ? 'text-grass-400' : 'text-red-300'}`}>{correct ? <CheckCircle2 size={18} aria-hidden /> : <XCircle size={18} aria-hidden />}{correct ? 'Correct' : 'Not quite'}</p>
+          <p className={`flex items-center gap-2 font-semibold ${correct ? 'text-grass-400' : 'text-red-700'}`}>{correct ? <CheckCircle2 size={18} aria-hidden /> : <XCircle size={18} aria-hidden />}{correct ? 'Correct' : 'Not quite'}</p>
           <p className="mt-1 text-sm text-chalk-300">{q.explanation}</p>
           <button onClick={advance} className="btn btn-primary mt-4">{i + 1 < questions.length ? 'Next question' : 'Finish'}</button>
         </div>

@@ -54,9 +54,9 @@ export default function PredictClient({ fixtures, fake }: { fixtures: FixtureLis
               <p className="text-xs text-chalk-500">{new Date(f.kickoff).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</p>
               <div className="mt-2 flex items-center gap-2">
                 <span className="min-w-0 flex-1 truncate text-right font-semibold text-chalk-50">{f.home}</span>
-                <input aria-label={`${f.home} goals`} inputMode="numeric" disabled={locked} value={d.h} onChange={(e) => setDraft((x) => ({ ...x, [f.id]: { ...d, h: e.target.value } }))} className="size-11 rounded-lg border border-white/15 bg-ink-850 text-center text-lg text-chalk-50" />
+                <input aria-label={`${f.home} goals`} inputMode="numeric" disabled={locked} value={d.h} onChange={(e) => setDraft((x) => ({ ...x, [f.id]: { ...d, h: e.target.value } }))} className="size-11 rounded-lg border border-black/15 bg-ink-850 text-center text-lg text-chalk-50" />
                 <span className="text-chalk-500">-</span>
-                <input aria-label={`${f.away} goals`} inputMode="numeric" disabled={locked} value={d.a} onChange={(e) => setDraft((x) => ({ ...x, [f.id]: { ...d, a: e.target.value } }))} className="size-11 rounded-lg border border-white/15 bg-ink-850 text-center text-lg text-chalk-50" />
+                <input aria-label={`${f.away} goals`} inputMode="numeric" disabled={locked} value={d.a} onChange={(e) => setDraft((x) => ({ ...x, [f.id]: { ...d, a: e.target.value } }))} className="size-11 rounded-lg border border-black/15 bg-ink-850 text-center text-lg text-chalk-50" />
                 <span className="min-w-0 flex-1 truncate font-semibold text-chalk-50">{f.away}</span>
               </div>
               <div className="mt-3 flex items-center gap-3"><button disabled={locked} onClick={() => save(f)} className="btn btn-ghost !min-h-9 text-sm disabled:opacity-40">{p ? 'Update' : 'Save'} prediction</button>

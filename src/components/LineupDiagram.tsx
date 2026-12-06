@@ -12,7 +12,7 @@ export default function LineupDiagram({ team, formation, players, typical }: { t
   return (
     <figure>
       <figcaption className="mb-2 flex flex-wrap items-baseline gap-2"><span className="font-semibold text-chalk-50">{team}</span><span className="chip">{formation}</span>{typical && <span className="text-xs text-chalk-500">usual shape, not today&apos;s confirmed lineup</span>}</figcaption>
-      <div className="relative aspect-[560/363] w-full overflow-hidden rounded-2xl ring-1 ring-white/10" role="img" aria-label={`${team} lined up in a ${formation}`}>
+      <div className="on-dark relative aspect-[560/363] w-full overflow-hidden rounded-2xl ring-1 ring-black/30" role="img" aria-label={`${team} lined up in a ${formation}`}>
         <PitchSurface />
         {spots.map((s, i) => (
           <div key={i} className="absolute flex size-8 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-grass-400 bg-grass-500 text-[11px] font-bold text-pitch-950 sm:size-10"

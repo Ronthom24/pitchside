@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Fraunces, Inter } from 'next/font/google'
+import { Bricolage_Grotesque, Inter } from 'next/font/google'
 import Script from 'next/script'
 import './globals.css'
 import StateProvider from '@/lib/state/store'
@@ -8,7 +8,7 @@ import SiteFooter from '@/components/SiteFooter'
 import ServiceWorker from '@/components/ServiceWorker'
 import { SITE_URL, SITE_NAME, TAGLINE } from '@/lib/site'
 
-const head = Fraunces({ subsets: ['latin'], variable: '--font-head', display: 'swap' })
+const head = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-head', display: 'swap' })
 const body = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' })
 
 export const metadata: Metadata = {
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image' },
   appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: 'black-translucent' },
 }
-export const viewport: Viewport = { themeColor: '#080d0b', width: 'device-width', initialScale: 1 }
+export const viewport: Viewport = { themeColor: '#f5f1e8', width: 'device-width', initialScale: 1 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const plausible = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN
   return (
     <html lang="en" className={`${head.variable} ${body.variable}`}>
       <body>
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-grass-400 focus:px-4 focus:py-2 focus:text-ink-950">Skip to content</a>
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-flood-400 focus:px-4 focus:py-2 focus:text-chalk-50">Skip to content</a>
         <StateProvider>
           <SiteHeader />
           <main id="main" className="min-h-[70vh] pb-20 md:pb-0">{children}</main>

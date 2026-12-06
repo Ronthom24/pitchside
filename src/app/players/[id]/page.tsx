@@ -37,7 +37,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ id: str
       {p.bio && <p className="mt-6 leading-relaxed text-chalk-300">{p.bio}</p>}
       {p.career.length > 0 && (
         <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Career</h2>
-          <ol className="mt-3 border-l border-white/10 pl-5">{p.career.map((s, i) => { const c = getClub(s.club_id ?? '')
+          <ol className="mt-3 border-l border-black/10 pl-5">{p.career.map((s, i) => { const c = getClub(s.club_id ?? '')
             return <li key={i} className="relative pb-3"><span className="absolute -left-[1.62rem] top-2 size-2.5 rounded-full bg-grass-400" /><p className="text-sm text-grass-400">{s.start_year}–{s.end_year ?? 'present'}</p><p className="font-semibold text-chalk-50">{c ? <Link href={`/clubs/${c.id}`} className="hover:text-grass-400">{s.club_name}</Link> : s.club_name}</p></li> })}</ol></section>
       )}
       <p className="mt-12 text-xs text-chalk-500">Source: {p.source} · as of {p.as_of}.</p>

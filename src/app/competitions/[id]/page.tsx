@@ -25,7 +25,7 @@ export default async function CompetitionPage({ params }: { params: Promise<{ id
       {members.length > 0 && <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Clubs on Pitchside</h2>
         <ul className="mt-3 grid gap-3 sm:grid-cols-2">{members.map((m) => <li key={m.id}><Link href={`/clubs/${m.id}`} className="surface surface-hover flex items-center gap-3 p-3"><ClubBadge club={m} size={40} /><span className="font-semibold text-chalk-50">{m.name}</span></Link></li>)}</ul></section>}
       {events.length > 0 && <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Moments</h2>
-        <ol className="mt-3 border-l border-white/10 pl-5">{events.map((e) => <li key={e.id} className="relative pb-3"><span className="absolute -left-[1.62rem] top-2 size-2.5 rounded-full bg-grass-400" /><p className="text-sm text-grass-400">{e.year}</p><p className="font-semibold text-chalk-50">{e.title}</p><p className="text-sm text-chalk-400">{e.summary}</p></li>)}</ol></section>}
+        <ol className="mt-3 border-l border-black/10 pl-5">{events.map((e) => <li key={e.id} className="relative pb-3"><span className="absolute -left-[1.62rem] top-2 size-2.5 rounded-full bg-grass-400" /><p className="text-sm text-grass-400">{e.year}</p><p className="font-semibold text-chalk-50">{e.title}</p><p className="text-sm text-chalk-400">{e.summary}</p></li>)}</ol></section>}
       <p className="mt-12 text-xs text-chalk-500">Source: {c.source} · as of {c.as_of}.</p>
     </article>
   )

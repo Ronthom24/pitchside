@@ -74,7 +74,7 @@ export default function Onboarding() {
     <div className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
       <h1 className="sr-only">Find your starting point</h1>
       <p className="text-sm text-chalk-400">Question {step + 1} of {QUESTIONS.length}</p>
-      <div className="mb-8 mt-2 h-1.5 overflow-hidden rounded-full bg-white/10" role="progressbar" aria-label="Onboarding progress" aria-valuenow={step + 1} aria-valuemin={1} aria-valuemax={QUESTIONS.length}>
+      <div className="mb-8 mt-2 h-1.5 overflow-hidden rounded-full bg-black/10" role="progressbar" aria-label="Onboarding progress" aria-valuenow={step + 1} aria-valuemin={1} aria-valuemax={QUESTIONS.length}>
         <div className="h-full rounded-full bg-grass-400 transition-all" style={{ width: `${((step + 1) / QUESTIONS.length) * 100}%` }} />
       </div>
       <fieldset>
@@ -83,7 +83,7 @@ export default function Onboarding() {
         <div className="mt-6 grid gap-3">
           {q.options.map((o) => (
             <button key={o.tag} type="button" onClick={() => toggle(o.tag)} aria-pressed={!!picked[o.tag]}
-              className={`min-h-14 rounded-2xl border px-5 py-4 text-left text-base transition-colors ${picked[o.tag] ? 'border-grass-400 bg-grass-500/15 text-chalk-50' : 'border-white/12 bg-white/[0.03] text-chalk-200 hover:bg-white/[0.07]'}`}>
+              className={`min-h-14 rounded-2xl border px-5 py-4 text-left text-base transition-colors ${picked[o.tag] ? 'border-grass-400 bg-grass-500/15 text-chalk-50' : 'border-black/12 bg-black/[0.03] text-chalk-200 hover:bg-black/[0.07]'}`}>
               {o.label}
             </button>
           ))}

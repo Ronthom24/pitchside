@@ -28,6 +28,10 @@ The match list above shows synthetic development data (the "TEST DATA" banner is
 - **Evergreen and analyst content**: classic matches with shot maps, xG and passing networks (StatsBomb open data, labelled historic), on this day, club histories, glossary (62 terms), history, tactics, positions and formations. Women's football and the ISL are first-class in the content.
 - **Installable PWA**, works offline for visited pages, mobile-first (designed at 375px), keyboard operable, reduced-motion aware.
 
+## Design
+
+A "matchday programme" look: warm paper background, heavy ink outlines with hard offset shadows, Bricolage Grotesque headlines, a deep pitch green and a floodlight orange. Tokens live in `src/app/globals.css` (names are historical: `ink` = page and surface tones, `chalk` = text tones, `grass` = accent; the values are the light theme). Anything drawn on a dark pitch or panel carries `.on-dark`, which restores the dark tokens for that subtree.
+
 ## Stack
 
 Next.js 16 (App Router, RSC, ISR) and TypeScript, Tailwind v4, Framer Motion. Supabase (Auth with magic links, Postgres with Row Level Security). A scheduled GitHub Actions job ingests fixtures, so no API server sleeps and a visitor never waits on an upstream API. Vitest and Playwright for tests; Sentry and Plausible are optional by environment variable.

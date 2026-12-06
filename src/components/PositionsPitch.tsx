@@ -12,7 +12,7 @@ export default function PositionsPitch({
   onSelect: (code: string) => void
 }) {
   return (
-    <div className="relative w-full aspect-[560/363] rounded-2xl overflow-hidden ring-1 ring-white/10">
+    <div className="on-dark relative w-full aspect-[560/363] overflow-hidden rounded-2xl ring-1 ring-black/30">
       <PitchSurface />
       {positions.map((p) => {
         const isSel = selected === p.code

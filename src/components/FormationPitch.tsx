@@ -7,7 +7,7 @@ import type { FormationPlayer } from '@/content/formations'
 // On the landscape pitch the team attacks left to right: screen x = y, screen y = x (their left flank is the top).
 export default function FormationPitch({ players }: { players: FormationPlayer[] }) {
   return (
-    <div className="relative w-full aspect-[560/363] rounded-2xl overflow-hidden ring-1 ring-white/10">
+    <div className="on-dark relative w-full aspect-[560/363] overflow-hidden rounded-2xl ring-1 ring-black/30">
       <PitchSurface />
       {players.map((p, i) => (
         <div

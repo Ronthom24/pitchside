@@ -15,11 +15,11 @@ export default function ClubsBrowser({ rows, competitions }: { rows: ClubRow[]; 
       <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by competition">
         {[{ id: 'all', name: 'All' }, ...competitions].map((c) => (
           <button key={c.id} onClick={() => setComp(c.id)} aria-pressed={comp === c.id}
-            className={`min-h-9 rounded-full px-3.5 text-sm ring-1 ${comp === c.id ? 'bg-grass-500 font-semibold text-pitch-950 ring-grass-400' : 'text-chalk-200 ring-white/15 hover:bg-white/5'}`}>{c.name}</button>
+            className={`min-h-9 rounded-full px-3.5 text-sm ring-1 ${comp === c.id ? 'bg-grass-500 font-semibold text-white ring-grass-400' : 'text-chalk-200 ring-black/15 hover:bg-black/5'}`}>{c.name}</button>
         ))}
       </div>
       <label className="mt-4 block"><span className="sr-only">Search clubs</span>
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search clubs, cities, nicknames…" className="w-full max-w-md rounded-xl border border-white/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500" /></label>
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search clubs, cities, nicknames…" className="w-full max-w-md rounded-xl border border-black/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500" /></label>
       <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((c) => (
           <li key={c.id} className="min-w-0"><Link href={`/clubs/${c.id}`} className="surface surface-hover flex h-full items-center gap-4 p-4">

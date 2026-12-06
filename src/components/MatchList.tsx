@@ -34,6 +34,7 @@ export default function MatchList({ items }: { items: FixtureListItem[] }) {
   const byDay = upcoming.reduce<Record<string, FixtureListItem[]>>((m, f) => { (m[fmtDay(f.kickoff)] ??= []).push(f); return m }, {})
   // Times are shown in the visitor's own time zone, so render only on the client to avoid a server/client mismatch.
   if (!ready) return <div className="h-64" aria-busy="true" />
+  if (items.length === 0) return <EmptyMatches />
   return (
     <div>
       {state.follows.clubs.length > 0 && (
@@ -46,6 +47,42 @@ export default function MatchList({ items }: { items: FixtureListItem[] }) {
       ))}
       <h2 className="eyebrow mt-12">Just finished: what decided it</h2>
       <ul className="mt-3 space-y-2">{results.slice(0, 12).map((f) => <li key={f.id}><FixtureRow f={f} /></li>)}{results.length === 0 && <li className="text-chalk-400">No recent results.</li>}</ul>
+    </div>
+  )
+}
+
+
+function EmptyMatches() {
+  return (
+    <div>
+      <div className="surface relative overflow-hidden p-7 sm:p-10">
+        <div aria-hidden className="absolute -right-20 -top-20 size-64 rounded-full bg-grass-400/10 blur-3xl" />
+        <p className="eyebrow">Between matchdays</p>
+        <h2 className="mt-4 text-3xl text-chalk-50 sm:text-4xl">No fixtures loaded yet</h2>
+        <p className="mt-3 max-w-xl text-chalk-400">When fixtures arrive, every match gets two things here. Until then, the best ways in are below.</p>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          <div className="rounded-xl border border-white/10 bg-white/[0.03] p-5">
+            <p className="text-xs uppercase tracking-[0.18em] text-grass-400">Before kick-off</p>
+            <p className="mt-2 text-chalk-50">The primer</p>
+            <p className="mt-1 text-sm text-chalk-400">Why the match matters, the table context, the shapes each side plays, and what to look for.</p>
+          </div>
+          <div className="rounded-xl border border-white/10 bg-white/[0.03] p-5">
+            <p className="text-xs uppercase tracking-[0.18em] text-grass-400">After the whistle</p>
+            <p className="mt-2 text-chalk-50">What decided it</p>
+            <p className="mt-1 text-sm text-chalk-400">A plain-language note on the moments and numbers that shaped the result.</p>
+          </div>
+        </div>
+      </div>
+      <h2 className="eyebrow mt-12">Meanwhile</h2>
+      <ul className="mt-4 grid gap-4 sm:grid-cols-3">
+        {[
+          { href: '/classics', title: 'Classic matches', sub: 'Shot maps and passing networks from finals' },
+          { href: '/clubs/all', title: 'Browse clubs', sub: 'Every club by country and league' },
+          { href: '/learn', title: 'Learn the game', sub: 'Start the path from zero' },
+        ].map((l) => (
+          <li key={l.href}><Link href={l.href} className="surface surface-hover block h-full p-5"><span className="text-lg text-chalk-50">{l.title}</span><span className="mt-1 block text-sm text-chalk-400">{l.sub}</span></Link></li>
+        ))}
+      </ul>
     </div>
   )
 }

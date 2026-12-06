@@ -5,6 +5,7 @@
 //   npx tsx scripts/import-wikidata-clubs.ts            # all of Europe + India
 //   npx tsx scripts/import-wikidata-clubs.ts IN DE      # just these ISO codes
 import { readFileSync, writeFileSync } from 'node:fs'
+import { applyOverrides } from './club-overrides'
 import path from 'node:path'
 
 const ROOT = path.resolve(__dirname, '..')
@@ -132,7 +133,8 @@ async function main() {
   try { prev = JSON.parse(readFileSync(file, 'utf8')) } catch {}
   const redone = succeeded
   const kept = prev.filter((p) => !redone.has(p.country_id as string))
-  const all = [...new Map([...kept, ...out.values()].map((x) => [x.wikidata as string, x])).values()].sort((a, b) => String(a.country_id).localeCompare(String(b.country_id)) || String(a.name).localeCompare(String(b.name)))
+  const merged = [...new Map([...kept, ...out.values()].map((x) => [x.wikidata as string, x])).values()].sort((a, b) => String(a.country_id).localeCompare(String(b.country_id)) || String(a.name).localeCompare(String(b.name)))
+  const all = applyOverrides(merged)
   writeFileSync(file, JSON.stringify(all, null, 1) + '\n')
   writeFileSync(path.join(ROOT, 'content', 'countries.json'), JSON.stringify(countries, null, 2) + '\n')
   console.log(`\nclub_directory.json: ${all.length} clubs (${Object.keys(perCountry).length} countries queried)`)

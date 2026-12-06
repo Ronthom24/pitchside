@@ -24792,6 +24792,18 @@
   "as_of": "2026-12-05"
  },
  {
+  "id": "olympiacos-f-c",
+  "name": "Olympiacos F.C.",
+  "country_id": "greece",
+  "city": "Piraeus",
+  "founded_year": 1925,
+  "league": "Super League Greece",
+  "stadium": "Karaiskakis Stadium",
+  "wikidata": "Q19628",
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
+ },
+ {
   "id": "p-a-s-korinthos",
   "name": "P.A.S. Korinthos",
   "country_id": "greece",
@@ -28853,11 +28865,11 @@
   "country_id": "italy",
   "city": "Florence",
   "founded_year": 1926,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Artemio Franchi",
   "wikidata": "Q2052",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "acireale-football-club",
@@ -29081,11 +29093,11 @@
   "country_id": "italy",
   "city": "Bergamo",
   "founded_year": 1907,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Atleti Azzurri d'Italia",
   "wikidata": "Q1886",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "atalanta-bergamasca-calcio-u23",
@@ -29153,11 +29165,11 @@
   "country_id": "italy",
   "city": "Bologna",
   "founded_year": 1909,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Renato Dall'Ara",
   "wikidata": "Q1893",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "borgosesia-calcio",
@@ -29189,11 +29201,11 @@
   "country_id": "italy",
   "city": "CRAI Sport Center",
   "founded_year": 1920,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Unipol Domus",
   "wikidata": "Q1900",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "calcio-foggia-1920",
@@ -29405,11 +29417,11 @@
   "country_id": "italy",
   "city": "Como",
   "founded_year": 1907,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Giuseppe Sinigaglia",
   "wikidata": "Q1120838",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "comprensorio-normanno",
@@ -29921,11 +29933,11 @@
   "country_id": "italy",
   "city": "Genoa",
   "founded_year": 1893,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Luigi Ferraris",
   "wikidata": "Q2074",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "giarre-f-c",
@@ -30269,11 +30281,11 @@
   "country_id": "italy",
   "city": "Parma",
   "founded_year": 1913,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Ennio Tardini",
   "wikidata": "Q2693",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "pinerolo-football-club",
@@ -31013,11 +31025,11 @@
   "country_id": "italy",
   "city": "Formello",
   "founded_year": 1900,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Olimpico",
   "wikidata": "Q2609",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "ss-turris-calcio",
@@ -31061,11 +31073,11 @@
   "country_id": "italy",
   "city": "Naples",
   "founded_year": 1926,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Diego Armando Maradona",
   "wikidata": "Q2641",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "sulmona-calcio-1921",
@@ -31133,11 +31145,11 @@
   "country_id": "italy",
   "city": "Turin",
   "founded_year": 2005,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Olimpico Grande Torino",
   "wikidata": "Q2768",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "trastevere-calcio",
@@ -31805,11 +31817,11 @@
   "country_id": "italy",
   "city": "Udine",
   "founded_year": 1896,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Friuli",
   "wikidata": "Q2798",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "ufm-monfalcone",
@@ -31889,11 +31901,11 @@
   "country_id": "italy",
   "city": "Lecce",
   "founded_year": 1908,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Stadio Via del Mare",
   "wikidata": "Q13391",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "us-livorno-1915",
@@ -31913,11 +31925,11 @@
   "country_id": "italy",
   "city": "Sassuolo",
   "founded_year": 1920,
-  "league": null,
+  "league": "Serie A",
   "stadium": "Mapei Stadium - Città del Tricolore",
   "wikidata": "Q8603",
-  "source": "Wikidata (CC0), club item linked on each page",
-  "as_of": "2026-12-05"
+  "source": "Wikidata (CC0); league added by Pitchside editorial check",
+  "as_of": "2025-26"
  },
  {
   "id": "us-triestina-calcio-1918",

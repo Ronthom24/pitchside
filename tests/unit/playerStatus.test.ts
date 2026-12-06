@@ -12,6 +12,7 @@ describe('deriveStatus', () => {
     expect(r.status).toBe('active'); expect(r.current?.club).toBe('New')
   })
   it('old open statement is not assumed active', () => expect(deriveStatus({ ...base, clubs: [s('A', 2010, null)] }).status).toBe('unconfirmed'))
+  it('41+ with a club statement opened in the last 4 years stays active', () => expect(deriveStatus({ ...base, birth: '1985-02-05', clubs: [s("A", 2023, null)] }).status).toBe('active'))
   it('open statement for someone 41+ is inferred retired', () => expect(deriveStatus({ ...base, birth: '1980-01-01', clubs: [s('A', 2010, null)] }).status).toBe('retired'))
   it('long-ended career is inferred retired, recent end is unconfirmed', () => {
     expect(deriveStatus({ ...base, clubs: [s('A', 2005, 2012)] }).status).toBe('retired')

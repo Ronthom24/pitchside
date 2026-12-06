@@ -18,8 +18,9 @@ export function deriveStatus(i: StatusInput): { status: PlayerStatus; basis: str
   if (i.death) return { status: 'deceased', basis: `Died ${i.death}`, current: null }
   if (i.workEnd) return { status: 'retired', basis: `Career ended ${i.workEnd} (Wikidata)`, current: null }
   if (latestOpen) {
-    if (age !== null && age >= 41) return { status: 'retired', basis: `Inferred: aged ${age}, last club statement never closed on Wikidata`, current: null }
+    if (age !== null && age >= 46) return { status: 'retired', basis: `Inferred: aged ${age}, last club statement never closed on Wikidata`, current: null }
     if (latestOpen.from !== null && latestOpen.from >= i.year - 4) return { status: 'active', basis: `Club statement open since ${latestOpen.from} (Wikidata, not independently confirmed)`, current: latestOpen }
+    if (age !== null && age >= 41) return { status: 'retired', basis: `Inferred: aged ${age}, last club statement began ${latestOpen.from ?? 'in an unknown year'} and was never closed on Wikidata`, current: null }
     return { status: 'unconfirmed', basis: `Club statement open since ${latestOpen.from ?? 'an unknown year'} on Wikidata, probably out of date`, current: null }
   }
   if (lastEnd !== null) {

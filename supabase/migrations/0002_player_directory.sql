@@ -31,3 +31,5 @@ create index if not exists player_directory_status on public.player_directory (s
 alter table public.player_directory enable row level security;
 drop policy if exists "public read players" on public.player_directory;
 create policy "public read players" on public.player_directory for select using (true);
+
+grant select on public.player_directory to anon, authenticated;

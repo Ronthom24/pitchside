@@ -50,12 +50,16 @@ Then run the **ingest** workflow once by hand (Actions → ingest → Run workfl
 
 ## 5b. Load the player directory (one-off)
 
-With `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in `.env.local`:
+With `DATABASE_URL` in `.env.local`:
 
 ```powershell
-npx tsx scripts/import-wikidata-players.ts   # hours; resumable; writes data/players.ndjson
-npx tsx scripts/load-players.ts              # upserts into Supabase
+npx tsx scripts/db-migrate.ts                # applies supabase/migrations over DATABASE_URL
+npx tsx scripts/import-wikidata-players.ts   # hours; resumable; writes data/players.ndjson (all ~186k)
+npx tsx scripts/filter-players.ts            # keeps tier 1/2 league players -> data/players.top.ndjson (~98k)
+npx tsx scripts/load-players.ts              # upserts the filtered file (add --all for every player)
 ```
+
+`DATABASE_URL` is the Supabase **session pooler** connection string (Project settings → Database); the direct host is IPv6-only and fails on many networks. It goes in `.env.local` only.
 
 Watch Supabase → Database → size; the free tier holds 500 MB.
 

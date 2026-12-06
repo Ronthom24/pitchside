@@ -1,4 +1,4 @@
--- Player directory: every footballer on Wikidata with 3+ language links (~190k), loaded by scripts/load-players.ts.
+-- Player directory: footballers on Wikidata with 3+ language links who played in a tier 1 or 2 league (~98k), loaded by scripts/load-players.ts.
 -- Public read; only the service role writes. Wikidata is CC0.
 create extension if not exists pg_trgm;
 
@@ -29,4 +29,5 @@ create index if not exists player_directory_nat on public.player_directory using
 create index if not exists player_directory_status on public.player_directory (status, sitelinks desc);
 
 alter table public.player_directory enable row level security;
+drop policy if exists "public read players" on public.player_directory;
 create policy "public read players" on public.player_directory for select using (true);

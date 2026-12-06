@@ -362,7 +362,8 @@
    "youth-development"
   ],
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2025-26",
+  "current_competition_id": "eredivisie"
  },
  {
   "id": "tottenham-hotspur",
@@ -581,7 +582,7 @@
   "stadium_id": "estadio-da-luz",
   "primary_color": "#E30613",
   "secondary_color": "#FFFFFF",
-  "current_competition_id": null,
+  "current_competition_id": "primeira-liga",
   "typical_formation": "4-2-3-1",
   "identity_tags": [
    "historic",
@@ -605,7 +606,7 @@
   "stadium_id": "estadio-do-dragao",
   "primary_color": "#003E7E",
   "secondary_color": "#FFFFFF",
-  "current_competition_id": null,
+  "current_competition_id": "primeira-liga",
   "typical_formation": "4-3-3",
   "identity_tags": [
    "historic",
@@ -628,7 +629,7 @@
   "stadium_id": "celtic-park",
   "primary_color": "#138A4B",
   "secondary_color": "#FFFFFF",
-  "current_competition_id": null,
+  "current_competition_id": "scottish-premiership",
   "typical_formation": "4-3-3",
   "identity_tags": [
    "historic",
@@ -651,7 +652,7 @@
   "stadium_id": "ibrox",
   "primary_color": "#1B458F",
   "secondary_color": "#FFFFFF",
-  "current_competition_id": null,
+  "current_competition_id": "scottish-premiership",
   "typical_formation": "4-3-3",
   "identity_tags": [
    "historic",
@@ -674,7 +675,7 @@
   "stadium_id": "la-bombonera",
   "primary_color": "#103F91",
   "secondary_color": "#F7B500",
-  "current_competition_id": null,
+  "current_competition_id": "argentine-primera",
   "typical_formation": "4-4-2",
   "identity_tags": [
    "historic",
@@ -696,7 +697,7 @@
   "founded_year": 1901,
   "primary_color": "#FFFFFF",
   "secondary_color": "#E4002B",
-  "current_competition_id": null,
+  "current_competition_id": "argentine-primera",
   "typical_formation": "4-3-1-2",
   "identity_tags": [
    "historic",
@@ -720,7 +721,7 @@
   "stadium_id": "maracana",
   "primary_color": "#C52613",
   "secondary_color": "#000000",
-  "current_competition_id": null,
+  "current_competition_id": "brasileirao-serie-a",
   "typical_formation": "4-2-3-1",
   "identity_tags": [
    "historic",
@@ -743,7 +744,7 @@
   "founded_year": 1957,
   "primary_color": "#0057A8",
   "secondary_color": "#FFFFFF",
-  "current_competition_id": null,
+  "current_competition_id": "saudi-pro-league",
   "typical_formation": "4-2-3-1",
   "identity_tags": [
    "modern-success",
@@ -765,7 +766,7 @@
   "founded_year": 1955,
   "primary_color": "#FFD200",
   "secondary_color": "#0B3A82",
-  "current_competition_id": null,
+  "current_competition_id": "saudi-pro-league",
   "typical_formation": "4-2-3-1",
   "identity_tags": [
    "modern-success",
@@ -786,7 +787,7 @@
   "founded_year": 2018,
   "primary_color": "#F7B5CD",
   "secondary_color": "#231F20",
-  "current_competition_id": null,
+  "current_competition_id": "mls",
   "typical_formation": "4-3-3",
   "identity_tags": [
    "modern-success",
@@ -808,7 +809,7 @@
   "founded_year": 1905,
   "primary_color": "#A90432",
   "secondary_color": "#FDB912",
-  "current_competition_id": null,
+  "current_competition_id": "super-lig",
   "typical_formation": "4-2-3-1",
   "identity_tags": [
    "historic",

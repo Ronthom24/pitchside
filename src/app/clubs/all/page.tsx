@@ -3,7 +3,7 @@ import Link from 'next/link'
 import ClubSearch from '@/components/ClubSearch'
 import { clubs, clubDirectory, dataset } from '@/lib/content'
 
-export const metadata: Metadata = { title: 'Every club, by country', description: 'Football clubs across Europe and India, by country, with a search across all of them.', alternates: { canonical: '/clubs/all' } }
+export const metadata: Metadata = { title: 'Every club, by country', description: 'Football clubs across Europe, India, the United States and Saudi Arabia, by country, with a search across all of them.', alternates: { canonical: '/clubs/all' } }
 
 export default function AllClubs() {
   const counts = new Map<string, number>()
@@ -13,7 +13,7 @@ export default function AllClubs() {
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <p className="eyebrow">Clubs</p>
       <h1 className="mt-2 font-display text-4xl font-semibold text-chalk-50">{(clubs.length + clubDirectory.length).toLocaleString('en-GB')} clubs, by country</h1>
-      <p className="mt-3 max-w-2xl text-chalk-400">Europe and India. A few dozen are written up in depth (see <Link href="/clubs" className="text-grass-400 underline underline-offset-2">explained clubs</Link>). The rest are listed from Wikidata with only the facts it holds: where it is blank, we leave it blank.</p>
+      <p className="mt-3 max-w-2xl text-chalk-400">Europe, India, the United States and Saudi Arabia. A few dozen are written up in depth (see <Link href="/clubs" className="text-grass-400 underline underline-offset-2">explained clubs</Link>). The rest are listed from Wikidata with only the facts it holds: where it is blank, we leave it blank.</p>
       <div className="mt-8"><ClubSearch /></div>
       <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {rows.map((c) => (

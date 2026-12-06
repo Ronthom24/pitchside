@@ -8,5 +8,5 @@ const STYLE: Record<PlayerStatus, string> = {
   unconfirmed: 'bg-gold-400 text-ink-950',
 }
 export default function PlayerStatusBadge({ status }: { status: PlayerStatus }) {
-  return <span className={`inline-block rounded-full px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide ${STYLE[status]}`}>{STATUS_LABEL[status]}</span>
+  return <span className={`inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider ${STYLE[status]}`}>{STATUS_LABEL[status]}</span>
 }

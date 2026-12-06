@@ -7,7 +7,7 @@ import { puzzleFor, scoreGuess, shareText, MAX_GUESSES, type Cell } from '@/lib/
 import { dayKey } from '@/lib/dates'
 import { XP_DAILY_SOLVE } from '@/lib/state/model'
 
-const TONE: Record<Cell['mark'], string> = { hit: 'bg-grass-500/30 border-grass-400 text-chalk-50', near: 'bg-gold-500/25 border-gold-400 text-chalk-50', miss: 'bg-black/[0.04] border-black/10 text-chalk-400' }
+const TONE: Record<Cell['mark'], string> = { hit: 'bg-grass-500/30 border-grass-400 text-chalk-50', near: 'bg-gold-500/25 border-gold-400 text-chalk-50', miss: 'bg-white/[0.04] border-white/10 text-chalk-400' }
 
 export default function DailyPuzzle() {
   const { state, ready, saveDaily } = useUserState()
@@ -45,15 +45,15 @@ export default function DailyPuzzle() {
               <div key={c.label} className={`rounded-lg border px-1.5 py-1.5 text-center ${TONE[c.mark]}`}><p className="text-[10px] uppercase tracking-wider opacity-70">{c.label}</p><p className="mt-0.5 break-words text-xs font-medium leading-tight">{c.value}{c.arrow ? ` ${c.arrow}` : ''}</p>
                 <span className="sr-only">{c.mark === 'hit' ? 'exact match' : c.mark === 'near' ? 'close' : 'no match'}</span></div>))}</div></li>
         ))}
-        {Array.from({ length: over ? 0 : MAX_GUESSES - rows.length }).map((_, i) => <li key={`e${i}`} className="h-2 rounded-full bg-black/[0.05]" aria-hidden />)}
+        {Array.from({ length: over ? 0 : MAX_GUESSES - rows.length }).map((_, i) => <li key={`e${i}`} className="h-2 rounded-full bg-white/[0.05]" aria-hidden />)}
       </ol>
 
       {!over ? (
         <div className="relative mt-6">
           <label htmlFor="guess" className="mb-1 block text-sm text-chalk-200">Guess {saved.guesses.length + 1} of {MAX_GUESSES}</label>
-          <input id="guess" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" placeholder={`Type a ${puzzle.kind}'s name…`} className="w-full rounded-xl border border-black/15 bg-ink-900 px-4 py-3 text-chalk-50 placeholder:text-chalk-500" />
-          {options.length > 0 && <ul role="listbox" aria-label="Suggestions" className="mt-2 overflow-hidden rounded-xl border border-black/10 bg-ink-900">
-            {options.map((o) => <li key={o.id} role="option" aria-selected={false}><button className="w-full px-4 py-3 text-left text-chalk-50 hover:bg-black/10" onClick={() => guess(o.id)}>{o.name}</button></li>)}</ul>}
+          <input id="guess" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" placeholder={`Type a ${puzzle.kind}'s name…`} className="w-full rounded-xl border border-white/15 bg-ink-900 px-4 py-3 text-chalk-50 placeholder:text-chalk-500" />
+          {options.length > 0 && <ul role="listbox" aria-label="Suggestions" className="mt-2 overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            {options.map((o) => <li key={o.id} role="option" aria-selected={false}><button className="w-full px-4 py-3 text-left text-chalk-50 hover:bg-white/10" onClick={() => guess(o.id)}>{o.name}</button></li>)}</ul>}
         </div>
       ) : (
         <div className="surface mt-6 p-5" role="status" data-testid="daily-over">

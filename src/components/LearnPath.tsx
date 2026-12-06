@@ -23,7 +23,7 @@ export default function LearnPath({ tracks }: { tracks: PathTrack[] }) {
           <div className="min-w-0 flex-1">
             <p className="eyebrow">{doneCount === 0 ? 'Start here' : 'Continue where you left off'}</p>
             <p className="mt-1 truncate text-lg font-semibold text-chalk-50">{resume ? resume.title : 'You have finished every lesson'}</p>
-            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-black/10" role="progressbar" aria-label="Lessons completed" aria-valuenow={doneCount} aria-valuemin={0} aria-valuemax={all.length}>
+            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10" role="progressbar" aria-label="Lessons completed" aria-valuenow={doneCount} aria-valuemin={0} aria-valuemax={all.length}>
               <div className="h-full rounded-full bg-grass-400" style={{ width: `${(doneCount / all.length) * 100}%` }} />
             </div>
             <p className="mt-1.5 text-xs text-chalk-400">{doneCount} of {all.length} lessons complete</p>

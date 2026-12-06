@@ -19,7 +19,7 @@ export default function ClubSearch() {
   return (
     <div>
       <label className="block"><span className="sr-only">Search every club</span>
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search any club by name or city…" className="w-full max-w-md rounded-xl border border-black/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500" /></label>
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search any club by name or city…" className="w-full max-w-md rounded-xl border border-white/15 bg-ink-900 px-4 py-2.5 text-chalk-50 placeholder:text-chalk-500" /></label>
       {hits && (
         <ul className="mt-4 grid gap-2 sm:grid-cols-2" aria-live="polite">
           {hits.map((h) => (

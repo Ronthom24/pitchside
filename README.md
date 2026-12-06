@@ -30,7 +30,7 @@ The match list above shows synthetic development data (the "TEST DATA" banner is
 
 ## Design
 
-A "matchday programme" look: warm paper background, heavy ink outlines with hard offset shadows, Bricolage Grotesque headlines, a deep pitch green and a floodlight orange. Tokens live in `src/app/globals.css` (names are historical: `ink` = page and surface tones, `chalk` = text tones, `grass` = accent; the values are the light theme). Anything drawn on a dark pitch or panel carries `.on-dark`, which restores the dark tokens for that subtree.
+Dark, minimal and futuristic: a near-black canvas with a faint grid and glow, hairline borders on glass surfaces, large light Space Grotesk headlines and a single electric-mint accent. Tokens live in `src/app/globals.css` (names are historical: `ink` = page and surface tones, `chalk` = text tones, `grass` = the accent). The previous light "matchday programme" design is in git history (commit `071cd7d`).
 
 ## Stack
 

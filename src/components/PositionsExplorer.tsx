@@ -27,7 +27,7 @@ export default function PositionsExplorer() {
             <Block title="Without the ball"><ul className={list}>{pos.defensiveResponsibilities.map((d) => <li key={d}>{d}</li>)}</ul></Block>
             <Block title="With the ball"><ul className={list}>{pos.attackingResponsibilities.map((d) => <li key={d}>{d}</li>)}</ul></Block>
           </div>
-          <div className="space-y-3 border-t border-black/10 pt-4">
+          <div className="space-y-3 border-t border-white/10 pt-4">
             <Block title="Typical attributes"><div className="flex flex-wrap gap-1.5">{pos.typicalAttributes.map((a) => <span key={a} className="chip">{a}</span>)}</div></Block>
             <Block title="Variations"><p className="text-[13px] leading-snug text-chalk-300">{pos.variations}</p></Block>
             <Block title="Famous examples"><div className="flex flex-wrap gap-1.5">{pos.famousExamples.map((f) => <span key={f} className="chip !text-grass-400">{f}</span>)}</div></Block>

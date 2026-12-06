@@ -37,7 +37,7 @@ export default function SignIn() {
           <div>
             <label htmlFor="email" className="mb-1 block text-sm text-chalk-200">Email</label>
             <input id="email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-xl border border-black/15 bg-ink-900 px-4 py-3 text-chalk-50 placeholder:text-chalk-500" placeholder="you@example.com" />
+              className="w-full rounded-xl border border-white/15 bg-ink-900 px-4 py-3 text-chalk-50 placeholder:text-chalk-500" placeholder="you@example.com" />
           </div>
           <button disabled={status === 'sending'} className="btn btn-primary w-full">{status === 'sending' ? 'Sending…' : 'Email me a link'}</button>
           {status === 'error' && <p role="alert" className="text-sm text-red-card">{msg}</p>}

@@ -101,7 +101,7 @@ export default async function ClubPage({ params }: { params: Promise<{ id: strin
       )}
       {timeline.length > 0 && (
         <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Key moments</h2>
-          <ol className="mt-3 border-l border-black/10 pl-5">{timeline.map((t) => <li key={t.year + t.title} className="relative pb-4"><span className="absolute -left-[1.62rem] top-1.5 size-2.5 rounded-full bg-grass-400" /><p className="text-sm text-grass-400">{t.year}</p><p className="font-semibold text-chalk-50">{t.title}</p><p className="text-sm text-chalk-400">{t.description}</p></li>)}</ol></section>
+          <ol className="mt-3 border-l border-white/10 pl-5">{timeline.map((t) => <li key={t.year + t.title} className="relative pb-4"><span className="absolute -left-[1.62rem] top-1.5 size-2.5 rounded-full bg-grass-400" /><p className="text-sm text-grass-400">{t.year}</p><p className="font-semibold text-chalk-50">{t.title}</p><p className="text-sm text-chalk-400">{t.description}</p></li>)}</ol></section>
       )}
       {squad.length > 0 && (
         <section className="mt-10"><h2 className="font-display text-2xl font-semibold text-chalk-50">Players to know</h2>

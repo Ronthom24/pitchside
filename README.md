@@ -19,7 +19,7 @@ The match list above shows synthetic development data (the "TEST DATA" banner is
 ## What is in it
 
 - **Onboarding in 60 seconds** (`/start`): five questions produce a starting level and a shortlist of clubs.
-- **Learn** (`/learn`): 39 lessons across four levels. Season 1 (Newcomer + Fan) is the beginner path; Student of the game and Analyst keep people after it. Quizzes, progress, streaks, interactive explainers (an offside simulator, formation and positions explorers).
+- **Learn** (`/learn`): 46 lessons across four levels. Season 1 (Newcomer + Fan) is the beginner path; Student of the game and Analyst keep people after it. Quizzes, progress, streaks, interactive explainers (an offside simulator, formation and positions explorers).
 - **My Club** (`/me`): follow clubs and players; a feed of what is coming and what it means.
 - **Every player** (`/players/browse`): about 98,000 footballers from Wikidata who have played for a tier 1 or tier 2 club in the 37 European, Indian, US and Saudi countries covered, active and retired (retired shown as retired), each with a status badge and the reason for it, plus club and international career history. Stored in Supabase because it is too big to ship in the repo.
 - **Every club** (`/clubs/all`): about 5,700 more clubs across Europe, India, the United States and Saudi Arabia, listed by country and league with search, from Wikidata. A few dozen are written up in depth; the rest show only the facts Wikidata has.

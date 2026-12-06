@@ -121,7 +121,19 @@
    "trequartista"
   ],
   "track": "newcomer",
-  "quiz": [],
+  "quiz": [
+   {
+    "question": "Which position is the only one allowed to handle the ball inside its own penalty area?",
+    "options": [
+     "Centre-back",
+     "Goalkeeper",
+     "Defensive midfielder",
+     "Full-back"
+    ],
+    "answer": 1,
+    "explanation": "Only the goalkeeper may use their hands, and only inside their own penalty area."
+   }
+  ],
   "legacy_level": 1,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
   "as_of": "2025-26"
@@ -243,7 +255,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "fouls-and-cards",
@@ -260,6 +272,28 @@
     ],
     "answer": 1,
     "explanation": "Two yellow cards equal a red card."
+   },
+   {
+    "question": "A defender fouls an attacker inside his own penalty area to stop a clear goal-scoring chance, but was genuinely trying to play the ball. What is the usual outcome?",
+    "options": [
+     "Penalty and yellow card",
+     "Penalty and red card",
+     "Indirect free kick",
+     "Drop ball"
+    ],
+    "answer": 0,
+    "explanation": "If the offender attempted to play the ball, the card is reduced to yellow even when a goal-scoring opportunity is denied inside the area."
+   },
+   {
+    "question": "Which of these is a straight red-card offence?",
+    "options": [
+     "Dissent by word or action",
+     "Delaying a restart",
+     "Spitting at an opponent",
+     "Entering the pitch without permission"
+    ],
+    "answer": 2,
+    "explanation": "Spitting is violent conduct and brings a direct red card. The others are yellow-card offences."
    }
   ],
   "related_glossary_ids": [
@@ -268,7 +302,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "handball",
@@ -284,6 +318,28 @@
     ],
     "answer": 1,
     "explanation": "An accidental handball that results directly in a goal disallows it."
+   },
+   {
+    "question": "The ball strikes a defender's arm, which is extended away from his body, making him bigger. He did not mean to touch it. Is it a handball offence?",
+    "options": [
+     "No, it was accidental",
+     "Yes, an arm in an unnatural position that makes the body bigger can be penalised",
+     "Only if it is outside the area",
+     "Only if it hits the hand"
+    ],
+    "answer": 1,
+    "explanation": "Intent is not the only test: an arm in an unnatural position that makes the body bigger can be penalised."
+   },
+   {
+    "question": "The ball deflects off a player's own foot onto his arm, which is held naturally by his side, from very close range. What is the usual decision?",
+    "options": [
+     "Handball",
+     "No offence",
+     "Penalty",
+     "Red card"
+    ],
+    "answer": 1,
+    "explanation": "An arm in a natural position, with no time to react, is generally not an offence."
    }
   ],
   "related_glossary_ids": [
@@ -292,7 +348,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "free-kicks",
@@ -309,6 +365,28 @@
     ],
     "answer": 1,
     "explanation": "The wall must be at least 9.15 m away."
+   },
+   {
+    "question": "A player takes an indirect free kick and shoots straight into the opponent's goal without anyone else touching the ball. What happens?",
+    "options": [
+     "Goal",
+     "Goal kick to the opposition",
+     "Corner kick",
+     "Retake"
+    ],
+    "answer": 1,
+    "explanation": "A goal cannot be scored directly from an indirect free kick, so the restart is a goal kick."
+   },
+   {
+    "question": "Which offence results in an indirect free kick?",
+    "options": [
+     "Tripping an opponent",
+     "Pushing an opponent",
+     "Dangerous play (for example a high boot near a head)",
+     "Holding an opponent"
+    ],
+    "answer": 2,
+    "explanation": "Dangerous play is penalised with an indirect free kick unless contact occurs, which makes it a direct one."
    }
   ],
   "related_glossary_ids": [
@@ -317,7 +395,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "penalties",
@@ -334,6 +412,28 @@
     ],
     "answer": 1,
     "explanation": "From the penalty spot, 11 metres (12 yards) from goal."
+   },
+   {
+    "question": "During a penalty, the goalkeeper steps clearly off his line before the kick, saves the shot, and no one else breaks the rules. What is the decision?",
+    "options": [
+     "Play on",
+     "Retake the penalty",
+     "Goal awarded",
+     "Indirect free kick"
+    ],
+    "answer": 1,
+    "explanation": "If the keeper breaks the rules and saves, the penalty is retaken (and a keeper can be cautioned for repeat offences)."
+   },
+   {
+    "question": "A penalty-taker stops and feints after completing his run-up. What is the usual outcome?",
+    "options": [
+     "Allowed",
+     "Indirect free kick to the defending team and a yellow card",
+     "Retake",
+     "Goal kick"
+    ],
+    "answer": 1,
+    "explanation": "Feinting after the run-up is unfair and penalised (feinting during the run-up is allowed)."
    }
   ],
   "related_glossary_ids": [
@@ -342,7 +442,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "restarts",
@@ -358,6 +458,28 @@
     ],
     "answer": 1,
     "explanation": "No. A goal cannot be scored directly from a throw-in."
+   },
+   {
+    "question": "A player throws the ball in and it goes directly into the opponent's goal without touching anyone. What is awarded?",
+    "options": [
+     "Goal",
+     "Goal kick",
+     "Corner kick",
+     "Throw-in retaken"
+    ],
+    "answer": 1,
+    "explanation": "A goal cannot be scored directly from a throw-in. If it enters the opponent's goal, a goal kick is awarded."
+   },
+   {
+    "question": "Can a player be offside directly from a throw-in, goal kick or corner kick?",
+    "options": [
+     "Yes, in all three",
+     "No, not from any of them",
+     "Only from corners",
+     "Only from throw-ins"
+    ],
+    "answer": 1,
+    "explanation": "There is no offside offence from a goal kick, throw-in or corner kick."
    }
   ],
   "related_glossary_ids": [
@@ -366,7 +488,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "advantage-and-added-time",
@@ -383,6 +505,28 @@
     ],
     "answer": 0,
     "explanation": "It signals that the referee is allowing advantage."
+   },
+   {
+    "question": "The referee signals advantage after a foul, but the fouled team gains no real benefit within a few seconds. What can the referee do?",
+    "options": [
+     "Nothing",
+     "Return to the original foul and any card",
+     "Award a penalty",
+     "Restart with a drop ball"
+    ],
+    "answer": 1,
+    "explanation": "If the expected advantage does not develop, the referee can award the original free kick and take disciplinary action."
+   },
+   {
+    "question": "What does the number shown by the fourth official at the end of each half represent?",
+    "options": [
+     "The exact time the match will end",
+     "The minimum added time; the referee may add more",
+     "The number of fouls",
+     "The number of substitutions"
+    ],
+    "answer": 1,
+    "explanation": "It is a minimum indication. The referee can extend it for further stoppages."
    }
   ],
   "related_glossary_ids": [
@@ -392,7 +536,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "var",
@@ -409,6 +553,28 @@
     ],
     "answer": 1,
     "explanation": "Corner and throw-in decisions are not reviewed unless they lead directly to a goal."
+   },
+   {
+    "question": "Which of these can VAR review?",
+    "options": [
+     "A decision to award a corner kick",
+     "A decision to show a second yellow card",
+     "A direct red-card incident",
+     "A throw-in decision"
+    ],
+    "answer": 2,
+    "explanation": "VAR reviews goals, penalty decisions, direct red cards and mistaken identity. It does not review second yellows, corners or throw-ins."
+   },
+   {
+    "question": "Who makes the final decision after a VAR review?",
+    "options": [
+     "The VAR",
+     "The referee on the pitch",
+     "The league",
+     "The captains"
+    ],
+    "answer": 1,
+    "explanation": "The VAR advises. The referee decides, often after looking at the pitchside monitor."
    }
   ],
   "related_glossary_ids": [
@@ -417,7 +583,7 @@
   "track": "fan",
   "legacy_level": 2,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "how-leagues-work",
@@ -434,6 +600,28 @@
     ],
     "answer": 0,
     "explanation": "Goal difference is first, then goals scored."
+   },
+   {
+    "question": "In a typical league, how many times does each team play every other team?",
+    "options": [
+     "Once",
+     "Twice, home and away",
+     "Three times",
+     "Depends on the day"
+    ],
+    "answer": 1,
+    "explanation": "A double round-robin has each pair meet home and away."
+   },
+   {
+    "question": "Two Premier League teams finish level on points. What separates them first?",
+    "options": [
+     "Head-to-head result",
+     "Goal difference",
+     "Alphabetical order",
+     "Shirt colour"
+    ],
+    "answer": 1,
+    "explanation": "The Premier League uses goal difference first, then goals scored. Some other leagues, such as La Liga, use head-to-head first."
    }
   ],
   "related_glossary_ids": [
@@ -442,7 +630,7 @@
   "track": "fan",
   "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "promotion-and-relegation",
@@ -459,6 +647,28 @@
     ],
     "answer": 0,
     "explanation": "They drop down a tier."
+   },
+   {
+    "question": "How are England's three Championship promotion places decided?",
+    "options": [
+     "Top three go up",
+     "Top two go up automatically; the next four play off for the third place",
+     "A cup final",
+     "A vote"
+    ],
+    "answer": 1,
+    "explanation": "First and second are promoted automatically; third to sixth contest the play-offs."
+   },
+   {
+    "question": "Which of these major leagues does NOT use promotion and relegation?",
+    "options": [
+     "Serie A",
+     "Bundesliga",
+     "Major League Soccer",
+     "Ligue 1"
+    ],
+    "answer": 2,
+    "explanation": "MLS is a closed league without promotion and relegation."
    }
   ],
   "related_glossary_ids": [
@@ -467,7 +677,7 @@
   "track": "fan",
   "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "cups-and-knockouts",
@@ -484,6 +694,28 @@
     ],
     "answer": 0,
     "explanation": "It is when a lower-ranked team eliminates a much stronger one."
+   },
+   {
+    "question": "What does \"aggregate\" mean in a two-legged tie?",
+    "options": [
+     "The average of the two scores",
+     "The combined score over both matches",
+     "The first match only",
+     "The away goals only"
+    ],
+    "answer": 1,
+    "explanation": "Aggregate is the total goals across both legs."
+   },
+   {
+    "question": "A knockout match is level after 90 minutes with no extra rules. What is the usual sequence?",
+    "options": [
+     "Replay next week",
+     "Extra time (2 x 15 minutes), then a penalty shootout if still level",
+     "Golden goal",
+     "Coin toss"
+    ],
+    "answer": 1,
+    "explanation": "Most knockout matches go to extra time and then penalties."
    }
   ],
   "related_glossary_ids": [
@@ -492,7 +724,7 @@
   "track": "fan",
   "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "champions-league",
@@ -509,6 +741,28 @@
     ],
     "answer": 2,
     "explanation": "The league phase has 36 teams."
+   },
+   {
+    "question": "How is the Champions League final decided?",
+    "options": [
+     "Two legs",
+     "A single match at a pre-selected neutral venue",
+     "A league table",
+     "A coin toss"
+    ],
+    "answer": 1,
+    "explanation": "The final is a single match at a pre-selected neutral stadium."
+   },
+   {
+    "question": "In the league phase used since 2024-25, how many different opponents does each club play?",
+    "options": [
+     "Three",
+     "Five",
+     "Eight",
+     "Eleven"
+    ],
+    "answer": 2,
+    "explanation": "Each of the 36 clubs plays eight different opponents, four at home and four away."
    }
   ],
   "related_glossary_ids": [
@@ -517,7 +771,7 @@
   "track": "fan",
   "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "international-football",
@@ -534,13 +788,35 @@
     ],
     "answer": 2,
     "explanation": "Every four years."
+   },
+   {
+    "question": "Which confederation runs the Copa América?",
+    "options": [
+     "UEFA",
+     "CONMEBOL",
+     "CAF",
+     "AFC"
+    ],
+    "answer": 1,
+    "explanation": "CONMEBOL is South America's football confederation."
+   },
+   {
+    "question": "How is the World Cup different from club competitions in how teams are selected?",
+    "options": [
+     "Teams buy places",
+     "Players represent their national team, chosen by eligibility (for example nationality) rather than by club",
+     "Clubs enter as teams",
+     "Teams are chosen by lottery"
+    ],
+    "answer": 1,
+    "explanation": "National teams pick from eligible players, so the squad does not come from one club."
    }
   ],
   "related_glossary_ids": [],
   "track": "fan",
   "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "womens-football",
@@ -567,6 +843,28 @@
     ],
     "answer": 1,
     "explanation": "The ban lasted until 1971."
+   },
+   {
+    "question": "Which event led to women's football being restricted in England from 1921 to 1971?",
+    "options": [
+     "A war",
+     "The Football Association banned women's teams from using affiliated grounds",
+     "A court order about tickets",
+     "A broadcasting dispute"
+    ],
+    "answer": 1,
+    "explanation": "The FA's ban stopped women's matches on affiliated grounds for fifty years."
+   },
+   {
+    "question": "In which year was the first official FIFA Women's World Cup held?",
+    "options": [
+     "1971",
+     "1991",
+     "2003",
+     "2011"
+    ],
+    "answer": 1,
+    "explanation": "The first official FIFA Women's World Cup took place in 1991 in China."
    }
   ],
   "related_glossary_ids": [],
@@ -577,216 +875,549 @@
  {
   "id": "understanding-formations",
   "title": "Understanding formations",
-  "summary": "How the same eleven players can be arranged differently.",
-  "body_markdown": "A **formation** describes how a team's outfield players are grouped: **4-3-3** means four defenders, three midfielders and three forwards (the goalkeeper is not counted).\n\nNo formation is \"best\". Each one shapes **where players can pass**, **who covers which space**, and **how the team presses**. Most modern teams change shape between **attacking** and **defending** phases, for example defending in a 4-4-2 but attacking as a 3-2-5.\n\nUse the formation explorer to compare shapes and see strengths and weaknesses side by side.",
-  "interactive_component": "FormationExplorer",
+  "summary": "A formation is a starting picture, not a plan. How shapes change by phase.",
+  "body_markdown": "A **formation** lists how a team's outfield players are grouped: **4-3-3** is four defenders, three midfielders and three forwards (the goalkeeper is not counted). It is the shape you see on a team sheet, and it is the least interesting thing about how a team plays.\n\n## Shapes change by phase\nAlmost every modern team has *two* formations at once: the one **without the ball** and the one **with the ball**.\n- A team can defend in a **4-4-2** and attack in a **3-2-5**: one full-back tucks in, the wingers push high, a midfielder drops between the centre-backs.\n- A 4-2-3-1 and a 4-3-3 can be the same team described at different moments, depending on whether the number 10 is counted as a forward or a midfielder.\n\n## What a shape actually decides\n- **Passing lanes**: a diamond midfield gives the ball-carrier many short angles; a flat four in midfield gives fewer but covers width.\n- **Who is outnumbered**: against a 4-4-2, a single holding midfielder in a 4-1-4-1 faces two strikers pressing him, which is why many teams add a second pivot.\n- **Where the gaps are**: three centre-backs cover the width of the box but leave wing-backs to defend huge spaces alone.\n\n## Why numbers mislead\nTwo teams listed as 4-3-3 can play opposite styles: one with a deep-lying midfielder who recycles possession, another with three box-to-box runners built for chaos. Read **roles and movements**, not the digits.\n\nUse the explorer below to compare shapes, then watch a match and ask: *what does this team's shape look like when the keeper has the ball?*",
   "quiz": [
    {
-    "question": "What does 4-3-3 describe?",
+    "question": "A team is listed as 4-2-3-1 but, in possession, its full-back stays deep and the other pushes high while a midfielder drops between the centre-backs. What is the best description of what you are watching?",
     "options": [
-     "4 defenders, 3 midfielders, 3 forwards",
-     "4 forwards, 3 defenders, 3 midfielders",
-     "Four goals in three matches"
+     "A formation change at half-time",
+     "A different shape in possession than out of possession",
+     "A player playing out of position by mistake",
+     "A switch to a back five"
     ],
-    "answer": 0,
-    "explanation": "It lists outfield players from defence to attack."
+    "answer": 1,
+    "explanation": "Teams routinely hold one shape out of possession and morph into another with the ball. The team sheet shows the starting picture."
+   },
+   {
+    "question": "Why is \"4-3-3\" a poor way to predict how a team will play?",
+    "options": [
+     "It only works against 4-4-2",
+     "It ignores the roles and movements inside the shape",
+     "It is only used in Spain",
+     "It always means a high press"
+    ],
+    "answer": 1,
+    "explanation": "The digits only count players per line. Roles (holding midfielder vs box-to-box) and movements decide the style."
+   },
+   {
+    "question": "A 4-1-4-1 is repeatedly beaten when the opponent plays two strikers against the lone holding midfielder. Which is the most natural fix?",
+    "options": [
+     "Drop a striker deeper",
+     "Add a second pivot so the holder is no longer outnumbered",
+     "Move to a three-man defence immediately",
+     "Play more long balls"
+    ],
+    "answer": 1,
+    "explanation": "A second pivot (double pivot) removes the 2-v-1 in front of the back line."
    }
   ],
   "related_glossary_ids": [
-   "false-nine",
-   "half-space"
+   "positional-play",
+   "double-pivot",
+   "inverted-full-back"
   ],
   "track": "student",
-  "legacy_level": 3,
+  "interactive_component": "FormationExplorer",
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "phases-of-play",
-  "title": "The four phases of play",
-  "summary": "Build-up, attack, defence and transitions.",
-  "body_markdown": "Coaches break football into four phases:\n\n1. **Build-up**: starting from the goalkeeper, moving the ball past the first line of pressure.\n2. **Attack**: creating and finishing chances in the final third.\n3. **Defence**: organising to stop the opponent from reaching dangerous areas.\n4. **Transitions**: the instant a team **wins** (attacking transition) or **loses** (defensive transition) the ball.\n\nMost goals come from a **good transition**, which is why top teams practise the first five seconds after losing or winning the ball.",
+  "title": "The phases of play",
+  "summary": "In possession, out of possession, and the two moments in between. How to watch a match by phase.",
+  "body_markdown": "Coaches split a match into **phases** because a team needs a different plan for each:\n\n1. **In possession**: building from the back, progressing, creating and finishing chances.\n2. **Out of possession**: pressing, defending a block, protecting the box.\n3. **Transition to attack**: the seconds after winning the ball, when the opponent is out of shape.\n4. **Transition to defence**: the seconds after losing it, when *you* are out of shape.\n5. **Set pieces**: corners, free kicks and throw-ins, which have their own routines.\n\n## Watching by phase\nInstead of following the ball, pick one phase for ten minutes:\n- *In possession*: where does the first pass go from the goalkeeper? Who drops to receive?\n- *Out of possession*: who presses, who holds position, where is the line of confrontation?\n- *Transitions*: what is the very first thing the team does in the five seconds after losing the ball?\n\n## Why transitions matter most\nA well-organised team in settled possession or settled defence is hard to break down. Most clear chances come from **moments of disorganisation**, which is why transitions get so much coaching attention.\n\n## Game state\nThe plan also changes with the **score and the clock**: a team leading by one goal late defends differently from one drawing at home. When judging a tactic, always ask what the game state was.",
   "quiz": [
    {
-    "question": "What is a transition?",
+    "question": "Which phase is most likely to produce clear chances against a well-organised opponent?",
     "options": [
-     "The moment possession changes sides",
-     "A substitution",
-     "A type of kick-off"
+     "Settled possession in midfield",
+     "The transition right after winning the ball",
+     "A goal kick",
+     "A substitution"
     ],
-    "answer": 0,
-    "explanation": "It's the instant after a team wins or loses the ball."
-   }
-  ],
-  "related_glossary_ids": [
-   "transition"
-  ],
-  "track": "student",
-  "legacy_level": 3,
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "pressing-and-blocks",
-  "title": "Pressing and defensive blocks",
-  "summary": "High press, mid block and low block compared.",
-  "body_markdown": "How high a team defends sets its **block**:\n\n| Block | Where the team defends | Aim |\n|---|---|---|\n| **High press** | Opponent's half | Win the ball near their goal |\n| **Mid block** | Around the halfway line | Stay compact, spring counters |\n| **Low block** | Near your own goal | Deny space, stay organised |\n\n**Gegenpressing** (counter-pressing) is a variation: the instant a team loses the ball, they press immediately to win it back.\n\nPressing works best with **pressing triggers**: signals such as a heavy touch, a backward pass or a pass to a weak-footed player that tell the whole team to press together.",
-  "quiz": [
+    "answer": 1,
+    "explanation": "Transitions catch the opponent out of shape, which is when space appears."
+   },
    {
-    "question": "Which block sits deepest?",
+    "question": "A team protects a 1-0 lead with ten minutes left and drops deeper. What explains the change?",
     "options": [
-     "High press",
-     "Mid block",
-     "Low block"
+     "The formation on the team sheet changed",
+     "Game state: the score and clock change what the plan should be",
+     "The referee instructed it",
+     "They ran out of fitness for the whole match"
     ],
-    "answer": 2,
-    "explanation": "A low block sits near the team's own goal."
-   }
-  ],
-  "related_glossary_ids": [
-   "gegenpressing",
-   "low-block",
-   "press"
-  ],
-  "track": "student",
-  "legacy_level": 3,
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "build-up-play",
-  "title": "Build-up play",
-  "summary": "How teams move the ball out from the back.",
-  "body_markdown": "Building from the back means starting attacks with short passes from the goalkeeper and defenders rather than long balls.\n\nTeams create **passing angles** with shapes such as a **back three** or by dropping a midfielder between the centre-backs (a **\"pivot\"**). The aim is to **draw the press** and then play through or around it.\n\nRisks: a mistake near your own goal is costly. Rewards: a team that beats the press arrives in the opposition half with defenders out of position.",
-  "quiz": [
+    "answer": 1,
+    "explanation": "Tactics respond to game state as well as to the opponent."
+   },
    {
-    "question": "Why do teams build from the back?",
+    "question": "You want to judge a team's pressing, so you watch ten minutes. Which phase are you studying?",
     "options": [
-     "To draw the press and create space",
-     "Because long passes are illegal",
-     "To waste time"
+     "Transition to attack only",
+     "Out of possession (and transition to defence when the ball is lost)",
+     "Set pieces",
+     "In possession"
     ],
-    "answer": 0,
-    "explanation": "It pulls opponents forward, opening space elsewhere."
-   }
-  ],
-  "related_glossary_ids": [
-   "ball-progression",
-   "sweeper-keeper"
-  ],
-  "track": "student",
-  "legacy_level": 3,
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "width-and-half-spaces",
-  "title": "Width, overlaps and half-spaces",
-  "summary": "Using the whole pitch to stretch defences.",
-  "body_markdown": "Dividing the pitch vertically into five lanes shows why attackers move where they do. The **wide lanes** next to the touchline and the two **half-spaces** between wide and central lanes are especially important.\n\n- **Width** stretches the defence horizontally, creating gaps.\n- An **overlap** is a run around the outside of a teammate on the ball.\n- An **underlap** is a run on the inside of a teammate.\n- A player in the **half-space** is hard to mark: stepping out leaves a gap, staying leaves them free.",
-  "quiz": [
-   {
-    "question": "What is an overlap?",
-    "options": [
-     "A run on the outside of a teammate on the ball",
-     "A foul",
-     "A tackle from behind"
-    ],
-    "answer": 0,
-    "explanation": "An overlapping player runs around the outside of the ball carrier."
-   }
-  ],
-  "related_glossary_ids": [
-   "overlap",
-   "underlap",
-   "half-space"
-  ],
-  "track": "student",
-  "legacy_level": 3,
-  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
- },
- {
-  "id": "transitions",
-  "title": "Transitions and counter-attacks",
-  "summary": "Why the seconds after a turnover decide so many matches.",
-  "body_markdown": "When possession changes, both teams are briefly out of shape. A **counter-attack** exploits that chaos by sprinting forward before the opponent can reorganise.\n\nA well-organised team keeps **rest defence**: a few players positioned behind the ball while the team attacks, so that if possession is lost, a counter is quickly stopped.",
-  "quiz": [
-   {
-    "question": "What is rest defence?",
-    "options": [
-     "Players kept back to deal with counter-attacks",
-     "A tactical formation for resting players",
-     "A defensive substitution"
-    ],
-    "answer": 0,
-    "explanation": "It is the defensive shape maintained while attacking."
+    "answer": 1,
+    "explanation": "Pressing is how a team defends, which is out of possession, and it is triggered the moment the ball is lost."
    }
   ],
   "related_glossary_ids": [
    "transition",
+   "set-piece",
    "rest-defence"
   ],
   "track": "student",
-  "legacy_level": 3,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
+ },
+ {
+  "id": "build-up-play",
+  "title": "Build-up play",
+  "summary": "How teams get from their own box to the final third against a press.",
+  "body_markdown": "**Build-up** is the part of possession where a team moves the ball from its own goalkeeper and defenders towards the opponent's half. Against a pressing team it is also where the most dangerous mistakes happen.\n\n## Two ways to progress\n- **Play through** the press: short passes, drawing opponents forward, then finding a free player behind them.\n- **Play over** the press: a long pass to a target man or runner, then win the second ball.\n\nNeither is \"better\". Pep Guardiola's sides are associated with the first; many sides with a strong aerial forward use the second deliberately.\n\n## The building blocks\n- **The goalkeeper as an extra outfield player**: with the ball at the keeper's feet, a team has a numerical advantage against any press that leaves a man free.\n- **Creating a free man**: one more passer than the pressing line has (for example 3 centre-backs plus a keeper against 2 pressing strikers).\n- **The third man**: player A passes to B knowing C is free; B plays a one-touch pass to C. It beats a press because the pressing player is watching the ball, not the next pass.\n- **Dropping and rotating**: a midfielder drops into the back line (or a full-back steps into midfield) so the opponent's markers get pulled out of position.\n\n## Reading it as a viewer\nAsk three questions: *Where is the free man? Who is the first pass to? Does the team shift the opponent before playing forward?* If a team is always forced long, the press is working. If the keeper can pick short passes at will, it is not.",
+  "quiz": [
+   {
+    "question": "A team has a goalkeeper and three centre-backs against two pressing strikers. What is the main advantage?",
+    "options": [
+     "They can no longer be offside",
+     "They have an extra passer, so one player is always free",
+     "The strikers cannot press",
+     "The keeper may use his hands"
+    ],
+    "answer": 1,
+    "explanation": "Four passers against two pressers leaves a free man."
+   },
+   {
+    "question": "What is a \"third-man\" pass?",
+    "options": [
+     "A pass to the opponent's third defender",
+     "A pass to a teammate who is marked, designed so he returns it to a third player who is free",
+     "A throw-in taken by the third substitute",
+     "A backpass to the keeper"
+    ],
+    "answer": 1,
+    "explanation": "A plays B knowing C is free. The press watches the ball, so C has space."
+   },
+   {
+    "question": "A team keeps hitting long balls from the keeper even though it prefers possession. Which is the likeliest explanation?",
+    "options": [
+     "The opponent's press is cutting off the short options",
+     "The manager has changed the formation",
+     "The pitch has changed shape",
+     "The ball is lighter"
+    ],
+    "answer": 0,
+    "explanation": "When short options are closed, teams that want to build short are forced long."
+   }
+  ],
+  "related_glossary_ids": [
+   "ball-progression",
+   "sweeper-keeper",
+   "double-pivot"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "pressing-and-blocks",
+  "title": "Pressing and defensive blocks",
+  "summary": "High press, mid block, low block, and how pressing triggers and traps work.",
+  "body_markdown": "How high a team defends sets its **block**:\n\n| Block | Where the team defends | Aim |\n|---|---|---|\n| **High press** | Opponent's half | Win the ball near their goal |\n| **Mid block** | Around the halfway line | Stay compact, spring counters |\n| **Low block** | Near your own goal | Deny space, stay organised |\n\n## It is a choice, not a quality\nA mid or low block is not \"defensive\" in a pejorative sense: it trades the ball for compactness. A team that presses high leaves large spaces behind its defence; a team that defends deep gives up territory and relies on clearances and counters.\n\n## Triggers and traps\n- **Pressing triggers** are signals the whole team reacts to together: a heavy touch, a pass backwards to the keeper, a pass to a weaker-footed player, a pass into the full-back on the touchline.\n- A **pressing trap** deliberately leaves an option open to invite the pass, then closes it. The touchline becomes an extra defender because the player receiving has fewer angles.\n- **Cover shadow**: a presser positions himself so the pass behind him is blocked by his body while he closes the ball carrier.\n\n## Man-oriented vs zonal pressing\n- **Man-oriented**: each presser takes a direct opponent, which works well against rigid build-up but can be dragged out of shape.\n- **Zonal**: players press the ball and guard space, passing marking responsibilities as the ball moves.\n\n**Gegenpressing** (counter-pressing) means pressing the instant possession is lost, when the opponent has just won the ball and is least organised.\n\n## What makes a press work\nCompact distance between lines (so the team moves as one unit), a coordinated trigger, and fitness. A press that is 10 metres too spread lets the opponent play through it with one pass.",
+  "quiz": [
+   {
+    "question": "Why is the touchline described as an \"extra defender\" in a press?",
+    "options": [
+     "It stops the clock",
+     "A player receiving the ball there has fewer passing angles",
+     "The ball is slower on the line",
+     "Referees rarely penalise fouls there"
+    ],
+    "answer": 1,
+    "explanation": "On the touchline the ball carrier cannot pass outwards, so pressers can trap him."
+   },
+   {
+    "question": "A team leaves one pass deliberately open, then snaps shut when it is played. What is this?",
+    "options": [
+     "A pressing trap",
+     "A set piece",
+     "A counter-attack",
+     "A drop ball"
+    ],
+    "answer": 0,
+    "explanation": "That is a trap: invite the pass, then press the receiver."
+   },
+   {
+    "question": "A team presses high and is repeatedly beaten by long balls over its defence. What is the trade-off being exposed?",
+    "options": [
+     "High pressing is illegal",
+     "Space behind the defensive line",
+     "They need more throw-ins",
+     "The goalkeeper is too tall"
+    ],
+    "answer": 1,
+    "explanation": "A high line and high press leave space behind, which long passes target."
+   }
+  ],
+  "related_glossary_ids": [
+   "high-press",
+   "pressing-triggers",
+   "gegenpressing",
+   "low-block"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "width-and-half-spaces",
+  "title": "Width, overlaps and half-spaces",
+  "summary": "How teams stretch defences and attack the channels between full-back and centre-back.",
+  "body_markdown": "Defences are organised across the pitch's width. Attacks stretch and then exploit that organisation.\n\n## Width\nPlaying **wide** (wingers or full-backs on the touchline) forces the defence to spread. A stretched defence leaves gaps *between* its players, which is what the attack wants to reach.\n\n## The half-spaces\nImagine the pitch split into five vertical lanes: two wide channels, two **half-spaces** and the centre. The half-spaces are the lanes between the centre and the wings. A player receiving there is awkward for defenders: the centre-back doesn't want to leave the middle, and the full-back doesn't want to leave the wing.\n\n## Overlaps and underlaps\n- **Overlap**: a full-back runs *outside* the winger, offering a wide option and dragging the opposing full-back with him.\n- **Underlap**: the full-back runs *inside* the winger into the half-space, aiming to receive a pass in a more dangerous central position.\n\n## Combining the ideas\nA typical pattern: the winger stays wide to pin the opposing full-back, the near-side midfielder positions in the half-space, and the full-back either overlaps (if the winger wants to cut inside) or underlaps (if the winger stays wide).\n\n## Reading a match\nNotice whether a team uses **inverted wingers** (cut inside onto the stronger foot) or **true wingers** (go to the byline and cross), and where the full-backs are when the ball is on the other side of the pitch.",
+  "quiz": [
+   {
+    "question": "A full-back runs between the winger and the centre-back rather than around the outside. What is this run called?",
+    "options": [
+     "Overlap",
+     "Underlap",
+     "Offside trap",
+     "Drop ball"
+    ],
+    "answer": 1,
+    "explanation": "An underlap goes inside the winger."
+   },
+   {
+    "question": "Why are the half-spaces hard to defend?",
+    "options": [
+     "The ball bounces strangely",
+     "Neither the full-back nor the centre-back wants to leave their zone",
+     "There are no defenders allowed",
+     "Goalkeepers cannot see them"
+    ],
+    "answer": 1,
+    "explanation": "The responsibility is ambiguous, so the receiver gets time."
+   },
+   {
+    "question": "The winger stays on the touchline to pin the full-back. The attacking full-back then runs into the half-space. Which is the likeliest intention?",
+    "options": [
+     "To commit a foul",
+     "To underlap and receive in a more central position",
+     "To slow the game down",
+     "To protect the keeper"
+    ],
+    "answer": 1,
+    "explanation": "With the winger holding width, the full-back can underlap."
+   }
+  ],
+  "related_glossary_ids": [
+   "half-space",
+   "overlap",
+   "underlap",
+   "cross"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "transitions",
+  "title": "Transitions and counter-attacks",
+  "summary": "The seconds after winning or losing the ball, and how teams prepare for them.",
+  "body_markdown": "When possession changes, both teams are briefly out of shape. A **counter-attack** exploits that chaos by sprinting forward before the opponent can reorganise.\n\n## Attacking transition\nThe first pass after a turnover usually decides the counter. Typical choices:\n- **Forward immediately** to a runner while the defence is still turning.\n- **Safe first, then forward**: secure the ball for a second to stop the opponent's counter-press, then attack.\n\n## Defensive transition\nTeams that attack in numbers are exposed if they lose the ball. Two answers:\n- **Rest defence**: a few players kept in specific positions behind the ball while the team attacks, so that if possession is lost, a counter is quickly stopped. Typically two centre-backs and one or two midfielders.\n- **Counter-pressing (gegenpressing)**: press immediately, in the first few seconds, to win the ball back before the opponent can launch a counter.\n\n## The tactical foul\nIf a counter cannot be stopped, a team may commit a deliberate, **low-cost foul** to break the play. It earns a yellow card at most and removes the danger.\n\n## Why this matters\nA team with a brilliant attack and weak rest defence is entertaining and easy to beat. A team with a strong rest defence can commit more players forward without risk. Most coaches judge their structure on how many goals they concede from counters.",
+  "quiz": [
+   {
+    "question": "What is the purpose of \"rest defence\"?",
+    "options": [
+     "To rest tired players",
+     "To keep players in positions that stop a counter if possession is lost",
+     "To waste time",
+     "To avoid pressing"
+    ],
+    "answer": 1,
+    "explanation": "It is the defensive structure maintained while attacking."
+   },
+   {
+    "question": "A defender stops a dangerous counter with a deliberate, cynical foul. What is this?",
+    "options": [
+     "A tactical foul",
+     "A penalty",
+     "An advantage",
+     "A drop ball"
+    ],
+    "answer": 0,
+    "explanation": "It sacrifices a free kick and a possible booking to stop an attack."
+   },
+   {
+    "question": "A team loses the ball in the opposition half and presses for five seconds to win it straight back. Which idea is this?",
+    "options": [
+     "Gegenpressing (counter-pressing)",
+     "Low block",
+     "Offside trap",
+     "Zonal marking"
+    ],
+    "answer": 0,
+    "explanation": "Counter-pressing is pressing the instant possession is lost."
+   }
+  ],
+  "related_glossary_ids": [
+   "counter-attacking",
+   "rest-defence",
+   "gegenpressing",
+   "transition"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
+  "as_of": "2026-12"
  },
  {
   "id": "set-pieces",
   "title": "Set pieces",
-  "summary": "Corners, free kicks and throw-ins as planned weapons.",
-  "body_markdown": "A large share of goals in professional football come from **set pieces**. Teams rehearse routines for corners, free kicks and long throw-ins: decoy runs, blocking defenders and targeting a specific zone.\n\nDefending set pieces uses either **zonal marking** (each defender guards an area), **man-marking**, or a hybrid.",
+  "summary": "Why corners and free kicks are coached like plays, and how defences answer.",
+  "body_markdown": "A large share of goals in professional football come from **set pieces**. Teams rehearse routines for corners, free kicks and throw-ins.\n\n## Attacking corners\n- **Delivery**: an **inswinger** curves towards goal, creating chaos near the keeper; an **outswinger** curves away, favouring runners attacking the ball.\n- **Blocking and screening**: attackers occupy defenders to free the main target.\n- **Decoy runs**: players run to a zone to pull defenders away from where the ball is going.\n- **Short corners**: a short pass changes the angle and pulls defenders out of their set positions.\n\n## Defending\n- **Zonal marking**: each defender guards an area; strong at attacking the ball, but vulnerable to runners arriving late into a zone.\n- **Man-marking**: each defender tracks a specific opponent; easier to assign blame, but opponents can block or screen markers.\n- **Hybrid**: zones for the six-yard box, men elsewhere. Most teams use some mix.\n\n## Free kicks\nClose to goal, direct shots are taken by specialists; further out, teams cross the ball in routines similar to corners.\n\n## Why they matter\nSet pieces are partly independent of open-play quality. A team that is outplayed can still score from one, which makes them an efficient way to gain an edge, and why many clubs employ **specialist set-piece coaches**.",
   "quiz": [
    {
-    "question": "What is zonal marking?",
+    "question": "Which delivery curves toward goal, creating problems for the goalkeeper?",
     "options": [
-     "Defenders guard areas rather than specific players",
-     "Defenders follow one attacker everywhere",
-     "Marking only the goalkeeper"
+     "Outswinger",
+     "Inswinger",
+     "Throw-in",
+     "Goal kick"
     ],
-    "answer": 0,
-    "explanation": "Each defender is responsible for a zone."
+    "answer": 1,
+    "explanation": "Inswingers curve in towards goal."
+   },
+   {
+    "question": "A team using zonal marking concedes at a corner to a striker who arrives running into a zone at pace. What weakness does this show?",
+    "options": [
+     "Zonal marking is illegal",
+     "Defenders in a zone can be beaten by runners arriving with momentum",
+     "The goalkeeper was offside",
+     "The corner was taken incorrectly"
+    ],
+    "answer": 1,
+    "explanation": "Zonal marking can lose to attackers with a run-up against a stationary defender."
+   },
+   {
+    "question": "Why do many clubs employ specialist set-piece coaches?",
+    "options": [
+     "The laws require it",
+     "Set pieces are rehearsable and can decide matches regardless of open-play quality",
+     "They are shorter than open play",
+     "Broadcasters ask for it"
+    ],
+    "answer": 1,
+    "explanation": "They are the most repeatable, coachable moments in a match."
    }
   ],
   "related_glossary_ids": [
+   "set-piece",
+   "zonal-marking",
    "corner",
    "free-kick"
   ],
   "track": "student",
-  "legacy_level": 3,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "modern-roles",
-  "title": "Modern roles: false nine, inverted full-back and more",
-  "summary": "Named roles that changed how positions work.",
-  "body_markdown": "- **False nine**: a striker who drops into midfield to drag a centre-back out of position.\n- **Inverted full-back**: a full-back who moves inside into midfield during build-up.\n- **Sweeper keeper**: a goalkeeper who plays high and acts as an extra passer.\n- **Deep-lying playmaker**: a midfielder who dictates tempo from deep.\n- **Target man**: a striker who holds up the ball and wins aerial duels.\n- **Trequartista**: a free-roaming creator behind the strikers.\n\nThese roles are descriptions of **behaviour**, not formal positions, and players switch between them during a match.",
+  "title": "Modern roles",
+  "summary": "False nines, inverted full-backs, sweeper-keepers and other roles defined by behaviour.",
+  "body_markdown": "Positions are formal labels (right-back, striker). **Roles** describe what a player does inside that position.\n\n- **False nine**: a striker who drops into midfield to drag a centre-back out of position, opening space behind for runners.\n- **Inverted full-back**: a full-back who moves inside into midfield during build-up, adding a body in the centre.\n- **Sweeper keeper**: a goalkeeper who plays high and acts as an extra passer and last defender.\n- **Deep-lying playmaker (regista)**: a midfielder who dictates tempo from deep.\n- **Box-to-box midfielder**: covers both penalty areas, linking defence and attack.\n- **Target man**: a striker who holds up the ball and wins aerial duels.\n- **Trequartista**: a free-roaming creator behind the strikers.\n- **Inside forward / inverted winger**: a wide player cutting inside onto the stronger foot to shoot.\n- **Wing-back**: a wide player in a back-three system covering the whole flank.\n\n## Roles are behaviours, not positions\nA player can play different roles in different phases or different matches. A right-back might be an overlapping full-back out of possession and an inverted full-back in possession.\n\n## Why coaches use them\nA role solves a specific problem. Against a back four, the false nine's dropping movement creates a dilemma: follow him (leaving a gap) or let him have time on the ball. The inverted full-back addresses numerical inferiority in the middle. When you see a role, ask *what problem is it solving?*",
   "quiz": [
    {
-    "question": "What does an inverted full-back do?",
+    "question": "Why does a false nine create a problem for centre-backs?",
     "options": [
-     "Moves into midfield during build-up",
-     "Plays upside down",
-     "Only defends"
+     "He is offside",
+     "If they follow him they leave space behind; if not, he gets time on the ball",
+     "He takes all the penalties",
+     "He blocks the referee"
+    ],
+    "answer": 1,
+    "explanation": "It is a dilemma that either opens space or gives time."
+   },
+   {
+    "question": "A right-back who moves into midfield when his team has the ball is playing as:",
+    "options": [
+     "A wing-back",
+     "An inverted full-back",
+     "A libero",
+     "A target man"
+    ],
+    "answer": 1,
+    "explanation": "Moving inside from full-back is the inverted full-back role."
+   },
+   {
+    "question": "Roles and positions differ because:",
+    "options": [
+     "Roles describe behaviour and can change between phases",
+     "Positions are only for goalkeepers",
+     "Roles are only used in youth football",
+     "They are the same thing"
     ],
     "answer": 0,
-    "explanation": "They tuck inside to help control possession."
+    "explanation": "A position is a label, a role is what the player does within it."
    }
   ],
   "related_glossary_ids": [
    "false-nine",
    "inverted-full-back",
    "sweeper-keeper",
+   "deep-lying-playmaker",
    "target-man",
-   "trequartista",
-   "deep-lying-playmaker"
+   "trequartista"
   ],
   "track": "student",
-  "legacy_level": 3,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
+ },
+ {
+  "id": "positional-play",
+  "title": "Positional play",
+  "summary": "The idea behind modern possession football: occupy zones to create superiority.",
+  "body_markdown": "**Positional play** (*juego de posición*) is a way of organising possession around **where players stand**, not just where the ball goes. Its roots are in Johan Cruyff's Barcelona and the Dutch tradition of total football, and it is closely associated with Pep Guardiola's teams.\n\n## The core ideas\n- **Occupy zones.** The pitch is divided into lanes and levels. Players are spread so that each lane and level is covered, and a teammate rarely stands in the same one.\n- **Create superiority.** The aim is an advantage in one of three forms: **numerical** (more players in an area), **positional** (a player in a better position than his marker) or **qualitative** (a better player in a 1-v-1).\n- **Move the opponent, then play.** Passing sideways and backwards is a tool to pull the defence out of shape before a forward pass finds the space it opened.\n- **Always give a passing option.** Each player supports the ball-carrier at the right distance and angle.\n\n## A concrete picture\nThe ball is on the left. A midfielder drops between the centre-backs, a full-back moves inside, the winger on the far side stays wide as the release. The defence has to choose between shifting across (leaving the far side) and staying compact (letting the left side combine).\n\n## What it is not\nIt is **not** possession for its own sake (often called *tiki-taka* by critics). Possession is the means; the aim is to bring the opponent into positions from which a pass into a free player becomes possible.\n\n## Limits\nIt needs players comfortable under pressure, and it can be countered by compact defences that leave no gaps. That is why teams also need other ways to score, such as set pieces and direct play.",
+  "quiz": [
+   {
+    "question": "In positional play, why might a team pass sideways and backwards repeatedly?",
+    "options": [
+     "To waste time",
+     "To pull the defence out of shape before a forward pass",
+     "It is required by the laws",
+     "To tire the keeper"
+    ],
+    "answer": 1,
+    "explanation": "Moving the opponent opens the space the forward pass uses."
+   },
+   {
+    "question": "Which is NOT one of the three kinds of superiority?",
+    "options": [
+     "Numerical",
+     "Positional",
+     "Qualitative",
+     "Financial"
+    ],
+    "answer": 3,
+    "explanation": "Superiority is numerical, positional or qualitative."
+   },
+   {
+    "question": "A critic says a team has \"possession for its own sake\". What is missing, according to positional-play thinking?",
+    "options": [
+     "More shots from distance",
+     "A purpose: using possession to create a free player in dangerous space",
+     "A faster pitch",
+     "More fouls"
+    ],
+    "answer": 1,
+    "explanation": "Possession is meant to create superiority, not be an end."
+   }
+  ],
+  "related_glossary_ids": [
+   "positional-play",
+   "overload",
+   "tiki-taka",
+   "total-football"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "defending-deep",
+  "title": "Defending deep: compactness and counter-outlets",
+  "summary": "How a low block works, what it concedes and how counter-attacks come from it.",
+  "body_markdown": "A **low block** (or deep block) keeps the team compact near its own penalty area. It is chosen by teams facing stronger opponents, by teams protecting a lead and by teams whose strengths are counter-attacks.\n\n## The structure\n- Two tight banks, often 4-4-2 or 5-4-1, with **short distances** between and within lines.\n- The aim is to **deny space between the lines** and in the central area in front of the box, forcing the opponent wide or into long shots.\n- **Cut-back and cross defence**: with the ball wide, the block shifts. The ball-side full-back (or wing-back) engages, the far-side one tucks in, and the centre-backs protect the penalty spot.\n\n## What it concedes\n- **Territory and possession**: the opponent will have the ball in your half.\n- **Crosses and long shots**: if you refuse central penetration, the opponent will try these.\n- **Fatigue and error risk**: defending for long periods demands concentration; one lapse is often enough.\n\n## The counter-outlet\nDeep defending only wins matches if the team can **leave**. That requires:\n- A **fast forward or two** staying high enough to be an outlet.\n- A **first pass** forward within a couple of seconds of winning the ball.\n- Players who can carry the ball 30–40 metres under pressure.\n\n## Reading a game\nWhen a deep block loses, ask: did it concede *through* the middle (the block was not compact) or *around* it (wide delivery)? Italian football's *catenaccio* tradition is the historical ancestor of this approach.",
+  "quiz": [
+   {
+    "question": "What does a low block mainly try to deny?",
+    "options": [
+     "Possession",
+     "Space between the lines and in front of the box",
+     "Throw-ins",
+     "Substitutions"
+    ],
+    "answer": 1,
+    "explanation": "It is about compactness and central space."
+   },
+   {
+    "question": "A team that defends deep never threatens on the counter. What is most likely missing?",
+    "options": [
+     "A formation with four defenders",
+     "An outlet: a fast forward and a quick first pass",
+     "A goalkeeper",
+     "A captain"
+    ],
+    "answer": 1,
+    "explanation": "Without an outlet a low block cannot turn defence into attack."
+   },
+   {
+    "question": "Which is a typical weakness of a low block?",
+    "options": [
+     "Conceding crosses and long shots",
+     "Conceding too many throw-ins",
+     "Having too many players behind the ball",
+     "Being offside too often"
+    ],
+    "answer": 0,
+    "explanation": "If the middle is closed, the opponent goes wide or shoots from range."
+   }
+  ],
+  "related_glossary_ids": [
+   "low-block",
+   "counter-attacking",
+   "catenaccio"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "game-states",
+  "title": "Game states and in-match management",
+  "summary": "How the score and clock change what teams do, and why substitutions are tactical.",
+  "body_markdown": "**Game state** is the current score combined with the time left. It is one of the strongest influences on what teams do.\n\n## The leading effect\nTeams that are ahead usually have *less* of the ball, concede more shots and defend deeper. Teams that are behind push forward, take more risks and often take more shots. This is why possession and shot totals at the final whistle can be misleading: a team that led from the 10th minute may have been outshot **because** it led.\n\n## Substitutions as tactical tools\nSubstitutions are not only about fatigue. They can:\n- **Change the shape** (bring on a third centre-back to protect a lead).\n- **Change the problem** (add a fast winger against tired full-backs).\n- **Change the tempo** (a calm passer to keep the ball).\n- **Match an opponent's change** (a second striker against a back three).\n\n## Timing\nMany managers make their first change around the hour mark and use the last three of five permitted changes (rules allow up to five substitutions in most competitions, in three windows plus half-time) with specific aims: protect, chase or waste time.\n\n## How to read it\nAsk: what was the score when this change happened? Is the manager reacting to the opponent, to fatigue or to the game state? Compare the team's pressing height and possession before and after the substitution. You will often see the plan changes within minutes.",
+  "quiz": [
+   {
+    "question": "A team led 1-0 from the 12th minute and finished with 38% possession and fewer shots. What best explains the stats?",
+    "options": [
+     "The team was much worse overall",
+     "The leading effect: teams ahead tend to sit deeper and concede possession",
+     "Mistakes in the data",
+     "The referee"
+    ],
+    "answer": 1,
+    "explanation": "Teams that lead typically sit deeper, which depresses their possession and shot counts."
+   },
+   {
+    "question": "Which is a tactical (not just physical) reason to substitute a player?",
+    "options": [
+     "To change the shape to protect a lead",
+     "The player is wearing the wrong boots",
+     "The ball is flat",
+     "A throw-in is due"
+    ],
+    "answer": 0,
+    "explanation": "A substitution can change shape and structure."
+   },
+   {
+    "question": "You want to compare a team's pressing before and after a substitution. What should you control for?",
+    "options": [
+     "The kit colours",
+     "The scoreline and time, because game state changes behaviour",
+     "The stadium name",
+     "The commentators"
+    ],
+    "answer": 1,
+    "explanation": "Game state affects pressing height independent of substitutions."
+   }
+  ],
+  "related_glossary_ids": [
+   "transition",
+   "set-piece"
+  ],
+  "track": "student",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
  },
  {
   "id": "transfers-and-contracts",
@@ -843,66 +1474,113 @@
  },
  {
   "id": "stats-for-beginners",
-  "title": "Statistics for beginners: xG and more",
-  "summary": "What the numbers actually mean.",
-  "body_markdown": "Beyond goals and assists, analysts use stats to measure how a team plays:\n\n- **Expected goals (xG)** estimates the probability of a shot becoming a goal, using factors like distance and angle. A shot with 0.5 xG is expected to score half the time.\n- **Expected assists (xA)** measures the quality of chances a pass creates.\n- **Possession** is the share of time a team has the ball, not a guarantee of winning.\n- **Clean sheet** is a match without conceding a goal.\n\nNumbers help, but small samples are noisy. One match's xG can differ from the scoreline simply by luck.",
+  "title": "The analyst's toolkit: events, rates and context",
+  "summary": "What football data actually records, and the habits that stop you misreading it.",
+  "body_markdown": "Before any single metric, an analyst needs to know **what the data is**.\n\n## What gets recorded\n- **Event data**: a row for each on-ball action (pass, shot, tackle, carry) with a location and time. It tells you what happened *with the ball*. It is the basis of xG, passing networks and most public statistics.\n- **Tracking data**: the position of every player (and the ball) many times per second. It captures what happens *off the ball*: pressing distances, runs, space. It is expensive and mostly held by clubs and leagues.\n- **Video and tagging**: human-coded labels such as \"pressure\" or \"line-breaking pass\", which differ between providers.\n\n## Four habits that prevent most mistakes\n1. **Use rates, not totals.** Compare per 90 minutes. A substitute with 3 goals in 200 minutes is not worse than a starter with 6 in 2,000.\n2. **Know the sample.** A handful of matches is mostly noise (see the lesson on sample size).\n3. **Compare like with like.** Compare a player to others in the same role, league and age band: this is what **percentile rank** against peers does.\n4. **Never mix providers.** Definitions of \"progressive pass\", \"pressure\" or even a \"shot\" differ.\n\n## Context beats the number\nA centre-back's low tackle count may mean he is *good* (he positions so well opponents rarely get past him) or *bad* (he is never involved). The number alone cannot say. Combine it with role, team style and video.\n\n## What the rest of this track covers\nChance quality (xG), how noise behaves, measuring the press, valuing possession, goalkeepers, scouting, opposition analysis, finance and formats.",
   "quiz": [
    {
-    "question": "What does xG estimate?",
+    "question": "A midfielder has 40 tackles in a season, a winger 15. What is the first thing to check before saying the midfielder is the better defender?",
     "options": [
-     "The probability a shot scores",
-     "The number of fouls",
-     "Team possession"
+     "Their shirt numbers",
+     "Minutes played and role, converted to per-90 rates and compared with peers",
+     "Their transfer fees",
+     "The number of passes"
     ],
-    "answer": 0,
-    "explanation": "xG is the likelihood that a given shot becomes a goal."
+    "answer": 1,
+    "explanation": "Totals depend on minutes and role. Per-90 rates against like-for-like peers come first."
+   },
+   {
+    "question": "Which type of data captures what players do OFF the ball, such as runs and spacing?",
+    "options": [
+     "Event data",
+     "Tracking data",
+     "League tables",
+     "Match reports"
+    ],
+    "answer": 1,
+    "explanation": "Tracking data records every player's position continuously."
+   },
+   {
+    "question": "Why should you not combine one provider's pressure counts with another's?",
+    "options": [
+     "They are in different languages",
+     "Definitions and tagging rules differ, so the numbers are not comparable",
+     "Pressures are not real",
+     "Only the first provider counts"
+    ],
+    "answer": 1,
+    "explanation": "Providers define and collect events differently."
+   },
+   {
+    "question": "A centre-back has very few tackles. Which conclusion is best supported by that number alone?",
+    "options": [
+     "He is a poor defender",
+     "He is an excellent defender",
+     "Nothing firm: it could reflect good positioning, a dominant team or low involvement",
+     "He is injured"
+    ],
+    "answer": 2,
+    "explanation": "Low counts of defensive actions are ambiguous without context."
    }
   ],
   "related_glossary_ids": [
    "xg",
-   "xa",
-   "clean-sheet"
+   "percentile-rank",
+   "pass-network"
   ],
   "track": "analyst",
-  "legacy_level": 4,
   "source": "Pitchside editorial team, compiled from public records (club and league sites, Wikipedia)",
-  "as_of": "2025-26"
+  "as_of": "2026-12"
  },
  {
   "id": "xg-explained",
   "title": "Expected goals: what xG can and cannot tell you",
-  "summary": "How shot quality is measured, and the traps in reading it.",
-  "body_markdown": "Expected goals (xG) gives every shot a number between 0 and 1: the chance that a typical shot like it becomes a goal. A header from six yards might be 0.35. A shot from 35 yards might be 0.02. A penalty is usually around 0.76 to 0.79.\n\n## How it is built\nA model looks at many thousands of past shots and learns which features predict goals: distance, angle, body part, whether it came from a set piece, and, in richer models, the position of the goalkeeper and defenders. Different data providers use different models, so **the same shot can have slightly different xG in different sources**. Never compare one provider's numbers with another's.\n\n## Using it well\n- **Add up a match.** If one team had 2.4 xG and the other 0.6, the first created much better chances, whatever the score was.\n- **Use npxG for attackers.** Penalties inflate xG; non-penalty xG shows open-play threat.\n- **Compare xG with goals.** A striker who scores far more than his xG may be an excellent finisher, or may be lucky. Over one season it is mostly noise; over several seasons it becomes informative.\n- **Use xG against, too.** A goalkeeper who concedes fewer goals than the xG on target they faced is performing above average.\n\n## Traps\n1. **Small samples.** One match tells you little. Ten matches tell you more.\n2. **Quality is not quantity.** Twenty shots of 0.03 xG each is still under one goal.\n3. **It ignores game state.** A team that leads 2-0 will often have lower xG simply because it stops attacking.\n4. **It is not a prediction.** xG describes chances created, not who will win next week.\n\nYou can see all of this in our classic-match pages, where every shot is plotted and sized by its xG.",
+  "summary": "How shot quality is modelled, what post-shot xG adds, and the traps in reading it.",
+  "body_markdown": "Expected goals (xG) gives every shot a number between 0 and 1: the chance that a typical shot like it becomes a goal. A header from six yards might be 0.35. A shot from 35 yards might be 0.02. A penalty is usually around 0.76 to 0.79.\n\n## How it is built\nA model looks at many thousands of past shots and learns which features predict goals: distance, angle, body part, whether it came from a set piece, and, in richer models, the positions of the goalkeeper and defenders (available with tracking or freeze-frame data). Different providers use different models, so **the same shot can have slightly different xG in different sources**. Never compare one provider's numbers with another's.\n\n## Variants\n- **npxG** excludes penalties, which would otherwise inflate a striker's threat.\n- **xA** is the xG of shots a pass created (assuming the shot is taken).\n- **Post-shot xG (PSxG)** values a shot *after it is struck*, including where it is placed on target. It is used to judge goalkeepers (goals conceded versus PSxG faced) and finishing quality.\n\n## Using it well\n- **Add up a match.** If one team has 2.4 xG and the other 0.6, the first created much better chances, even if the final score was 1-1.\n- **Judge over many matches.** Over a season, xG difference is a better guide to future results than goal difference.\n- **Check shot volume versus quality.** 20 shots at 0.03 each is 0.6 xG. Two big chances can be more.\n\n## Traps\n- **Finishing is not pure luck**, but its true spread between good and average finishers is small and slow to measure. One season of \"overperforming xG\" usually regresses.\n- **xG ignores what happens before the shot**: it does not credit the pass that created the chance, nor the buildup that failed to produce one.\n- **Not all models see the goalkeeper or defenders**, so a \"free\" header and a crowded one can get the same value.\n- **A match xG total says nothing about game state**: a team leading often generates less xG because it defends.\n\nxG is a **description of chance quality**, not a prediction of the next game.",
   "quiz": [
    {
-    "question": "Which result tells you more about chance quality?",
+    "question": "A striker has scored 18 goals from 11.0 npxG. What is the most defensible reading?",
     "options": [
-     "A 1-0 scoreline",
-     "2.4 xG against 0.6 xG",
-     "Possession percentages"
+     "He is certain to score 18 again",
+     "He has overperformed his chances, and some regression is likely, though part may be real finishing skill",
+     "The data is wrong",
+     "He has taken too many penalties"
     ],
     "answer": 1,
-    "explanation": "xG sums the quality of each shot, so it says who created the better chances."
+    "explanation": "Large overperformance tends to shrink toward the model value, although elite finishers can sustain a small positive gap."
    },
    {
-    "question": "Why use npxG for a striker?",
+    "question": "What does post-shot xG (PSxG) add to xG?",
     "options": [
-     "Penalties are excluded, so it shows open-play threat",
-     "It counts only headers",
-     "It includes the goalkeeper's saves"
+     "It values the shot after it is struck, including placement on target",
+     "It counts only penalties",
+     "It adds possession",
+     "It measures fouls"
     ],
     "answer": 0,
-    "explanation": "A penalty carries a very high xG, which can flatter a striker."
+    "explanation": "PSxG uses the shot's on-target placement and is used to judge finishing and goalkeeping."
    },
    {
-    "question": "Two providers give the same shot different xG. What does that mean?",
+    "question": "Two teams draw 1-1. Team A had 2.4 xG, team B 0.6. What can you say?",
     "options": [
-     "One of them is broken",
-     "They use different models, so don't mix their numbers",
-     "xG is random"
+     "They were equal",
+     "Team A created much better chances; the draw likely understates the gap, but game state may matter",
+     "Team B was better",
+     "Nothing can be said"
     ],
     "answer": 1,
-    "explanation": "Models differ; stay within one source."
+    "explanation": "xG describes chance quality; one match is noisy and game state can affect totals."
+   },
+   {
+    "question": "Why can't you add one provider's xG for a player to another's?",
+    "options": [
+     "Different models give different values for the same shot",
+     "xG expires",
+     "One provider counts only goals",
+     "Providers use different currencies"
+    ],
+    "answer": 0,
+    "explanation": "Model differences make cross-provider comparisons invalid."
    }
   ],
   "related_glossary_ids": [
@@ -916,36 +1594,98 @@
   "as_of": "2026-12"
  },
  {
-  "id": "measuring-the-press",
-  "title": "Measuring the press",
-  "summary": "PPDA, recoveries and why a number alone can mislead.",
-  "body_markdown": "Earlier lessons showed what a press looks like. Analysts try to put a number on it.\n\n## PPDA\n**Passes allowed Per Defensive Action (PPDA)** counts how many passes the opposition makes in its build-up zone for each tackle, interception, challenge or foul by the pressing team. Lower means they interrupt play sooner. A team with a PPDA near 8 is pressing hard; one near 14 is happy to let the opponent have the ball.\n\n## Other measures\n- **High turnovers**: possessions won in the attacking part of the pitch, especially those that lead to a shot within a few seconds. This is the *result* of a press.\n- **Pressures**: how many times a player closes down an opponent in possession (available from event data providers).\n- **Time to recover the ball** after losing it: central to gegenpressing.\n\n## Why one number misleads\n1. **Style is not quality.** Some excellent teams defend deep on purpose, so their PPDA is high and that is fine.\n2. **Game state matters.** Teams that lead press less; teams that trail press more.\n3. **Opposition matters.** Pressing a goalkeeper who kicks long is pointless; pressing a team that insists on short passing is easy.\n4. **Pressing and winning the ball are different.** A team can press all game and win few turnovers if the opponent beats the press.\n\nTreat PPDA as the start of a question (how and where does this team win the ball?) and then watch the matches.",
+  "id": "sample-size-and-noise",
+  "title": "Sample size, noise and regression to the mean",
+  "summary": "Why a hot streak means less than it looks, and how to tell signal from luck.",
+  "body_markdown": "Football has **low scoring** and **high randomness**: a deflection, a post, a referee's call can decide a match. That makes noise the analyst's main enemy.\n\n## Why small samples mislead\nA team that creates two big chances per match but scores none for four matches is not \"broken\". Goals are rare events: even good finishers go several matches without scoring. **Streaks of 3-5 matches are mostly noise.** A striker's conversion rate over 20 shots tells you very little; over 300 it tells you more.\n\n## Regression to the mean\nExtreme results tend to move back toward the average on the next sample, because part of the extremity was luck. A team 8 points above its xG-implied total after 15 matches will usually give back some of it. This isn't a curse: it is arithmetic.\n\nPractical consequences:\n- Do not buy a player at peak finishing numbers without checking shot quality and volume.\n- Do not sack a coach because of a short run that the chance-quality numbers don't support.\n\n## Signal vs noise: what to trust more\n- **Shot and chance quality** (xG for and against) stabilises faster than goals.\n- **Shot volume** stabilises faster than conversion.\n- **Defensive and goalkeeping numbers** (saves, goals conceded) are very noisy over a season, especially for a single goalkeeper.\n\n## Habits\n1. State a **sample size** next to every claim.\n2. Prefer **ranges** to point values.\n3. Ask: *what would this number look like if the team were simply average and lucky?*\n4. Be especially suspicious of **narratives that arrive after the result**. \"They lacked heart\" is easy to say after a loss.",
   "quiz": [
    {
-    "question": "A lower PPDA means...",
+    "question": "A forward converts 40% of his shots after 10 shots. What is the best response?",
     "options": [
-     "A less aggressive press",
-     "A more intense press",
-     "More possession"
+     "Sign him immediately",
+     "Treat it as very uncertain: 10 shots is a tiny sample",
+     "Assume he is the best finisher in the world",
+     "Ignore his minutes"
     ],
     "answer": 1,
-    "explanation": "Fewer passes are allowed per defensive action, so the team interrupts play sooner."
+    "explanation": "Conversion over ten shots is dominated by chance."
    },
    {
-    "question": "Why can a good team have a high PPDA?",
+    "question": "Which statistic tends to become a reliable guide FASTER over a season?",
     "options": [
-     "It is lazy",
-     "It chooses to defend deep and counter-attack",
-     "PPDA is only for goalkeepers"
+     "Goalkeeper save percentage",
+     "A striker's goal conversion rate",
+     "Team xG difference",
+     "A defender's tackles won"
+    ],
+    "answer": 2,
+    "explanation": "Chance-quality measures stabilise faster than finishing or goalkeeping outcomes."
+   },
+   {
+    "question": "A team sits 8 points above its xG-implied points after 15 games. What is the likely trend?",
+    "options": [
+     "It will keep gaining on that gap",
+     "Some of the gap will regress as luck evens out",
+     "It will lose all of it immediately",
+     "The data will update the table"
     ],
     "answer": 1,
-    "explanation": "Style is not quality: a low block produces a high PPDA by design."
+    "explanation": "Part of an extreme gap is luck and tends to shrink."
+   }
+  ],
+  "related_glossary_ids": [
+   "xg",
+   "percentile-rank"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "measuring-the-press",
+  "title": "Measuring the press",
+  "summary": "PPDA, pressures and recoveries: what each measures and where each misleads.",
+  "body_markdown": "Earlier lessons showed what a press looks like. Analysts try to put numbers on it.\n\n## PPDA\n**Passes allowed Per Defensive Action (PPDA)** counts the passes the opposition makes in its build-up zone for each tackle, interception, challenge or foul by the pressing team. Lower means they interrupt play sooner. A team with a PPDA near 8 is pressing hard; one near 14 is happy to let the opponent have the ball.\n\n**Limits.** PPDA says nothing about *whether the press worked*, only about *how often the team engaged*. A deep block that wins the ball in its own half can have a high PPDA by design. It also depends on the opponent's own style: against a team that bypasses with long balls, there are fewer passes to count.\n\n## Other measures\n- **High turnovers**: possessions won in the attacking part of the pitch, especially those leading to a shot within a few seconds. This is the *result* of a press.\n- **Pressures**: how many times a player closes down an opponent in possession (available from event providers that tag them; definitions vary).\n- **Counter-pressing recoveries**: balls regained within about five seconds of losing them. Useful for **gegenpressing**.\n- **Field tilt**: share of final-third passes. A proxy for territorial control, not pressing itself.\n- **Tracking-based measures** (where available): pressing distance, how compact the lines are, how fast the team closes the ball.\n\n## Reading a press well\n1. Use **both** an intensity measure (PPDA, pressures) and an **outcome** measure (high turnovers, shots from them).\n2. Split by **game state**: leading teams press less.\n3. Look at **where** pressures happen, not only how many.\n4. Compare to **opponent style**: a press that suffocates one team may be bypassed by another.\n\nA team that presses a lot but wins few high turnovers may be spending energy for no gain. A team with a modest PPDA but excellent high turnovers is pressing selectively and well.",
+  "quiz": [
+   {
+    "question": "A team has a high PPDA but concedes very few shots and counter-attacks effectively. What is the most likely reason?",
+    "options": [
+     "The data is wrong",
+     "It defends in a deliberate mid or low block and does not try to press high",
+     "It never has the ball",
+     "The goalkeeper is the manager"
+    ],
+    "answer": 1,
+    "explanation": "High PPDA can be a style choice, not a failing."
+   },
+   {
+    "question": "Why pair PPDA with high turnovers?",
+    "options": [
+     "They measure the same thing",
+     "One shows intensity and the other shows whether it paid off",
+     "To compare with xG",
+     "Because PPDA includes goals"
+    ],
+    "answer": 1,
+    "explanation": "Intensity and outcome are different things."
+   },
+   {
+    "question": "You compare two teams' pressing over a season. Why should you check how often each led?",
+    "options": [
+     "Leading teams tend to press less, which would distort the comparison",
+     "The league table changes",
+     "Leading teams use bigger balls",
+     "It doesn't matter"
+    ],
+    "answer": 0,
+    "explanation": "Game state changes pressing height and intensity."
    }
   ],
   "related_glossary_ids": [
    "ppda",
-   "press",
-   "high-press"
+   "high-press",
+   "gegenpressing",
+   "pressing-triggers"
   ],
   "track": "analyst",
   "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
@@ -954,34 +1694,46 @@
  {
   "id": "reading-build-up",
   "title": "Reading build-up play with data",
-  "summary": "Progressive passes, passing networks and what they show.",
-  "body_markdown": "Build-up is how a team moves the ball from its own goal towards the opponent's. Data can show the *shape* of that movement.\n\n## Passing networks\nA **passing network** plots each starter at his average passing position and draws lines between players who pass to each other often; thicker lines mean more passes. It shows who the play runs through and how wide or narrow the team plays. Open any of our classic matches to see two side by side. A few reading rules:\n- The networks are drawn from the first minutes of the match, before substitutions, so every player on the pitch is the same.\n- Full-backs who sit very high and central on the diagram are probably playing as midfielders in possession (an **inverted full-back**).\n- A network with one fat line between two centre-backs but few lines forward suggests the team struggles to progress.\n\n## Progression\n**Progressive passes and carries** move the ball a set distance towards the opponent's goal (providers define the distance differently). They help identify the players who actually advance the play, rather than just recycle it.\n\n## What the numbers can't say\nPossession can be sterile. A team can make hundreds of passes in front of the opposition block and create nothing. That's why we pair passing networks with shot maps: the network shows how the ball moved, the shot map shows what it produced.",
+  "summary": "Progressive passes and carries, passing networks and what they miss.",
+  "body_markdown": "Build-up quality is about **moving the ball forward safely against opposition pressure**. Data gives you several lenses, and each has blind spots.\n\n## Progressive actions\nA **progressive pass** or **carry** moves the ball a minimum distance towards goal (providers set different thresholds, often relative to the starting distance from goal, and exclude passes from the defensive third in some definitions). Count them per 90 and compare with peers in the same role.\n- **Strength**: simple, scalable, flags ball-playing defenders and midfielders.\n- **Weakness**: a long, hopeful clearance can count the same as a line-breaking pass; it ignores opposition pressure and what happened next.\n\n## Passing networks\nA **pass network** places players at their average position and draws links by pass counts. It shows who the hub is, which side a team prefers and how far apart the lines are.\n- **Reading it:** thick lines between two players show a strong partnership; isolated nodes show a player the team avoids.\n- **Limits:** average positions hide movement and rotations; it counts passes but not their difficulty; it is usually drawn only until the first substitution.\n\n## Better questions to ask\n- **Where do the progressive passes start and end?** Through the centre or wide?\n- **How much does the team progress by carrying versus passing?**\n- **What is the success rate when under pressure?** (needs pressure tags)\n- **Who receives between the lines?**\n\n## Combining data and video\nA number tells you *who*; video tells you *how*. If a defender's progressive-pass numbers are excellent, look for whether he breaks lines or only passes sideways until a gap appears. Good analysis uses each to check the other.",
   "quiz": [
    {
-    "question": "What does a thicker line in a passing network mean?",
+    "question": "Why can raw progressive-pass counts mislead?",
     "options": [
-     "A longer pass",
-     "More passes between those two players",
-     "A goal was assisted"
+     "They include all goals",
+     "A hopeful long ball can count the same as a line-breaking pass, and pressure is ignored",
+     "They only count backward passes",
+     "They are always zero"
     ],
     "answer": 1,
-    "explanation": "Thickness scales with the number of passes between the pair."
+    "explanation": "The metric is blunt: it ignores quality and context."
    },
    {
-    "question": "Why are networks drawn only until the first substitution?",
+    "question": "A passing network shows a very thick link between two central midfielders and a thin link to the striker. What might that suggest?",
     "options": [
-     "Substitutes can't pass",
-     "So all players shown were on the pitch the whole time",
-     "To save space"
+     "The striker is injured",
+     "The team circulates in midfield but struggles to reach the striker",
+     "The striker is the hub",
+     "The ball is lighter"
     ],
     "answer": 1,
-    "explanation": "Averages would otherwise mix different players in the same role."
+    "explanation": "Heavy midfield links with thin striker links suggest circulation without penetration (check against video)."
+   },
+   {
+    "question": "Why is a pass network of limited use for a team that rotates positions constantly?",
+    "options": [
+     "Rotations are illegal",
+     "It uses average positions, which hide movement",
+     "It shows too many players",
+     "It only counts goals"
+    ],
+    "answer": 1,
+    "explanation": "Average positions flatten rotation."
    }
   ],
   "related_glossary_ids": [
-   "pass-network",
    "ball-progression",
-   "inverted-full-back",
+   "pass-network",
    "positional-play"
   ],
   "track": "analyst",
@@ -989,73 +1741,246 @@
   "as_of": "2026-12"
  },
  {
-  "id": "roles-and-scouting",
-  "title": "Roles and scouting",
-  "summary": "Why a position is not a role, and how clubs compare players fairly.",
-  "body_markdown": "Two midfielders can both be listed as \"CM\" and do completely different jobs. A **role** describes what a player does in a team's system: a deep-lying playmaker, a box-to-box runner, a pressing forward.\n\n## From role to shortlist\nScouting usually starts with the job, not the name:\n1. **Define the role** the team needs (\"a left-footed centre-back who is comfortable receiving under pressure\").\n2. **Pick the measures** that describe that job (progressive passes, aerial duels won, pressures).\n3. **Compare with peers** using **percentile ranks**: how does the player compare with others in the same position?\n4. **Adjust for context.** Strong numbers in a weaker league or a dominant team do not automatically transfer.\n5. **Watch the player.** Data narrows the list, video and live scouting decide.\n\n## Pitfalls\n- **Sample size.** A few hundred minutes can mislead.\n- **System effects.** A winger who looks like a creative genius in a team that sees a lot of the ball may have fewer chances in a more balanced side.\n- **Age curves and injuries**, which numbers hide.\n- **Fit.** A star in one system may be a poor fit in another.\n\nThe same method works in reverse: it is how you can judge whether your own club's signings were good ones.",
+  "id": "possession-value",
+  "title": "Valuing possession: xT, VAEP and on-ball value",
+  "summary": "How models assign value to passes and carries, not just shots.",
+  "body_markdown": "xG values shots. But most of football happens before a shot. **Possession-value models** assign a number to **every action** by asking: *did this action make a goal more likely?*\n\n## The idea\nDivide the pitch into zones. For each zone, estimate the probability that the team scores within the next few actions. A pass that moves the ball from a low-value zone to a high-value zone earns the **difference**.\n\n## Common models\n- **Expected Threat (xT)**: a grid-based model. The value of a zone comes from how often possessions there lead to shots and goals, and from where the ball tends to be moved next. A successful pass or carry earns the change in zone value.\n- **VAEP / on-ball value models**: value actions by their effect on the probability of scoring *and conceding* in the next phase of play, using richer features such as action type and sequence.\n\n## What they are good at\n- Crediting **creators who don't take shots or make final passes**: a midfielder who regularly moves the ball into dangerous zones.\n- Comparing **carries and passes** on the same scale.\n- Highlighting **defensive** contribution (stopping or winning the ball in valuable zones) in more advanced versions.\n\n## Limitations\n- **Model dependence**: results depend on training data, zone design and what the model considers.\n- **Context blind**: a pass completed under no pressure gets the same value as one completed under heavy pressure unless the model includes it.\n- **Credit is shared**: a team's good structure can inflate individuals' numbers.\n- **Noisy for small samples**, like everything else.\n\nTreat these as **screening tools**: good for finding players worth watching, not for settling arguments.",
   "quiz": [
    {
-    "question": "What is a percentile rank?",
+    "question": "What problem do possession-value models address that xG does not?",
     "options": [
-     "A player's league position",
-     "How a player compares with peers on a measure",
-     "The price paid"
+     "Valuing actions that happen before a shot",
+     "Valuing referees",
+     "Counting corners",
+     "Predicting the weather"
     ],
-    "answer": 1,
-    "explanation": "The 90th percentile means better than 90% of comparable players."
+    "answer": 0,
+    "explanation": "They assign value to passes and carries, not just shots."
    },
    {
-    "question": "What should scouting start with?",
+    "question": "In an xT model a pass from a low-value zone to a high-value zone earns:",
     "options": [
-     "The most famous names",
-     "The role the team needs",
-     "The cheapest players"
+     "Nothing",
+     "The difference between the two zone values",
+     "Exactly one point",
+     "The pass length in metres"
     ],
     "answer": 1,
-    "explanation": "Define the job first, then find people who do it."
+    "explanation": "It is credited with the change in threat."
+   },
+   {
+    "question": "A midfielder ranks very high on an on-ball value model at a dominant team. What caution applies?",
+    "options": [
+     "None",
+     "His number may be inflated by the team's structure and by easy, low-pressure actions",
+     "He must be offside",
+     "He should be sold at once"
+    ],
+    "answer": 1,
+    "explanation": "Credit is shared with the team context, and the model may not include pressure."
+   }
+  ],
+  "related_glossary_ids": [
+   "xg",
+   "xa",
+   "ball-progression"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "goalkeeper-and-defender-metrics",
+  "title": "Measuring goalkeepers and defenders",
+  "summary": "Why defending is the hardest thing to count, and what to use instead.",
+  "body_markdown": "Attackers leave visible traces: shots, goals, assists. Defenders are valued by what **didn't** happen. That makes their numbers the most misleading in football.\n\n## Goalkeepers\n- **Save percentage** is the share of shots on target saved. It ignores shot difficulty.\n- **Goals prevented** compares goals conceded to **post-shot xG faced (PSxG)**. A positive number means the keeper stopped more than an average keeper would from the same shots.\n- **Cross claims, sweeping actions and distribution** (passing accuracy over long distances, passes into the final third) describe the wider role of modern keepers.\n- **Reliability warning:** goals prevented is *very* noisy. A season is usually not enough to separate good from average keepers with confidence; multi-season samples help.\n\n## Defenders\n- **Tackles and interceptions** depend on **opportunity**. A defender in a team that holds the ball makes few. A defender in a team under siege makes many. Neither count tells you about quality.\n- **Success rates** (tackles won / attempted, aerial duels won) are better than counts but still context dependent.\n- **Positioning-based value** (who is where when a shot or progressive pass occurs) needs tracking data.\n- **Progressive passing and carrying** describe what a defender does on the ball, which is much of the modern centre-back role.\n- **Team-level effect:** a defender's influence on his team's shots or goals conceded when he plays versus doesn't (on/off) is informative but heavily confounded.\n\n## How to use these\n1. Use **rates per opportunity**, not totals.\n2. Compare to **peers in a similar team style**.\n3. Combine with **video**: shape, positioning and decision-making are rarely captured in counts.\n4. Accept **wide uncertainty**.",
+  "quiz": [
+   {
+    "question": "A goalkeeper has the league's highest save percentage. Why might he not be the best shot-stopper?",
+    "options": [
+     "Save percentage ignores shot difficulty; he may have faced easy shots",
+     "Goalkeepers cannot be measured",
+     "Save percentage counts goals",
+     "It counts only corners"
+    ],
+    "answer": 0,
+    "explanation": "Save percentage does not adjust for shot quality. PSxG-based measures do."
+   },
+   {
+    "question": "A centre-back has far more tackles than another. What is the strongest caution?",
+    "options": [
+     "He is definitely better",
+     "Tackle counts depend on how often his team defends and how opponents attack",
+     "Tackles are not recorded",
+     "Tackles are illegal"
+    ],
+    "answer": 1,
+    "explanation": "Counts of defensive actions reflect opportunity."
+   },
+   {
+    "question": "Why is \"goals prevented\" for a goalkeeper hard to trust over one season?",
+    "options": [
+     "It is always negative",
+     "It is dominated by noise: relatively few shots and highly variable outcomes",
+     "It includes outfield players",
+     "Goalkeepers don't play every match"
+    ],
+    "answer": 1,
+    "explanation": "The sample is small and outcomes are volatile."
+   }
+  ],
+  "related_glossary_ids": [
+   "clean-sheet",
+   "xg",
+   "sweeper-keeper"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "roles-and-scouting",
+  "title": "Roles and scouting",
+  "summary": "How data-led recruitment finds players, and where it goes wrong.",
+  "body_markdown": "Scouting asks: *who can do this job for us, at a price we can afford?* Data helps narrow thousands of players to a shortlist worth watching.\n\n## Start with the role, not the position\nDefine the **job** first: *a ball-playing centre-back who progresses the ball against a high press*, not \"a centre-back\". Then list the **behaviours** that job requires.\n\n## Building a profile\n- Choose **metrics that match the behaviours** (progressive passes under pressure, aerial win rate, pressures, carries into the box).\n- Convert them to **percentile ranks** against peers in the same position, preferably the same league and age band.\n- Look at **consistency across seasons** and **minutes**: a profile built on 600 minutes is fragile.\n\n## Similarity search\nModels can find players whose profiles resemble a target. This is useful for **replacing a departing player** or **finding cheaper equivalents**. Check what the model uses: two players with similar numbers may play in very different team styles.\n\n## Adjusting for league and team\nA striker's stats in a weaker league are not directly comparable. Adjust for **league strength**, and remember that a team's style shapes numbers: a player on a possession-dominant team gets more touches.\n\n## Age and trajectory\nPerformance changes with age. Younger players are usually still improving; older players tend to decline, at different speeds by position and style. A 21-year-old with a good profile carries more resale and upside than a 30-year-old with the same one.\n\n## Where it goes wrong\n- **Trusting small samples.**\n- **Ignoring fit**: a pressing forward in a team that doesn't press.\n- **Ignoring availability and character**, which data rarely captures.\n- **Overweighting a single metric.**\n\nThe best use is a **funnel**: data narrows, then video, live scouting and background checks decide.",
+  "quiz": [
+   {
+    "question": "Why define a role before filtering players by data?",
+    "options": [
+     "Positions are illegal",
+     "The metrics you choose should match the specific behaviours the job needs",
+     "Roles are cheaper",
+     "Data cannot filter"
+    ],
+    "answer": 1,
+    "explanation": "The role determines which metrics matter."
+   },
+   {
+    "question": "A forward posts great numbers in a weak league. What should a recruiter do?",
+    "options": [
+     "Sign him at once",
+     "Adjust for league strength and check whether the profile holds up against stronger opposition",
+     "Ignore the league",
+     "Wait until he retires"
+    ],
+    "answer": 1,
+    "explanation": "League strength changes how stats translate."
+   },
+   {
+    "question": "Which is the best description of data in recruitment?",
+    "options": [
+     "A replacement for scouts",
+     "A funnel that narrows the pool before video and live scouting decide",
+     "Only useful for goalkeepers",
+     "Always more reliable than video"
+    ],
+    "answer": 1,
+    "explanation": "Data narrows, humans verify."
    }
   ],
   "related_glossary_ids": [
    "percentile-rank",
-   "deep-lying-playmaker",
-   "box-to-box"
+   "false-nine",
+   "deep-lying-playmaker"
   ],
   "track": "analyst",
   "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
   "as_of": "2026-12"
  },
  {
-  "id": "club-finance",
-  "title": "Club finance: where the money comes from and goes",
-  "summary": "Revenue, wages, transfer accounting and the rules that limit spending.",
-  "body_markdown": "## Where clubs earn\n- **Broadcasting**: money from television and streaming rights, often the largest share, and heavily dependent on the league.\n- **Commercial**: sponsorship, shirt deals, merchandise.\n- **Matchday**: tickets and hospitality. Big for stadium-rich clubs, small for others.\n- **Player trading and prize money** (for example Champions League participation).\n\n## Where it goes\nThe biggest cost is usually **wages**. Analysts watch the **wage-to-revenue ratio**; a high ratio leaves little room for error.\n\n## How transfer fees appear in accounts\nUnder **amortisation**, a fee is spread over the length of the player's contract. A club signing someone for 50 million on a five-year deal books about 10 million per year, while the cash may leave in instalments. This is why contract length matters in modern finance rules.\n\n## The rules\nLeagues and UEFA limit how much clubs can lose or spend. The Premier League's **profit and sustainability rules** limit losses over a rolling three-year period; UEFA has rules that cap squad costs relative to revenue. The limits and definitions change over time, so check the current regulations before quoting numbers.\n\n## Ownership\nModels differ: investor-owned clubs, listed clubs, and **member-owned** clubs such as Real Madrid and Barcelona. Germany's \"50+1\" rule normally gives members control of voting rights, with exceptions.",
+  "id": "opposition-analysis",
+  "title": "Opposition analysis: preparing for a match",
+  "summary": "How analysts turn data and video into a plan for one opponent.",
+  "body_markdown": "An opposition report answers: *what do they do, how do they do it, and where can we hurt them?*\n\n## Step 1: collect the sample\nUse the opponent's **last 5-8 matches**, weighted towards recent ones and similar opponents (strong/weak, home/away). Note **injuries and suspensions**, which change the lineup.\n\n## Step 2: describe by phase\n- **Build-up**: usual shape, who drops, how they play against a press, how often they go long.\n- **Attacking patterns**: where chances come from, key creators, recurring combinations.\n- **Out of possession**: block height, pressing triggers, weak zones.\n- **Transitions**: how fast they counter, how well they protect after losing the ball.\n- **Set pieces**: attacking routines (who delivers, who targets, short corners) and defending (zonal or man, who is weak).\n\n## Step 3: find the leverage\nLook for **mismatches**: their weak full-back against your fast winger, their high line against your long-ball runner, their poor rest defence after losing the ball. Choose **two or three** priorities, not twenty.\n\n## Step 4: communicate\nPlayers retain very little from long presentations. Effective reports use **short clips**, simple visuals and a **small number of key messages** per phase.\n\n## Step 5: check at half-time and after\nDid they play as expected? Update the plan if they changed shape. After the match, record what was right and wrong to improve the next report.\n\n## Caution\nTeams change. A new manager, formation or injury can invalidate a pattern. Treat the report as a **hypothesis**, not a prediction.",
   "quiz": [
    {
-    "question": "A 50 million fee on a five-year contract appears in accounts as about...",
+    "question": "Why limit an opposition report to two or three priorities?",
     "options": [
-     "50 million in year one",
-     "10 million a year",
-     "Nothing"
+     "Because analysts are paid per priority",
+     "Players absorb little from long reports; focus makes it usable",
+     "The league limits it",
+     "The opponent will find out"
     ],
     "answer": 1,
-    "explanation": "Amortisation spreads the fee evenly across the contract."
+    "explanation": "Concise, prioritised messages are more likely to be applied."
    },
    {
-    "question": "What is typically a club's largest cost?",
+    "question": "What is the main risk of relying on an opponent's last matches?",
     "options": [
-     "Stadium food",
-     "Player wages",
-     "Travel"
+     "The opponent might have changed shape, manager or personnel",
+     "The matches were too short",
+     "Matches are not recorded",
+     "Nobody watches them"
+    ],
+    "answer": 0,
+    "explanation": "Teams change, so patterns can break."
+   },
+   {
+    "question": "You notice the opponent's full-backs push high and their rest defence is thin. What is the logical use?",
+    "options": [
+     "Avoid counter-attacking",
+     "Prepare quick transitions into the space behind them",
+     "Switch off pressing",
+     "Play only long balls to the keeper"
     ],
     "answer": 1,
-    "explanation": "Wages dominate most clubs' costs."
+    "explanation": "Exploiting weak transition defence is a classic plan."
+   }
+  ],
+  "related_glossary_ids": [
+   "set-piece",
+   "pressing-triggers",
+   "transition"
+  ],
+  "track": "analyst",
+  "source": "Pitchside editorial team, written from widely published definitions, public rules documents and standard analytics practice",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "club-finance",
+  "title": "Club finance: where the money comes from and goes",
+  "summary": "Revenue, wages, amortisation and the rules that limit spending.",
+  "body_markdown": "Football clubs are businesses with an unusual feature: success on the pitch drives revenue, and revenue drives the budget for success. Understanding the money explains many decisions that otherwise look irrational.\n\n## Revenue\n- **Broadcasting**: the largest single source for most top clubs, shared according to league rules and, in Europe, competition distributions (UEFA).\n- **Commercial**: sponsorship, merchandise, partnerships.\n- **Matchday**: tickets and hospitality, a smaller share for clubs with big stadiums and a large share for clubs without large commercial income.\n- **Player trading**: profit from selling players, which some clubs treat as a core business.\n\n## Costs\n- **Wages** are usually the biggest cost, often reported as a share of revenue.\n- **Transfer fees** are not expensed all at once. They are spread over the length of the contract as **amortisation**. A €60m player on a five-year contract costs about €12m per year in the accounts. This is why clubs sometimes extend contracts: it lowers the yearly charge.\n- **Agent fees, stadium costs, finance costs.**\n\n## Why a player sale can look like pure profit\nBecause the accounting value of a player falls each year (amortisation), selling a developed academy player records almost the entire fee as profit. Clubs with strong academies can use this to meet financial rules.\n\n## Spending rules\nLeagues and UEFA limit how much clubs may lose or spend, using different mechanisms over time: **profit-and-sustainability** rules (limiting losses over a rolling period) and **squad-cost** rules (limiting spending on wages, amortisation and agent fees as a share of revenue). Details, thresholds and penalties change, so check the current rulebook for any specific club or season.\n\n## What to look for in a club's accounts\n1. **Wages to revenue**: sustained levels above about 70% are generally considered stretched.\n2. **Net debt and who owns it.**\n3. **Reliance on player sales or on one-off income.**\n4. **Revenue growth versus cost growth.**",
+  "quiz": [
+   {
+    "question": "A club buys a player for €60m on a five-year contract. Roughly how is the cost shown in the accounts each year?",
+    "options": [
+     "€60m in year one",
+     "About €12m a year through amortisation",
+     "Nothing until he leaves",
+     "It is not recorded"
+    ],
+    "answer": 1,
+    "explanation": "Fees are spread across the contract length."
+   },
+   {
+    "question": "Why might a club extend a player's contract even if he is not improving?",
+    "options": [
+     "To reduce the yearly amortisation charge and so ease financial rule limits",
+     "Because he asked politely",
+     "The league requires it",
+     "It makes the ball bigger"
+    ],
+    "answer": 0,
+    "explanation": "A longer contract spreads the cost over more years."
+   },
+   {
+    "question": "Why does selling an academy graduate often appear as almost pure profit?",
+    "options": [
+     "He has no accounting value, so the fee is nearly all gain",
+     "Academy players are free to the league",
+     "The league pays the club",
+     "Fees are tax-exempt"
+    ],
+    "answer": 0,
+    "explanation": "Academy players have little or no amortisable cost on the books."
    }
   ],
   "related_glossary_ids": [
    "amortisation",
    "psr",
-   "socios",
-   "transfer-window"
+   "transfer-window",
+   "free-agent"
   ],
   "track": "analyst",
   "source": "Pitchside editorial team, written from widely published definitions and public rules documents",
@@ -1064,33 +1989,47 @@
  {
   "id": "competition-formats",
   "title": "Competition formats and why they matter",
-  "summary": "Leagues, groups and knockouts: what each format rewards.",
-  "body_markdown": "The format of a competition decides what kind of team wins it.\n\n## Round-robin leagues\nEvery team plays everyone, home and away. Over 38 matches luck evens out, so the **best team usually wins**. This is why a league title is considered the truest test.\n\n## Knockouts\nOne bad day ends your tournament. Knockouts reward resilience and tactical flexibility, and they produce upsets. Ties level after 90 minutes may go to extra time and a penalty shootout. Since 2021, UEFA competitions no longer use the away-goals rule.\n\n## Groups into knockouts\nThe World Cup mixes both: small groups, then knockouts. From 2026 the World Cup has 48 teams in 12 groups of four; the top two in each group and the eight best third-placed teams reach a round of 32.\n\n## The Champions League league phase\nFrom 2024-25 the Champions League replaced its group stage with a single league phase of 36 teams. Each club plays eight different opponents, then the table decides who goes straight to the knockouts and who goes through a play-off round.\n\n## What to ask of any format\n- How many matches does a team play, and against whom? (Strength of schedule differs.)\n- How much does a single match decide?\n- Does the format punish losing early, or allow recovery?",
+  "summary": "How structure changes incentives, from league phases to knockout draws.",
+  "body_markdown": "The format of a competition shapes **who wins, how often upsets happen and how teams behave**.\n\n## Round-robin leagues\nEvery team plays every other, home and away. Over 38 matches, luck largely evens out, so the strongest team usually wins. That is why leagues reward consistency and why a title race can come down to **goal difference** or head-to-head records depending on the tie-break rule.\n\n## Knockouts\n- **Single leg**: high variance, more upsets, simple to understand.\n- **Two legs with aggregate scoring**: more balanced; away-goals rules were removed by UEFA from 2021-22, so level aggregates go to extra time and penalties.\n- **Seeded draws**: avoid top teams meeting early, but give them an easier path.\n\n## The new UEFA league phase\nFrom 2024-25 the Champions League, Europa League and Conference League replaced the group stage with a single **league phase**. In the Champions League, 36 clubs each play eight different opponents (four home, four away). The top eight go straight to the round of 16; teams finishing 9th to 24th play a two-leg play-off for the other places. Teams 25th and below are out. Rankings use points, then goal difference, then goals scored and further tie-breaks.\n\n## The 2026 World Cup\nFrom 2026 the men's World Cup has **48 teams** in 12 groups of four. The top two of each group plus the eight best third-placed teams reach a round of 32.\n\n## Incentives to notice\n- **Dead rubbers** and rotation when qualification is settled.\n- **Third-place qualification** can reward careful play in a group (draws may be enough).\n- **Tie-break order** changes what a team needs from the last matchday.\n\n## Questions to ask of any format\n*How many matches?* *How much luck is left?* *What does a draw do to my position?* *Who gets an easier path, and why?*",
   "quiz": [
    {
-    "question": "Which format most often crowns the best team?",
+    "question": "Why does a 38-match league usually crown the best team more reliably than a single-leg knockout?",
     "options": [
-     "Single knockout",
-     "A full home-and-away league",
-     "A penalty shootout"
+     "More matches reduce the effect of luck",
+     "Leagues have bigger pitches",
+     "Referees are stricter",
+     "There are more substitutions"
     ],
-    "answer": 1,
-    "explanation": "Over many matches, luck evens out."
+    "answer": 0,
+    "explanation": "A long schedule averages out random events."
    },
    {
-    "question": "How many teams are in the World Cup from 2026?",
+    "question": "In the Champions League league phase (from 2024-25), what happens to teams finishing 9th to 24th?",
     "options": [
-     "32",
-     "36",
-     "48"
+     "Eliminated",
+     "Play a two-leg play-off for the remaining round-of-16 places",
+     "Go straight to the quarter-finals",
+     "Move to the Europa League automatically"
     ],
-    "answer": 2,
-    "explanation": "The 2026 World Cup has 48 teams."
+    "answer": 1,
+    "explanation": "The top 8 qualify directly; 9-24 play off; 25-36 are out."
+   },
+   {
+    "question": "How does the 48-team World Cup format make some group-stage draws more valuable?",
+    "options": [
+     "It doesn't",
+     "The best third-placed teams also qualify, so a draw can be enough",
+     "Draws are not allowed",
+     "Only winners advance"
+    ],
+    "answer": 1,
+    "explanation": "With third-place qualification, points and goal difference matter even for teams finishing third."
    }
   ],
   "related_glossary_ids": [
    "aggregate",
-   "relegation"
+   "relegation",
+   "goal-difference"
   ],
   "track": "analyst",
   "source": "Pitchside editorial team, written from widely published definitions and public rules documents",

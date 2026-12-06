@@ -37,8 +37,8 @@ export const timelineOfClub = (clubId: string) => data.clubTimeline.filter((t) =
 export const TRACK_META: Record<Track, { label: string; tagline: string; season: 1 | 2 | 3 }> = {
   newcomer: { label: 'Newcomer', tagline: 'What is going on? The game, from zero.', season: 1 },
   fan: { label: 'Fan', tagline: 'The rules, and how the football world fits together.', season: 1 },
-  student: { label: 'Student of the game', tagline: 'Why teams play the way they do.', season: 2 },
-  analyst: { label: 'Analyst', tagline: 'The numbers, roles and money behind it.', season: 3 },
+  student: { label: 'Student of the game', tagline: 'Why teams play the way they do: shape, pressing, positional play.', season: 2 },
+  analyst: { label: 'Analyst', tagline: 'How the game is measured and run: data, scouting, finance.', season: 3 },
 }
 export const lessonsByTrack = (t: Track): Lesson[] => data.lessons.filter((l) => l.track === t)
 export const allLessonsInOrder = (): Lesson[] => TRACKS.flatMap((t) => lessonsByTrack(t))

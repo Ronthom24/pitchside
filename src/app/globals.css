@@ -51,7 +51,7 @@ body {
   overflow-x: clip;
 }
 
-h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.035em; font-weight: 500; }
+@layer base { h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.035em; font-weight: 500; } }
 :focus-visible { outline: 2px solid var(--color-grass-400); outline-offset: 3px; border-radius: 6px; }
 ::selection { background: var(--color-grass-400); color: #04100c; }
 
@@ -63,7 +63,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.035em; font-we
   .surface.on-dark { background: rgb(10 14 18 / .85); }
   .surface-hover { transition: border-color .2s, box-shadow .2s, transform .2s; }
   .surface-hover:hover { border-color: rgb(77 240 192 / .55); box-shadow: 0 0 0 1px rgb(77 240 192 / .25), 0 12px 40px -12px rgb(77 240 192 / .35); transform: translateY(-2px); }
-  .eyebrow { display: inline-flex; align-items: center; gap: .55rem; font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--color-grass-400); font-weight: 500; }
+  .eyebrow { font-family: var(--font-sans); display: inline-flex; align-items: center; gap: .55rem; font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--color-grass-400); font-weight: 500; }
   .eyebrow::before { content: ''; width: .45rem; height: .45rem; border-radius: 99px; background: var(--color-grass-400); box-shadow: 0 0 12px var(--color-grass-400); }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .55rem 1.35rem; border-radius: 999px; font-weight: 500; font-size: .95rem; transition: transform .15s, box-shadow .2s, background .2s, border-color .2s; cursor: pointer; }
   .btn:active { transform: scale(.98); }

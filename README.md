@@ -1,6 +1,6 @@
 # Pitchside
 
-**FotMob tells you what happened. Pitchside tells you why.**
+**Football, explained: the why behind every match, club and player.**
 
 Pitchside is the on-ramp to football for people who are new to it, and a reason to stay once the basics are done. It does not compete on live scores or coverage. It competes on explanation: short lessons with interactive explainers, a match companion that says why a fixture matters, a daily puzzle, predictions with friends, and classic matches broken down with open event data.
 

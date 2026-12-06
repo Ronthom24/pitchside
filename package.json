@@ -2,7 +2,7 @@
   "name": "pitchside",
   "version": "2.0.0",
   "private": true,
-  "description": "Football, explained. FotMob tells you what happened; Pitchside tells you why.",
+  "description": "Football, explained: the why behind every match, club and player.",
   "scripts": {
     "dev": "next dev -p 3100",
     "build": "next build",

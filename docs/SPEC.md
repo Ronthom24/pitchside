@@ -1,6 +1,6 @@
 # Pitchside v2: spec and architecture
 
-> FotMob tells you what happened. Pitchside tells you why.
+> Football, explained: the why behind every match, club and player.
 
 Pitchside is the on-ramp to football for people who are new to it, and a reason to stay once the basics are done.
 We do not compete on live scores or coverage. We compete on explanation.

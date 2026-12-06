@@ -6,7 +6,7 @@ export default function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 md:grid-cols-4">
         <div className="md:col-span-2">
           <p className="font-display text-lg text-chalk-50">Pitch<span className="text-grass-400 underline underline-offset-2">side</span></p>
-          <p className="mt-2 max-w-sm">Football, explained. We tell you why, not just what happened. Badges are generated from kit patterns; Pitchside is not affiliated with any club or league.</p>
+          <p className="mt-2 max-w-sm">Football, explained: the why behind every match, club and player. Badges are generated from kit patterns; Pitchside is not affiliated with any club or league.</p>
         </div>
         <div>
           <p className="mb-2 font-semibold text-chalk-200">Learn</p>

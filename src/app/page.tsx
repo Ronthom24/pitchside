@@ -14,7 +14,7 @@ export default function Home() {
         <div>
           <p className="eyebrow">Football, explained</p>
           <h1 className="mt-3 font-display text-4xl font-semibold leading-[1.08] text-chalk-50 sm:text-5xl lg:text-6xl">
-            Other apps tell you what happened. <span className="text-grass-400 underline underline-offset-2">We tell you why.</span>
+            Learn the game. <span className="text-grass-400">Love it more.</span>
           </h1>
           <p className="mt-5 max-w-xl text-lg text-chalk-400">
             New to football? Answer six quick questions and get a path that takes you from &ldquo;what is offside?&rdquo; to reading a title race.

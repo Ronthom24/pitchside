@@ -6,16 +6,34 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
     steps:
+      - id: keys
+        name: Check the keys are set
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -n "$NEXT_PUBLIC_SUPABASE_URL" ] && [ -n "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Skipped: repository secrets are not set yet (docs/DEPLOY.md, step 5)."
+          fi
       - uses: actions/checkout@v4
+        if: steps.keys.outputs.ready == 'true'
       - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ready == 'true'
         with: { node-version: 22, cache: npm }
       - run: npm ci
+        if: steps.keys.outputs.ready == 'true'
       - run: npm run score
+        if: steps.keys.outputs.ready == 'true'
         env:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
       - run: npm run notify
+        if: steps.keys.outputs.ready == 'true' && env.VAPID_PRIVATE_KEY != ''
         env:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}

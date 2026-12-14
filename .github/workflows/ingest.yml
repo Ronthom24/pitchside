@@ -7,11 +7,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - id: keys
+        name: Check the keys are set
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -n "$FOOTBALL_DATA_API_KEY" ] && [ -n "$NEXT_PUBLIC_SUPABASE_URL" ] && [ -n "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Skipped: repository secrets are not set yet (docs/DEPLOY.md, step 5)."
+          fi
       - uses: actions/checkout@v4
+        if: steps.keys.outputs.ready == 'true'
       - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ready == 'true'
         with: { node-version: 22, cache: npm }
       - run: npm ci
+        if: steps.keys.outputs.ready == 'true'
       - run: npm run ingest
+        if: steps.keys.outputs.ready == 'true'
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
